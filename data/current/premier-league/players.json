@@ -1247,6 +1247,7 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 5
      }
     },
@@ -1257,6 +1258,7 @@
      "penalties": 2,
      "by_competition": {
       "EFL Cup": 2,
+      "Premier League": 0,
       "league": 3
      }
     },
@@ -1267,6 +1269,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 5
      }
     },
@@ -1277,6 +1280,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 3
      }
     },
@@ -1287,7 +1291,19 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 3,
+      "Premier League": 0,
       "league": 0
+     }
+    },
+    {
+     "player_id": "Emmanuel Emegha",
+     "player": "Emmanuel Emegha",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "Premier League": 2,
+      "league": 1
      }
     },
     {
@@ -1297,17 +1313,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 2
-     }
-    },
-    {
-     "player_id": "Emmanuel Emegha",
-     "player": "Emmanuel Emegha",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "league": 1
      }
     },
     {
@@ -1317,6 +1324,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -1327,6 +1335,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 0
      }
     }
@@ -3523,12 +3532,33 @@
    "matches_complete": 11,
    "all_competitions": [
     {
+     "player_id": "Morgan Gibbs-White",
+     "player": "Morgan Gibbs-White",
+     "goals": 3,
+     "penalties": 2,
+     "by_competition": {
+      "Premier League": 2,
+      "league": 1
+     }
+    },
+    {
      "player_id": "Liam Delap",
      "player": "Liam Delap",
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "Premier League": 0,
       "league": 3
+     }
+    },
+    {
+     "player_id": "Igor Jesus (footballer, born 2001)",
+     "player": "Igor Jesus",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "Premier League": 1,
+      "league": 1
      }
     },
     {
@@ -3537,16 +3567,8 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "Premier League": 0,
       "league": 2
-     }
-    },
-    {
-     "player_id": "Igor Jesus (footballer, born 2001)",
-     "player": "Igor Jesus",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "league": 1
      }
     },
     {
@@ -3555,15 +3577,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Morgan Gibbs-White",
-     "player": "Morgan Gibbs-White",
-     "goals": 1,
-     "penalties": 1,
-     "by_competition": {
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -3573,6 +3587,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Premier League": 0,
       "league": 1
      }
     }
