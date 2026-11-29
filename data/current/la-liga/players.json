@@ -349,23 +349,25 @@
    "matches_complete": 13,
    "all_competitions": [
     {
+     "player_id": "Álex Grimaldo",
+     "player": "Álex Grimaldo",
+     "goals": 6,
+     "penalties": 4,
+     "by_competition": {
+      "La Liga": 1,
+      "UEFA Champions League": 0,
+      "league": 5
+     }
+    },
+    {
      "player_id": "Álex Baena",
      "player": "Álex Baena",
      "goals": 6,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 6
-     }
-    },
-    {
-     "player_id": "Álex Grimaldo",
-     "player": "Álex Grimaldo",
-     "goals": 5,
-     "penalties": 3,
-     "by_competition": {
-      "UEFA Champions League": 0,
-      "league": 5
      }
     },
     {
@@ -374,6 +376,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 4
      }
@@ -381,11 +384,23 @@
     {
      "player_id": "Julián Alvarez",
      "player": "Julián Alvarez",
+     "goals": 4,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "UEFA Champions League": 2,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Lee Kang-in",
+     "player": "Lee Kang-in",
      "goals": 3,
      "penalties": 0,
      "by_competition": {
-      "UEFA Champions League": 2,
-      "league": 1
+      "La Liga": 1,
+      "UEFA Champions League": 0,
+      "league": 2
      }
     },
     {
@@ -394,6 +409,7 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 3
      }
@@ -404,18 +420,9 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Lee Kang-in",
-     "player": "Lee Kang-in",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "UEFA Champions League": 0,
-      "league": 2
      }
     },
     {
@@ -424,6 +431,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -434,6 +442,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -444,6 +453,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -454,6 +464,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -464,6 +475,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -474,6 +486,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -484,6 +497,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -1416,7 +1430,18 @@
      "goals": 6,
      "penalties": 1,
      "by_competition": {
+      "La Liga": 0,
       "league": 6
+     }
+    },
+    {
+     "player_id": "Buba Sangaré",
+     "player": "Buba Sangaré",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "league": 1
      }
     },
     {
@@ -1425,6 +1450,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "league": 2
      }
     },
@@ -1434,24 +1460,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Facundo Buonanotte",
-     "player": "Facundo Buonanotte",
-     "goals": 1,
-     "penalties": 1,
-     "by_competition": {
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Buba Sangaré",
-     "player": "Buba Sangaré",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
+      "La Liga": 0,
       "league": 1
      }
     },
@@ -1461,6 +1470,17 @@
      "goals": 1,
      "penalties": 1,
      "by_competition": {
+      "La Liga": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Facundo Buonanotte",
+     "player": "Facundo Buonanotte",
+     "goals": 1,
+     "penalties": 1,
+     "by_competition": {
+      "La Liga": 0,
       "league": 1
      }
     },
@@ -1470,7 +1490,18 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Martim Neto",
+     "player": "Martim Neto",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "league": 0
      }
     },
     {
@@ -1479,6 +1510,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "league": 1
      }
     },
@@ -1488,6 +1520,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "league": 1
      }
     }
@@ -2301,9 +2334,10 @@
     {
      "player_id": "Kylian Mbappé",
      "player": "Kylian Mbappé",
-     "goals": 19,
+     "goals": 20,
      "penalties": 3,
      "by_competition": {
+      "La Liga": 1,
       "UEFA Champions League": 6,
       "league": 13
      }
@@ -2314,6 +2348,7 @@
      "goals": 7,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -2324,6 +2359,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2334,6 +2370,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2344,6 +2381,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2354,6 +2392,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 1
      }
@@ -2364,6 +2403,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -2374,6 +2414,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -2384,6 +2425,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -2394,6 +2436,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -2404,6 +2447,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2536,10 +2580,11 @@
     {
      "player_id": "Yassir Zabiri",
      "player": "Yassir Zabiri",
-     "goals": 11,
+     "goals": 12,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 1,
       "league": 11
      }
     },
@@ -2550,7 +2595,19 @@
      "penalties": 1,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "league": 3
+     }
+    },
+    {
+     "player_id": "Pablo García (footballer, born 2006)",
+     "player": "Pablo García",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 2,
+      "league": 1
      }
     },
     {
@@ -2560,6 +2617,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 2,
+      "La Liga": 0,
       "league": 0
      }
     },
@@ -2570,16 +2628,7 @@
      "penalties": 1,
      "by_competition": {
       "Copa del Rey": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Iker Luque",
-     "player": "Iker Luque",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
+      "La Liga": 0,
       "league": 1
      }
     },
@@ -2590,6 +2639,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "league": 1
      }
     },
@@ -2600,16 +2650,18 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "league": 1
      }
     },
     {
-     "player_id": "Pablo García (footballer, born 2006)",
-     "player": "Pablo García",
+     "player_id": "Iker Luque",
+     "player": "Iker Luque",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "league": 1
      }
     },
@@ -2620,6 +2672,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "league": 1
      }
     }

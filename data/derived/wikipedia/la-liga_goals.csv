@@ -16488,6 +16488,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-09,Manchester City,Pre-season and friendlies,"Jorge Domínguez (footballer, born 2009)",Jorge Domínguez,43,False,False,False,la-liga,2026,Ath Madrid
 2026-08-14,Marseille,Pre-season and friendlies,Rodri Mendoza,Rodri Mendoza,39,False,False,False,la-liga,2026,Ath Madrid
 2026-08-14,Marseille,Pre-season and friendlies,Carlos Martín (footballer),Carlos Martín,78,False,False,False,la-liga,2026,Ath Madrid
+2026-11-29,Elche,La Liga,Álex Grimaldo,Álex Grimaldo,5,True,False,False,la-liga,2026,Ath Madrid
+2026-11-29,Elche,La Liga,Lee Kang-in,Lee Kang-in,7,False,False,False,la-liga,2026,Ath Madrid
+2026-11-29,Elche,La Liga,Julián Alvarez,Julián Alvarez,41,False,False,False,la-liga,2026,Ath Madrid
 2026-09-09,Liverpool {{fbaicon|ENG}},UEFA Champions League,Marcos Llorente,Marcos Llorente,17,False,False,False,la-liga,2026,Ath Madrid
 2026-10-13,{{fbaicon|ENG}} Manchester United,UEFA Champions League,Pablo Barrios (footballer),Pablo Barrios,1,False,False,False,la-liga,2026,Ath Madrid
 2026-10-13,{{fbaicon|ENG}} Manchester United,UEFA Champions League,Ademola Lookman,Ademola Lookman,79,False,False,False,la-liga,2026,Ath Madrid
@@ -16647,6 +16650,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-08,Toulouse,Pre-season and friendlies,Germán Valera,Germán Valera,14,False,False,False,la-liga,2026,Elche
 2026-08-08,Toulouse,Pre-season and friendlies,Grady Diangana,Grady Diangana,83,False,False,False,la-liga,2026,Elche
 2026-08-08,Toulouse,Pre-season and friendlies,Fer Niño,Fer Niño,90+1,False,False,False,la-liga,2026,Elche
+2026-11-29,Atlético Madrid,La Liga,Martim Neto,Martim Neto,26,False,False,False,la-liga,2026,Elche
+2026-11-29,Atlético Madrid,La Liga,Buba Sangaré,Buba Sangaré,48,False,False,False,la-liga,2026,Elche
 2026-08-16,Levante,league,"Roberto Fernández (footballer, born 2002)",Roberto Fernández,5,False,False,True,la-liga,2026,Espanol
 2026-08-16,Levante,league,"Roberto Fernández (footballer, born 2002)",Roberto Fernández,40,False,False,True,la-liga,2026,Espanol
 2026-08-16,Levante,league,Tyrhys Dolan,Tyrhys Dolan,80,False,False,True,la-liga,2026,Espanol
@@ -16771,6 +16776,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Kylian Mbappé,Kylian Mbappé,6,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Dean Huijsen,Dean Huijsen,20,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Carlos Espí,Carlos Espí,57,False,False,False,la-liga,2026,Real Madrid
+2026-11-28,Alavés,La Liga,Kylian Mbappé,Kylian Mbappé,69,False,False,False,la-liga,2026,Real Madrid
 2026-09-08,{{fbaicon|ITA}} Inter Milan,UEFA Champions League,Kylian Mbappé,Kylian Mbappé,14,False,False,False,la-liga,2026,Real Madrid
 2026-09-08,{{fbaicon|ITA}} Inter Milan,UEFA Champions League,Federico Valverde,Federico Valverde,23,False,False,False,la-liga,2026,Real Madrid
 2026-10-14,Roma {{fbaicon|ITA}},UEFA Champions League,Kylian Mbappé,Kylian Mbappé,25,False,False,False,la-liga,2026,Real Madrid
@@ -16809,6 +16815,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-22,Sociedad,league,Yassir Zabiri,Yassir Zabiri,6,False,False,True,la-liga,2026,Santander
 2026-11-22,Sociedad,league,Yassir Zabiri,Yassir Zabiri,8,False,False,True,la-liga,2026,Santander
 2026-11-22,Sociedad,league,Sergio Canales,Sergio Canales,68,True,False,True,la-liga,2026,Santander
+2026-11-27,Levante UD,La Liga,"Pablo García (footballer, born 2006)",Pablo García,66,False,False,False,la-liga,2026,Santander
+2026-11-27,Levante UD,La Liga,"Pablo García (footballer, born 2006)",Pablo García,90+5,False,False,False,la-liga,2026,Santander
+2026-11-27,Levante UD,La Liga,Yassir Zabiri,Yassir Zabiri,81,False,False,False,la-liga,2026,Santander
 2026-10-29,Ribadesella,Copa del Rey,Asier Villalibre,Asier Villalibre,48,False,False,False,la-liga,2026,Santander
 2026-10-29,Ribadesella,Copa del Rey,Asier Villalibre,Asier Villalibre,63,False,False,False,la-liga,2026,Santander
 2026-08-15,Vallecano,league,Jon Guridi,Jon Guridi,52,True,False,True,la-liga,2026,Sevilla
