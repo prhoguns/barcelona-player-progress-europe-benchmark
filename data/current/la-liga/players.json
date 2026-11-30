@@ -3,7 +3,7 @@
  "clubs": {
   "Alaves": {
    "page": "2026–27 Deportivo Alavés season",
-   "matches_checked": 13,
+   "matches_checked": 14,
    "matches_complete": 12,
    "all_competitions": [
     {
@@ -169,11 +169,11 @@
     62,
     90
    ],
-   "status": "Wikipedia scorers add up for 12 of 13 league matches, so player forecasts are withheld until the page is complete."
+   "status": "Wikipedia scorers add up for 12 of 14 league matches, so player forecasts are withheld until the page is complete."
   },
   "Ath Bilbao": {
    "page": "2026–27 Athletic Bilbao season",
-   "matches_checked": 12,
+   "matches_checked": 13,
    "matches_complete": 12,
    "all_competitions": [
     {
@@ -266,87 +266,12 @@
     45,
     84
    ],
-   "status": "ok",
-   "forecasts": [
-    {
-     "player_id": "Álex Berenguer",
-     "player": "Álex Berenguer",
-     "goals": 4,
-     "previous_share": null,
-     "projected": 7.4243,
-     "low": 4.0,
-     "high": 12.0
-    },
-    {
-     "player_id": "Aitor Paredes",
-     "player": "Aitor Paredes",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 3.7121,
-     "low": 2.0,
-     "high": 6.0
-    },
-    {
-     "player_id": "Nico Williams",
-     "player": "Nico Williams",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 3.7121,
-     "low": 2.0,
-     "high": 6.0
-    },
-    {
-     "player_id": "Iñaki Williams",
-     "player": "Iñaki Williams",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 3.7121,
-     "low": 2.0,
-     "high": 6.0
-    },
-    {
-     "player_id": "Robert Navarro (footballer)",
-     "player": "Robert Navarro",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 3.7121,
-     "low": 2.0,
-     "high": 6.0
-    },
-    {
-     "player_id": "Oihan Sancet",
-     "player": "Oihan Sancet",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8561,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Víctor Chust",
-     "player": "Víctor Chust",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8561,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Yuri Berchiche",
-     "player": "Yuri Berchiche",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8561,
-     "low": 1.0,
-     "high": 3.0
-    }
-   ],
-   "unassigned_remaining": 20.5457
+   "status": "Wikipedia scorers add up for 12 of 13 league matches, so player forecasts are withheld until the page is complete."
   },
   "Ath Madrid": {
    "page": "2026–27 Atlético Madrid season",
-   "matches_checked": 13,
-   "matches_complete": 13,
+   "matches_checked": 14,
+   "matches_complete": 14,
    "all_competitions": [
     {
      "player_id": "Álex Grimaldo",
@@ -354,9 +279,8 @@
      "goals": 6,
      "penalties": 4,
      "by_competition": {
-      "La Liga": 1,
       "UEFA Champions League": 0,
-      "league": 5
+      "league": 6
      }
     },
     {
@@ -365,7 +289,6 @@
      "goals": 6,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 6
      }
@@ -376,7 +299,6 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 4
      }
@@ -387,9 +309,8 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 1,
       "UEFA Champions League": 2,
-      "league": 1
+      "league": 2
      }
     },
     {
@@ -398,9 +319,8 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 1,
       "UEFA Champions League": 0,
-      "league": 2
+      "league": 3
      }
     },
     {
@@ -409,7 +329,6 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 3
      }
@@ -420,7 +339,6 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -431,7 +349,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -442,7 +359,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -453,7 +369,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -464,7 +379,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -475,7 +389,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -486,7 +399,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -497,7 +409,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -529,7 +440,10 @@
     10,
     10,
     30,
-    90
+    90,
+    5,
+    7,
+    41
    ],
    "status": "ok",
    "forecasts": [
@@ -538,61 +452,61 @@
      "player": "Álex Baena",
      "goals": 6,
      "previous_share": 0.0323,
-     "projected": 11.779,
+     "projected": 11.3306,
      "low": 7.0,
-     "high": 19.0
+     "high": 18.0
     },
     {
      "player_id": "Álex Grimaldo",
      "player": "Álex Grimaldo",
-     "goals": 5,
+     "goals": 6,
      "previous_share": null,
-     "projected": 9.524,
-     "low": 5.0,
-     "high": 15.0
+     "projected": 11.0075,
+     "low": 6.0,
+     "high": 17.0
     },
     {
      "player_id": "Giuliano Simeone",
      "player": "Giuliano Simeone",
      "goals": 4,
      "previous_share": 0.0645,
-     "projected": 8.3197,
+     "projected": 7.9845,
      "low": 4.0,
-     "high": 14.0
+     "high": 13.0
     },
     {
      "player_id": "Jonathan David",
      "player": "Jonathan David",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.7144,
+     "projected": 5.5038,
      "low": 3.0,
      "high": 9.0
     },
     {
      "player_id": "Lee Kang-in",
      "player": "Lee Kang-in",
-     "goals": 2,
+     "goals": 3,
      "previous_share": null,
-     "projected": 3.8096,
-     "low": 2.0,
-     "high": 6.0
+     "projected": 5.5038,
+     "low": 3.0,
+     "high": 9.0
     },
     {
      "player_id": "Julián Alvarez",
      "player": "Julián Alvarez",
-     "goals": 1,
+     "goals": 2,
      "previous_share": 0.129,
-     "projected": 3.3058,
-     "low": 1.0,
-     "high": 6.0
+     "projected": 4.9614,
+     "low": 2.0,
+     "high": 9.0
     },
     {
      "player_id": "Ademola Lookman",
      "player": "Ademola Lookman",
      "goals": 1,
      "previous_share": 0.0645,
-     "projected": 2.6053,
+     "projected": 2.4807,
      "low": 1.0,
      "high": 5.0
     },
@@ -601,7 +515,7 @@
      "player": "Marc Pubill",
      "goals": 1,
      "previous_share": 0.0161,
-     "projected": 2.0799,
+     "projected": 1.9961,
      "low": 1.0,
      "high": 4.0
     },
@@ -610,7 +524,7 @@
      "player": "Robin Le Normand",
      "goals": 1,
      "previous_share": 0.0161,
-     "projected": 2.0799,
+     "projected": 1.9961,
      "low": 1.0,
      "high": 4.0
     },
@@ -619,7 +533,7 @@
      "player": "Cristian Romero",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.9048,
+     "projected": 1.8346,
      "low": 1.0,
      "high": 3.0
     },
@@ -628,36 +542,36 @@
      "player": "Johnny Cardoso",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.9048,
+     "projected": 1.8346,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 18.2126
+   "unassigned_remaining": 16.7995
   },
   "Barcelona": {
    "page": "2026–27 FC Barcelona season",
-   "matches_checked": 13,
-   "matches_complete": 13,
+   "matches_checked": 14,
+   "matches_complete": 14,
    "all_competitions": [
     {
      "player_id": "Raphinha",
      "player": "Raphinha",
-     "goals": 19,
+     "goals": 22,
      "penalties": 3,
      "by_competition": {
       "UEFA Champions League": 4,
-      "league": 15
+      "league": 18
      }
     },
     {
      "player_id": "Lamine Yamal",
      "player": "Lamine Yamal",
-     "goals": 13,
+     "goals": 14,
      "penalties": 1,
      "by_competition": {
       "UEFA Champions League": 3,
-      "league": 10
+      "league": 11
      }
     },
     {
@@ -723,11 +637,11 @@
     {
      "player_id": "Dani Olmo",
      "player": "Dani Olmo",
-     "goals": 1,
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
       "UEFA Champions League": 0,
-      "league": 1
+      "league": 2
      }
     },
     {
@@ -829,52 +743,66 @@
     45,
     66,
     57,
-    61
+    61,
+    2,
+    20,
+    50,
+    83,
+    90
    ],
    "status": "ok",
    "forecasts": [
     {
      "player_id": "Raphinha",
      "player": "Raphinha",
-     "goals": 15,
+     "goals": 18,
      "previous_share": 0.1368,
-     "projected": 29.8906,
-     "low": 17.0,
-     "high": 46.0
+     "projected": 34.3161,
+     "low": 21.0,
+     "high": 52.0
     },
     {
      "player_id": "Lamine Yamal",
      "player": "Lamine Yamal",
-     "goals": 10,
+     "goals": 11,
      "previous_share": 0.1684,
-     "projected": 20.7559,
-     "low": 12.0,
-     "high": 33.0
+     "projected": 21.8162,
+     "low": 13.0,
+     "high": 34.0
     },
     {
      "player_id": "Fermín López",
      "player": "Fermín López",
      "goals": 8,
      "previous_share": 0.0632,
-     "projected": 15.8362,
+     "projected": 15.2749,
      "low": 9.0,
-     "high": 25.0
+     "high": 24.0
     },
     {
      "player_id": "Gabriel Jesus",
      "player": "Gabriel Jesus",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.6843,
+     "projected": 5.492,
      "low": 3.0,
      "high": 9.0
+    },
+    {
+     "player_id": "Dani Olmo",
+     "player": "Dani Olmo",
+     "goals": 2,
+     "previous_share": 0.0737,
+     "projected": 4.3958,
+     "low": 2.0,
+     "high": 8.0
     },
     {
      "player_id": "Anthony Gordon (footballer)",
      "player": "Anthony Gordon",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.7895,
+     "projected": 3.6613,
      "low": 2.0,
      "high": 6.0
     },
@@ -883,25 +811,16 @@
      "player": "Karim Adeyemi",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.7895,
+     "projected": 3.6613,
      "low": 2.0,
      "high": 6.0
-    },
-    {
-     "player_id": "Dani Olmo",
-     "player": "Dani Olmo",
-     "goals": 1,
-     "previous_share": 0.0737,
-     "projected": 2.6859,
-     "low": 1.0,
-     "high": 5.0
     },
     {
      "player_id": "João Cancelo",
      "player": "João Cancelo",
      "goals": 1,
      "previous_share": 0.0211,
-     "projected": 2.1208,
+     "projected": 2.0405,
      "low": 1.0,
      "high": 4.0
     },
@@ -910,7 +829,7 @@
      "player": "Pedri",
      "goals": 1,
      "previous_share": 0.0211,
-     "projected": 2.1208,
+     "projected": 2.0405,
      "low": 1.0,
      "high": 4.0
     },
@@ -919,7 +838,7 @@
      "player": "Jules Koundé",
      "goals": 1,
      "previous_share": 0.0105,
-     "projected": 2.0078,
+     "projected": 1.9356,
      "low": 1.0,
      "high": 4.0
     },
@@ -928,7 +847,7 @@
      "player": "Gerard Martín",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8948,
+     "projected": 1.8307,
      "low": 1.0,
      "high": 3.0
     },
@@ -937,7 +856,7 @@
      "player": "Eric Garcia",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8948,
+     "projected": 1.8307,
      "low": 1.0,
      "high": 3.0
     },
@@ -946,7 +865,7 @@
      "player": "Rodri",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8948,
+     "projected": 1.8307,
      "low": 1.0,
      "high": 3.0
     },
@@ -955,17 +874,17 @@
      "player": "Xavi Espart",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8948,
+     "projected": 1.8307,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 18.8464
+   "unassigned_remaining": 17.4966
   },
   "Betis": {
    "page": "2026–27 Real Betis season",
-   "matches_checked": 13,
-   "matches_complete": 13,
+   "matches_checked": 14,
+   "matches_complete": 14,
    "all_competitions": [
     {
      "player_id": "Cucho Hernández",
@@ -1127,7 +1046,7 @@
      "player": "Abde Ezzalzouli",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.6201,
+     "projected": 5.4774,
      "low": 3.0,
      "high": 9.0
     },
@@ -1136,7 +1055,7 @@
      "player": "Marc Bartra",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.6201,
+     "projected": 5.4774,
      "low": 3.0,
      "high": 9.0
     },
@@ -1145,7 +1064,7 @@
      "player": "Rodrigo Riquelme",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.6201,
+     "projected": 5.4774,
      "low": 3.0,
      "high": 9.0
     },
@@ -1154,7 +1073,7 @@
      "player": "Cucho Hernández",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.7467,
+     "projected": 3.6516,
      "low": 2.0,
      "high": 6.0
     },
@@ -1163,7 +1082,7 @@
      "player": "Isco",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.7467,
+     "projected": 3.6516,
      "low": 2.0,
      "high": 6.0
     },
@@ -1172,7 +1091,7 @@
      "player": "Antony",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8734,
+     "projected": 1.8258,
      "low": 1.0,
      "high": 3.0
     },
@@ -1181,7 +1100,7 @@
      "player": "Natan",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8734,
+     "projected": 1.8258,
      "low": 1.0,
      "high": 3.0
     },
@@ -1190,7 +1109,7 @@
      "player": "José Antonio Morante",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8734,
+     "projected": 1.8258,
      "low": 1.0,
      "high": 3.0
     },
@@ -1199,7 +1118,7 @@
      "player": "Pablo Fornals",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8734,
+     "projected": 1.8258,
      "low": 1.0,
      "high": 3.0
     },
@@ -1208,7 +1127,7 @@
      "player": "Pablo García",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8734,
+     "projected": 1.8258,
      "low": 1.0,
      "high": 3.0
     },
@@ -1217,7 +1136,7 @@
      "player": "Troy Parrott",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8734,
+     "projected": 1.8258,
      "low": 1.0,
      "high": 3.0
     },
@@ -1226,16 +1145,16 @@
      "player": "Valentín Gómez",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.8734,
+     "projected": 1.8258,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 21.8338
+   "unassigned_remaining": 20.6452
   },
   "Celta": {
    "page": "2026–27 RC Celta de Vigo season",
-   "matches_checked": 13,
+   "matches_checked": 14,
    "matches_complete": 13,
    "all_competitions": [
     {
@@ -1342,87 +1261,12 @@
     71,
     6
    ],
-   "status": "ok",
-   "forecasts": [
-    {
-     "player_id": "Pablo Durán",
-     "player": "Pablo Durán",
-     "goals": 3,
-     "previous_share": 0.0377,
-     "projected": 6.1322,
-     "low": 3.0,
-     "high": 10.0
-    },
-    {
-     "player_id": "Ferran Jutglà",
-     "player": "Ferran Jutglà",
-     "goals": 2,
-     "previous_share": 0.1509,
-     "projected": 5.4574,
-     "low": 2.0,
-     "high": 10.0
-    },
-    {
-     "player_id": "Iago Aspas",
-     "player": "Iago Aspas",
-     "goals": 1,
-     "previous_share": 0.0943,
-     "projected": 2.9341,
-     "low": 1.0,
-     "high": 6.0
-    },
-    {
-     "player_id": "Ilaix Moriba",
-     "player": "Ilaix Moriba",
-     "goals": 1,
-     "previous_share": 0.0377,
-     "projected": 2.3179,
-     "low": 1.0,
-     "high": 4.0
-    },
-    {
-     "player_id": "Miguel Román (footballer)",
-     "player": "Miguel Román",
-     "goals": 1,
-     "previous_share": 0.0189,
-     "projected": 2.1125,
-     "low": 1.0,
-     "high": 4.0
-    },
-    {
-     "player_id": "Carl Starfelt",
-     "player": "Carl Starfelt",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.9071,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Hugo González (Spanish footballer)",
-     "player": "Hugo González",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.9071,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Javi Rodríguez (footballer)",
-     "player": "Javi Rodríguez",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.9071,
-     "low": 1.0,
-     "high": 3.0
-    }
-   ],
-   "unassigned_remaining": 18.0743
+   "status": "Wikipedia scorers add up for 13 of 14 league matches, so player forecasts are withheld until the page is complete."
   },
   "Elche": {
    "page": "2026–27 Elche CF season",
-   "matches_checked": 13,
-   "matches_complete": 13,
+   "matches_checked": 14,
+   "matches_complete": 14,
    "all_competitions": [
     {
      "player_id": "Fer Niño",
@@ -1430,7 +1274,6 @@
      "goals": 6,
      "penalties": 1,
      "by_competition": {
-      "La Liga": 0,
       "league": 6
      }
     },
@@ -1440,8 +1283,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 1,
-      "league": 1
+      "league": 2
      }
     },
     {
@@ -1450,7 +1292,6 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "league": 2
      }
     },
@@ -1460,7 +1301,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -1470,7 +1310,6 @@
      "goals": 1,
      "penalties": 1,
      "by_competition": {
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -1480,7 +1319,6 @@
      "goals": 1,
      "penalties": 1,
      "by_competition": {
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -1490,7 +1328,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -1500,8 +1337,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 1,
-      "league": 0
+      "league": 1
      }
     },
     {
@@ -1510,7 +1346,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -1520,7 +1355,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "league": 1
      }
     }
@@ -1540,7 +1374,9 @@
     23,
     36,
     68,
-    62
+    62,
+    26,
+    48
    ],
    "status": "ok",
    "forecasts": [
@@ -1549,52 +1385,52 @@
      "player": "Fer Niño",
      "goals": 6,
      "previous_share": null,
-     "projected": 10.4609,
+     "projected": 10.1743,
      "low": 6.0,
-     "high": 16.0
+     "high": 15.0
     },
     {
      "player_id": "Germán Valera",
      "player": "Germán Valera",
      "goals": 2,
      "previous_share": 0.0816,
-     "projected": 4.2153,
+     "projected": 4.0729,
      "low": 2.0,
      "high": 7.0
+    },
+    {
+     "player_id": "Buba Sangaré",
+     "player": "Buba Sangaré",
+     "goals": 2,
+     "previous_share": null,
+     "projected": 3.3914,
+     "low": 2.0,
+     "high": 6.0
+    },
+    {
+     "player_id": "Martim Neto",
+     "player": "Martim Neto",
+     "goals": 1,
+     "previous_share": 0.0408,
+     "projected": 2.0365,
+     "low": 1.0,
+     "high": 4.0
     },
     {
      "player_id": "Marc Aguado",
      "player": "Marc Aguado",
      "goals": 1,
      "previous_share": 0.0204,
-     "projected": 1.9256,
+     "projected": 1.8661,
      "low": 1.0,
-     "high": 4.0
+     "high": 3.0
     },
     {
      "player_id": "Abiel Osorio",
      "player": "Abiel Osorio",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7435,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Buba Sangaré",
-     "player": "Buba Sangaré",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7435,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Federico Redondo",
-     "player": "Federico Redondo",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7435,
+     "projected": 1.6957,
      "low": 1.0,
      "high": 3.0
     },
@@ -1603,7 +1439,16 @@
      "player": "Facundo Buonanotte",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7435,
+     "projected": 1.6957,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Federico Redondo",
+     "player": "Federico Redondo",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6957,
      "low": 1.0,
      "high": 3.0
     },
@@ -1612,7 +1457,7 @@
      "player": "Roy Revivo",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7435,
+     "projected": 1.6957,
      "low": 1.0,
      "high": 3.0
     },
@@ -1621,12 +1466,12 @@
      "player": "Thomas Lemar",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7435,
+     "projected": 1.6957,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 16.9333
+   "unassigned_remaining": 15.5044
   },
   "Espanol": {
    "page": "2026–27 RCD Espanyol season",
@@ -1736,7 +1581,7 @@
      "player": "Roberto Fernández",
      "goals": 7,
      "previous_share": null,
-     "projected": 12.0235,
+     "projected": 12.0506,
      "low": 7.0,
      "high": 18.0
     },
@@ -1745,7 +1590,7 @@
      "player": "Edu Expósito",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7176,
+     "projected": 1.7215,
      "low": 1.0,
      "high": 3.0
     },
@@ -1754,7 +1599,7 @@
      "player": "Bryan Zaragoza",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7176,
+     "projected": 1.7215,
      "low": 1.0,
      "high": 3.0
     },
@@ -1763,7 +1608,7 @@
      "player": "Leandro Cabrera",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7176,
+     "projected": 1.7215,
      "low": 1.0,
      "high": 3.0
     },
@@ -1772,7 +1617,7 @@
      "player": "Marcos Fernández",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7176,
+     "projected": 1.7215,
      "low": 1.0,
      "high": 3.0
     },
@@ -1781,7 +1626,7 @@
      "player": "Tyrhys Dolan",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7176,
+     "projected": 1.7215,
      "low": 1.0,
      "high": 3.0
     },
@@ -1790,12 +1635,12 @@
      "player": "Álex Calatrava",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7176,
+     "projected": 1.7215,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 17.941
+   "unassigned_remaining": 18.038
   },
   "Getafe": {
    "page": "2026–27 Getafe CF season",
@@ -1919,7 +1764,7 @@
      "player": "Martín Satriano",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.047,
+     "projected": 5.0626,
      "low": 3.0,
      "high": 8.0
     },
@@ -1928,7 +1773,7 @@
      "player": "Enes Ünal",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.3647,
+     "projected": 3.3751,
      "low": 2.0,
      "high": 5.0
     },
@@ -1937,7 +1782,7 @@
      "player": "Iván Azón",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6823,
+     "projected": 1.6875,
      "low": 1.0,
      "high": 3.0
     },
@@ -1946,7 +1791,7 @@
      "player": "Orel Mangala",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6823,
+     "projected": 1.6875,
      "low": 1.0,
      "high": 3.0
     },
@@ -1955,12 +1800,12 @@
      "player": "Ramon Terrats",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6823,
+     "projected": 1.6875,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 16.3761
+   "unassigned_remaining": 16.5006
   },
   "La Coruna": {
    "page": "2026–27 Deportivo de La Coruña season",
@@ -1972,7 +1817,7 @@
   },
   "Levante": {
    "page": "2026–27 Levante UD season",
-   "matches_checked": 13,
+   "matches_checked": 14,
    "matches_complete": 12,
    "all_competitions": [
     {
@@ -2075,11 +1920,11 @@
     90,
     22
    ],
-   "status": "Wikipedia scorers add up for 12 of 13 league matches, so player forecasts are withheld until the page is complete."
+   "status": "Wikipedia scorers add up for 12 of 14 league matches, so player forecasts are withheld until the page is complete."
   },
   "Malaga": {
    "page": "2026–27 Málaga CF season",
-   "matches_checked": 13,
+   "matches_checked": 14,
    "matches_complete": 13,
    "all_competitions": [
     {
@@ -2144,50 +1989,11 @@
     68,
     28
    ],
-   "status": "ok",
-   "forecasts": [
-    {
-     "player_id": "Adrián Niño",
-     "player": "Adrián Niño",
-     "goals": 5,
-     "previous_share": null,
-     "projected": 8.7647,
-     "low": 5.0,
-     "high": 14.0
-    },
-    {
-     "player_id": "Carlos Dotor",
-     "player": "Carlos Dotor",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 3.5059,
-     "low": 2.0,
-     "high": 6.0
-    },
-    {
-     "player_id": "Chupete",
-     "player": "Chupete",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7529,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Pablo Martínez (Spanish footballer)",
-     "player": "Pablo Martínez",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7529,
-     "low": 1.0,
-     "high": 3.0
-    }
-   ],
-   "unassigned_remaining": 18.0707
+   "status": "Wikipedia scorers add up for 13 of 14 league matches, so player forecasts are withheld until the page is complete."
   },
   "Osasuna": {
    "page": "2026–27 CA Osasuna season",
-   "matches_checked": 13,
+   "matches_checked": 14,
    "matches_complete": 13,
    "all_competitions": [
     {
@@ -2276,60 +2082,12 @@
     90,
     20
    ],
-   "status": "ok",
-   "forecasts": [
-    {
-     "player_id": "Ante Budimir",
-     "player": "Ante Budimir",
-     "goals": 9,
-     "previous_share": null,
-     "projected": 15.9861,
-     "low": 10.0,
-     "high": 24.0
-    },
-    {
-     "player_id": "Alejandro Catena",
-     "player": "Alejandro Catena",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7762,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Asier Osambela",
-     "player": "Asier Osambela",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7762,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Kike Barja",
-     "player": "Kike Barja",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7762,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Raúl García (footballer, born 2000)",
-     "player": "Raúl García",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7762,
-     "low": 1.0,
-     "high": 3.0
-    }
-   ],
-   "unassigned_remaining": 18.6297
+   "status": "Wikipedia scorers add up for 13 of 14 league matches, so player forecasts are withheld until the page is complete."
   },
   "Real Madrid": {
    "page": "2026–27 Real Madrid CF season",
-   "matches_checked": 13,
-   "matches_complete": 13,
+   "matches_checked": 14,
+   "matches_complete": 14,
    "all_competitions": [
     {
      "player_id": "Kylian Mbappé",
@@ -2337,9 +2095,8 @@
      "goals": 20,
      "penalties": 3,
      "by_competition": {
-      "La Liga": 1,
       "UEFA Champions League": 6,
-      "league": 13
+      "league": 14
      }
     },
     {
@@ -2348,7 +2105,6 @@
      "goals": 7,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -2359,7 +2115,6 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2370,7 +2125,6 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2381,7 +2135,6 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2392,7 +2145,6 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 1
      }
@@ -2403,7 +2155,6 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -2414,7 +2165,6 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -2425,7 +2175,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -2436,7 +2185,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -2447,7 +2195,6 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2484,70 +2231,71 @@
     36,
     75,
     66,
-    85
+    85,
+    69
    ],
    "status": "ok",
    "forecasts": [
     {
      "player_id": "Kylian Mbappé",
      "player": "Kylian Mbappé",
-     "goals": 13,
+     "goals": 14,
      "previous_share": 0.3247,
-     "projected": 29.2795,
-     "low": 16.0,
-     "high": 47.0
+     "projected": 30.1691,
+     "low": 17.0,
+     "high": 48.0
     },
     {
      "player_id": "Jude Bellingham",
      "player": "Jude Bellingham",
      "goals": 5,
      "previous_share": 0.0779,
-     "projected": 10.7185,
+     "projected": 10.3623,
      "low": 6.0,
-     "high": 18.0
+     "high": 17.0
     },
     {
      "player_id": "Arda Güler",
      "player": "Arda Güler",
      "goals": 3,
      "previous_share": 0.0519,
-     "projected": 6.4911,
+     "projected": 6.2737,
      "low": 3.0,
-     "high": 11.0
+     "high": 10.0
     },
     {
      "player_id": "Yan Diomande",
      "player": "Yan Diomande",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.8905,
+     "projected": 5.7105,
      "low": 3.0,
-     "high": 10.0
+     "high": 9.0
     },
     {
      "player_id": "Carlos Espí",
      "player": "Carlos Espí",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.8905,
+     "projected": 5.7105,
      "low": 3.0,
-     "high": 10.0
+     "high": 9.0
     },
     {
      "player_id": "Vinícius Júnior",
      "player": "Vinícius Júnior",
      "goals": 1,
      "previous_share": 0.2078,
-     "projected": 4.366,
+     "projected": 4.1564,
      "low": 1.0,
-     "high": 9.0
+     "high": 8.0
     },
     {
      "player_id": "Federico Valverde",
      "player": "Federico Valverde",
      "goals": 1,
      "previous_share": 0.0649,
-     "projected": 2.7143,
+     "projected": 2.6075,
      "low": 1.0,
      "high": 5.0
     },
@@ -2556,7 +2304,7 @@
      "player": "Álvaro Carreras",
      "goals": 1,
      "previous_share": 0.026,
-     "projected": 2.2638,
+     "projected": 2.1851,
      "low": 1.0,
      "high": 4.0
     },
@@ -2565,17 +2313,17 @@
      "player": "Antonio Rüdiger",
      "goals": 1,
      "previous_share": 0.013,
-     "projected": 2.1137,
+     "projected": 2.0443,
      "low": 1.0,
      "high": 4.0
     }
    ],
-   "unassigned_remaining": 16.1919
+   "unassigned_remaining": 15.1835
   },
   "Santander": {
    "page": "2026–27 Racing de Santander season",
-   "matches_checked": 13,
-   "matches_complete": 13,
+   "matches_checked": 14,
+   "matches_complete": 14,
    "all_competitions": [
     {
      "player_id": "Yassir Zabiri",
@@ -2584,8 +2332,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "La Liga": 1,
-      "league": 11
+      "league": 12
      }
     },
     {
@@ -2595,7 +2342,6 @@
      "penalties": 1,
      "by_competition": {
       "Copa del Rey": 0,
-      "La Liga": 0,
       "league": 3
      }
     },
@@ -2606,8 +2352,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "La Liga": 2,
-      "league": 1
+      "league": 3
      }
     },
     {
@@ -2617,7 +2362,6 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 2,
-      "La Liga": 0,
       "league": 0
      }
     },
@@ -2628,7 +2372,6 @@
      "penalties": 1,
      "by_competition": {
       "Copa del Rey": 0,
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -2639,7 +2382,6 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -2650,7 +2392,6 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -2661,7 +2402,6 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "La Liga": 0,
       "league": 1
      }
     },
@@ -2672,7 +2412,6 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "La Liga": 0,
       "league": 1
      }
     }
@@ -2697,25 +2436,37 @@
     60,
     6,
     8,
-    68
+    68,
+    66,
+    90,
+    81
    ],
    "status": "ok",
    "forecasts": [
     {
      "player_id": "Yassir Zabiri",
      "player": "Yassir Zabiri",
-     "goals": 11,
+     "goals": 12,
      "previous_share": null,
-     "projected": 18.3301,
-     "low": 12.0,
-     "high": 27.0
+     "projected": 19.4736,
+     "low": 13.0,
+     "high": 28.0
+    },
+    {
+     "player_id": "Pablo García (footballer, born 2006)",
+     "player": "Pablo García",
+     "goals": 3,
+     "previous_share": null,
+     "projected": 4.8684,
+     "low": 3.0,
+     "high": 8.0
     },
     {
      "player_id": "Sergio Canales",
      "player": "Sergio Canales",
      "goals": 3,
      "previous_share": null,
-     "projected": 4.9991,
+     "projected": 4.8684,
      "low": 3.0,
      "high": 8.0
     },
@@ -2724,16 +2475,7 @@
      "player": "Andrés Martín",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6664,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Iker Luque",
-     "player": "Iker Luque",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.6664,
+     "projected": 1.6228,
      "low": 1.0,
      "high": 3.0
     },
@@ -2742,7 +2484,7 @@
      "player": "Jeanuël Belocian",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6664,
+     "projected": 1.6228,
      "low": 1.0,
      "high": 3.0
     },
@@ -2751,16 +2493,16 @@
      "player": "Iván Martín",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6664,
+     "projected": 1.6228,
      "low": 1.0,
      "high": 3.0
     },
     {
-     "player_id": "Pablo García (footballer, born 2006)",
-     "player": "Pablo García",
+     "player_id": "Iker Luque",
+     "player": "Iker Luque",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6664,
+     "projected": 1.6228,
      "low": 1.0,
      "high": 3.0
     },
@@ -2769,38 +2511,38 @@
      "player": "Maguette Gueye",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6664,
+     "projected": 1.6228,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 15.9929
+   "unassigned_remaining": 14.9472
   },
   "Sevilla": {
    "page": "2026–27 Sevilla FC season",
-   "matches_checked": 13,
-   "matches_complete": 13,
+   "matches_checked": 14,
+   "matches_complete": 14,
    "all_competitions": [
     {
      "player_id": "Isaac Romero",
      "player": "Isaac Romero",
-     "goals": 4,
+     "goals": 5,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
       "Mid-season": 1,
-      "league": 3
+      "league": 4
      }
     },
     {
      "player_id": "Félix Correia",
      "player": "Félix Correia",
-     "goals": 2,
+     "goals": 3,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
       "Mid-season": 0,
-      "league": 2
+      "league": 3
      }
     },
     {
@@ -2815,8 +2557,8 @@
      }
     },
     {
-     "player_id": "Robbie Ure",
-     "player": "Robbie Ure",
+     "player_id": "Rubén Vargas",
+     "player": "Rubén Vargas",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
@@ -2848,8 +2590,30 @@
      }
     },
     {
-     "player_id": "Juan Iglesias",
-     "player": "Juan Iglesias",
+     "player_id": "Youssouf Fofana (footballer, born 1999)",
+     "player": "Youssouf Fofana",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "Mid-season": 0,
+      "league": 2
+     }
+    },
+    {
+     "player_id": "Robbie Ure",
+     "player": "Robbie Ure",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 1,
+      "Mid-season": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Chidera Ejuke",
+     "player": "Chidera Ejuke",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -2870,8 +2634,8 @@
      }
     },
     {
-     "player_id": "Chidera Ejuke",
-     "player": "Chidera Ejuke",
+     "player_id": "Juan Iglesias",
+     "player": "Juan Iglesias",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -2905,28 +2669,6 @@
     {
      "player_id": "Oso (footballer)",
      "player": "Oso",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "Mid-season": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Rubén Vargas",
-     "player": "Rubén Vargas",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 1,
-      "Mid-season": 0,
-      "league": 0
-     }
-    },
-    {
-     "player_id": "Youssouf Fofana (footballer, born 1999)",
-     "player": "Youssouf Fofana",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -2954,6 +2696,10 @@
     24,
     82,
     19,
+    90,
+    2,
+    37,
+    84,
     90
    ],
    "status": "ok",
@@ -2961,27 +2707,27 @@
     {
      "player_id": "Isaac Romero",
      "player": "Isaac Romero",
-     "goals": 3,
+     "goals": 4,
      "previous_share": 0.087,
-     "projected": 6.0413,
+     "projected": 7.5004,
+     "low": 4.0,
+     "high": 12.0
+    },
+    {
+     "player_id": "Félix Correia",
+     "player": "Félix Correia",
+     "goals": 3,
+     "previous_share": null,
+     "projected": 5.0821,
      "low": 3.0,
-     "high": 10.0
+     "high": 8.0
     },
     {
      "player_id": "Kike Salas",
      "player": "Kike Salas",
      "goals": 2,
      "previous_share": 0.0435,
-     "projected": 3.8967,
-     "low": 2.0,
-     "high": 7.0
-    },
-    {
-     "player_id": "Félix Correia",
-     "player": "Félix Correia",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 3.5043,
+     "projected": 3.7502,
      "low": 2.0,
      "high": 6.0
     },
@@ -2990,16 +2736,25 @@
      "player": "Miguel Sierra",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.5043,
+     "projected": 3.3881,
      "low": 2.0,
      "high": 6.0
     },
     {
-     "player_id": "Gerard Fernández",
-     "player": "Gerard Fernández",
+     "player_id": "Youssouf Fofana (footballer, born 1999)",
+     "player": "Youssouf Fofana",
+     "goals": 2,
+     "previous_share": null,
+     "projected": 3.3881,
+     "low": 2.0,
+     "high": 6.0
+    },
+    {
+     "player_id": "Rubén Vargas",
+     "player": "Rubén Vargas",
      "goals": 1,
-     "previous_share": 0.0435,
-     "projected": 2.1446,
+     "previous_share": 0.0652,
+     "projected": 2.2372,
      "low": 1.0,
      "high": 4.0
     },
@@ -3008,7 +2763,16 @@
      "player": "Oso",
      "goals": 1,
      "previous_share": 0.0435,
-     "projected": 2.1446,
+     "projected": 2.0561,
+     "low": 1.0,
+     "high": 4.0
+    },
+    {
+     "player_id": "Gerard Fernández",
+     "player": "Gerard Fernández",
+     "goals": 1,
+     "previous_share": 0.0435,
+     "projected": 2.0561,
      "low": 1.0,
      "high": 4.0
     },
@@ -3017,16 +2781,16 @@
      "player": "Chidera Ejuke",
      "goals": 1,
      "previous_share": 0.0217,
-     "projected": 1.9484,
+     "projected": 1.8751,
      "low": 1.0,
-     "high": 4.0
+     "high": 3.0
     },
     {
      "player_id": "Jon Guridi",
      "player": "Jon Guridi",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7522,
+     "projected": 1.694,
      "low": 1.0,
      "high": 3.0
     },
@@ -3035,16 +2799,7 @@
      "player": "Juan Iglesias",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7522,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Manu Bueno",
-     "player": "Manu Bueno",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7522,
+     "projected": 1.694,
      "low": 1.0,
      "high": 3.0
     },
@@ -3053,7 +2808,16 @@
      "player": "Lucas Stassin",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7522,
+     "projected": 1.694,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Manu Bueno",
+     "player": "Manu Bueno",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.694,
      "low": 1.0,
      "high": 3.0
     },
@@ -3062,35 +2826,26 @@
      "player": "Robbie Ure",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7522,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Youssouf Fofana (footballer, born 1999)",
-     "player": "Youssouf Fofana",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7522,
+     "projected": 1.694,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 15.8934
+   "unassigned_remaining": 14.1221
   },
   "Sociedad": {
    "page": "2026–27 Real Sociedad season",
-   "matches_checked": 13,
-   "matches_complete": 10,
+   "matches_checked": 14,
+   "matches_complete": 13,
    "all_competitions": [
     {
      "player_id": "Luka Sučić",
      "player": "Luka Sučić",
-     "goals": 5,
+     "goals": 7,
      "penalties": 0,
      "by_competition": {
       "UEFA Europa League": 2,
-      "league": 3
+      "league": 5
      }
     },
     {
@@ -3100,6 +2855,16 @@
      "penalties": 0,
      "by_competition": {
       "UEFA Europa League": 2,
+      "league": 3
+     }
+    },
+    {
+     "player_id": "Mikel Oyarzabal",
+     "player": "Mikel Oyarzabal",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "UEFA Europa League": 0,
       "league": 3
      }
     },
@@ -3114,13 +2879,13 @@
      }
     },
     {
-     "player_id": "Arsen Zakharyan",
-     "player": "Arsen Zakharyan",
-     "goals": 2,
+     "player_id": "Gonçalo Guedes",
+     "player": "Gonçalo Guedes",
+     "goals": 3,
      "penalties": 0,
      "by_competition": {
-      "UEFA Europa League": 1,
-      "league": 1
+      "UEFA Europa League": 0,
+      "league": 3
      }
     },
     {
@@ -3144,23 +2909,23 @@
      }
     },
     {
-     "player_id": "Gonçalo Guedes",
-     "player": "Gonçalo Guedes",
+     "player_id": "Arsen Zakharyan",
+     "player": "Arsen Zakharyan",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "UEFA Europa League": 0,
-      "league": 2
+      "UEFA Europa League": 1,
+      "league": 1
      }
     },
     {
-     "player_id": "Mikel Oyarzabal",
-     "player": "Mikel Oyarzabal",
-     "goals": 2,
+     "player_id": "Dani Díaz",
+     "player": "Dani Díaz",
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
       "UEFA Europa League": 0,
-      "league": 2
+      "league": 1
      }
     },
     {
@@ -3233,13 +2998,18 @@
     67,
     73,
     6,
-    27
+    27,
+    30,
+    45,
+    60,
+    49,
+    90
    ],
-   "status": "Wikipedia scorers add up for 10 of 13 league matches, so player forecasts are withheld until the page is complete."
+   "status": "Wikipedia scorers add up for 13 of 14 league matches, so player forecasts are withheld until the page is complete."
   },
   "Valencia": {
    "page": "2026–27 Valencia CF season",
-   "matches_checked": 13,
+   "matches_checked": 14,
    "matches_complete": 13,
    "all_competitions": [
     {
@@ -3353,77 +3123,11 @@
     69,
     41
    ],
-   "status": "ok",
-   "forecasts": [
-    {
-     "player_id": "Umar Sadiq",
-     "player": "Umar Sadiq",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 3.6748,
-     "low": 2.0,
-     "high": 6.0
-    },
-    {
-     "player_id": "Dani Raba",
-     "player": "Dani Raba",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8374,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Aaron Mayol",
-     "player": "Aaron Mayol",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8374,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "David Otorbi",
-     "player": "David Otorbi",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8374,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "José Manuel Copete",
-     "player": "José Manuel Copete",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8374,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Luis Rioja",
-     "player": "Luis Rioja",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8374,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Pepelu",
-     "player": "Pepelu",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.8374,
-     "low": 1.0,
-     "high": 3.0
-    }
-   ],
-   "unassigned_remaining": 20.9344
+   "status": "Wikipedia scorers add up for 13 of 14 league matches, so player forecasts are withheld until the page is complete."
   },
   "Vallecano": {
    "page": "2026–27 Rayo Vallecano season",
-   "matches_checked": 12,
+   "matches_checked": 13,
    "matches_complete": 12,
    "all_competitions": [
     {
@@ -3514,79 +3218,22 @@
     36,
     55
    ],
-   "status": "ok",
-   "forecasts": [
-    {
-     "player_id": "Sergio Camello",
-     "player": "Sergio Camello",
-     "goals": 7,
-     "previous_share": null,
-     "projected": 12.5006,
-     "low": 8.0,
-     "high": 19.0
-    },
-    {
-     "player_id": "Álvaro García (footballer, born 1992)",
-     "player": "Álvaro García",
-     "goals": 3,
-     "previous_share": null,
-     "projected": 5.3574,
-     "low": 3.0,
-     "high": 9.0
-    },
-    {
-     "player_id": "Jorge de Frutos",
-     "player": "Jorge de Frutos",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 3.5716,
-     "low": 2.0,
-     "high": 6.0
-    },
-    {
-     "player_id": "Adrià Pedrosa",
-     "player": "Adrià Pedrosa",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7858,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Andrei Rațiu",
-     "player": "Andrei Rațiu",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7858,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Unai López",
-     "player": "Unai López",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.7858,
-     "low": 1.0,
-     "high": 3.0
-    }
-   ],
-   "unassigned_remaining": 18.8591
+   "status": "Wikipedia scorers add up for 12 of 13 league matches, so player forecasts are withheld until the page is complete."
   },
   "Villarreal": {
    "page": "2026–27 Villarreal CF season",
-   "matches_checked": 13,
-   "matches_complete": 12,
+   "matches_checked": 14,
+   "matches_complete": 13,
    "all_competitions": [
     {
      "player_id": "Georges Mikautadze",
      "player": "Georges Mikautadze",
-     "goals": 5,
-     "penalties": 1,
+     "goals": 7,
+     "penalties": 2,
      "by_competition": {
       "Copa del Rey": 0,
       "UEFA Champions League": 2,
-      "league": 3
+      "league": 5
      }
     },
     {
@@ -3751,9 +3398,11 @@
     80,
     90,
     5,
-    7
+    7,
+    3,
+    54
    ],
-   "status": "Wikipedia scorers add up for 12 of 13 league matches, so player forecasts are withheld until the page is complete."
+   "status": "Wikipedia scorers add up for 13 of 14 league matches, so player forecasts are withheld until the page is complete."
   }
  }
 }
