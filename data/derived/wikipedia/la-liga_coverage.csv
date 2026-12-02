@@ -9609,6 +9609,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-10-30,Villarreal,Away,1,True,True,la-liga,2026,Espanol
 2026-11-07,La Coruna,Home,0,True,True,la-liga,2026,Espanol
 2026-11-20,Ath Bilbao,Away,1,True,True,la-liga,2026,Espanol
+2026-11-30,Getafe,Home,0,False,False,la-liga,2026,Espanol
 2026-08-15,Alaves,Away,0,True,True,la-liga,2026,Getafe
 2026-08-23,Santander,Home,1,True,True,la-liga,2026,Getafe
 2026-08-31,Osasuna,Away,0,True,True,la-liga,2026,Getafe
@@ -9622,6 +9623,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-11-01,Sevilla,Home,3,True,True,la-liga,2026,Getafe
 2026-11-08,Villarreal,Away,0,True,True,la-liga,2026,Getafe
 2026-11-22,Ath Madrid,Home,0,True,True,la-liga,2026,Getafe
+2026-11-30,Espanol,Away,0,False,False,la-liga,2026,Getafe
 2026-08-16,Espanol,Away,0,True,True,la-liga,2026,Levante
 2026-08-24,Osasuna,Away,0,True,True,la-liga,2026,Levante
 2026-08-29,Betis,Home,5,True,True,la-liga,2026,Levante
