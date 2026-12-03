@@ -16491,6 +16491,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-09,Manchester City,Pre-season and friendlies,"Jorge Domínguez (footballer, born 2009)",Jorge Domínguez,43,False,False,False,la-liga,2026,Ath Madrid
 2026-08-14,Marseille,Pre-season and friendlies,Rodri Mendoza,Rodri Mendoza,39,False,False,False,la-liga,2026,Ath Madrid
 2026-08-14,Marseille,Pre-season and friendlies,Carlos Martín (footballer),Carlos Martín,78,False,False,False,la-liga,2026,Ath Madrid
+2026-12-02,Barcelona,La Liga,Jonathan David,Jonathan David,88,False,False,False,la-liga,2026,Ath Madrid
 2026-09-09,Liverpool {{fbaicon|ENG}},UEFA Champions League,Marcos Llorente,Marcos Llorente,17,False,False,False,la-liga,2026,Ath Madrid
 2026-10-13,{{fbaicon|ENG}} Manchester United,UEFA Champions League,Pablo Barrios (footballer),Pablo Barrios,1,False,False,False,la-liga,2026,Ath Madrid
 2026-10-13,{{fbaicon|ENG}} Manchester United,UEFA Champions League,Ademola Lookman,Ademola Lookman,79,False,False,False,la-liga,2026,Ath Madrid
@@ -16567,6 +16568,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Basel,Pre-season and friendlies,Jesse Bisiwu,Jesse Bisiwu,90+1,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Hamza Abdelkarim,Hamza Abdelkarim,29,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Raphinha,Raphinha,45,True,False,False,la-liga,2026,Barcelona
+2026-12-02,Atlético Madrid,La Liga,Raphinha,Raphinha,27,True,False,False,la-liga,2026,Barcelona
+2026-12-02,Atlético Madrid,La Liga,Lamine Yamal,Lamine Yamal,50,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Raphinha,Raphinha,3,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Raphinha,Raphinha,57,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Karim Adeyemi,Karim Adeyemi,22,False,False,False,la-liga,2026,Barcelona
@@ -16782,6 +16785,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Kylian Mbappé,Kylian Mbappé,6,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Dean Huijsen,Dean Huijsen,20,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Carlos Espí,Carlos Espí,57,False,False,False,la-liga,2026,Real Madrid
+2026-12-02,Real Sociedad,La Liga,Eduardo Camavinga,Eduardo Camavinga,51,False,False,False,la-liga,2026,Real Madrid
+2026-12-02,Real Sociedad,La Liga,Antonio Rüdiger,Antonio Rüdiger,65,False,False,False,la-liga,2026,Real Madrid
+2026-12-02,Real Sociedad,La Liga,Arda Güler,Arda Güler,71,False,False,False,la-liga,2026,Real Madrid
+2026-12-02,Real Sociedad,La Liga,Vinícius Júnior,Vinícius Júnior,76,False,False,False,la-liga,2026,Real Madrid
 2026-09-08,{{fbaicon|ITA}} Inter Milan,UEFA Champions League,Kylian Mbappé,Kylian Mbappé,14,False,False,False,la-liga,2026,Real Madrid
 2026-09-08,{{fbaicon|ITA}} Inter Milan,UEFA Champions League,Federico Valverde,Federico Valverde,23,False,False,False,la-liga,2026,Real Madrid
 2026-10-14,Roma {{fbaicon|ITA}},UEFA Champions League,Kylian Mbappé,Kylian Mbappé,25,False,False,False,la-liga,2026,Real Madrid
