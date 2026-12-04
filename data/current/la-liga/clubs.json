@@ -1,7 +1,7 @@
 {
  "league": "La Liga",
  "season": "2026/27",
- "as_of": "2026-12-03",
+ "as_of": "2026-12-04",
  "clubs": {
   "Alaves": {
    "record": {
@@ -14,15 +14,15 @@
     "goals_against": 19
    },
    "projection": {
-    "points": 50.3715,
+    "points": 50.4487,
     "points_low": 42,
     "points_high": 59,
-    "goals_for": 50.026,
+    "goals_for": 50.0994,
     "goals_for_low": 42,
     "goals_for_high": 59,
-    "goals_against": 51.6142,
+    "goals_against": 51.5654,
     "goals_against_low": 43,
-    "goals_against_high": 61,
+    "goals_against_high": 60,
     "remaining": 24
    },
    "progression": [
@@ -415,11 +415,11 @@
      "date": "2027-01-10",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.4387,
-     "draw": 0.2542,
-     "loss": 0.3071,
-     "xg_for": 1.5605,
-     "xg_against": 1.2681
+     "win": 0.4538,
+     "draw": 0.2518,
+     "loss": 0.2944,
+     "xg_for": 1.6007,
+     "xg_against": 1.245
     },
     {
      "round": "Matchday 20",
@@ -437,11 +437,11 @@
      "date": "2027-01-24",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1693,
-     "draw": 0.195,
-     "loss": 0.6357,
-     "xg_for": 1.1027,
-     "xg_against": 2.2785
+     "win": 0.171,
+     "draw": 0.1959,
+     "loss": 0.6331,
+     "xg_for": 1.1059,
+     "xg_against": 2.2688
     },
     {
      "round": "Matchday 22",
@@ -525,11 +525,11 @@
      "date": "2027-03-21",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.249,
-     "draw": 0.2429,
-     "loss": 0.5081,
-     "xg_for": 1.144,
-     "xg_against": 1.7298
+     "win": 0.2609,
+     "draw": 0.2454,
+     "loss": 0.4937,
+     "xg_for": 1.1735,
+     "xg_against": 1.6983
     },
     {
      "round": "Matchday 30",
@@ -580,11 +580,11 @@
      "date": "2027-05-02",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1395,
-     "draw": 0.2047,
-     "loss": 0.6558,
-     "xg_for": 0.8349,
-     "xg_against": 2.0611
+     "win": 0.1439,
+     "draw": 0.2069,
+     "loss": 0.6491,
+     "xg_for": 0.8494,
+     "xg_against": 2.0457
     },
     {
      "round": "Matchday 35",
@@ -613,11 +613,11 @@
      "date": "2027-05-23",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.2183,
-     "draw": 0.2354,
-     "loss": 0.5464,
-     "xg_for": 1.0647,
-     "xg_against": 1.8135
+     "win": 0.2109,
+     "draw": 0.2324,
+     "loss": 0.5568,
+     "xg_for": 1.0507,
+     "xg_against": 1.8444
     },
     {
      "round": "Matchday 38",
@@ -649,13 +649,13 @@
     "goals_against": 15
    },
    "projection": {
-    "points": 54.5106,
-    "points_low": 46,
+    "points": 54.5279,
+    "points_low": 45,
     "points_high": 64,
-    "goals_for": 52.5984,
+    "goals_for": 52.6235,
     "goals_for_low": 44,
     "goals_for_high": 62,
-    "goals_against": 47.1848,
+    "goals_against": 47.1998,
     "goals_against_low": 39,
     "goals_against_high": 56,
     "remaining": 25
@@ -994,11 +994,11 @@
      "date": "2026-12-06",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.2675,
-     "draw": 0.2496,
-     "loss": 0.4829,
-     "xg_for": 1.1679,
-     "xg_against": 1.6487
+     "win": 0.2593,
+     "draw": 0.2474,
+     "loss": 0.4933,
+     "xg_for": 1.1526,
+     "xg_against": 1.6768
     },
     {
      "round": "Matchday 16",
@@ -1093,11 +1093,11 @@
      "date": "2027-02-14",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.1261,
-     "draw": 0.187,
-     "loss": 0.6869,
-     "xg_for": 0.8562,
-     "xg_against": 2.249
+     "win": 0.1208,
+     "draw": 0.1828,
+     "loss": 0.6965,
+     "xg_for": 0.8449,
+     "xg_against": 2.2874
     },
     {
      "round": "Matchday 25",
@@ -1115,11 +1115,11 @@
      "date": "2027-02-28",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.2155,
-     "draw": 0.2148,
-     "loss": 0.5698,
-     "xg_for": 1.2096,
-     "xg_against": 2.0715
+     "win": 0.2174,
+     "draw": 0.2155,
+     "loss": 0.5671,
+     "xg_for": 1.2131,
+     "xg_against": 2.0627
     },
     {
      "round": "Matchday 27",
@@ -1203,11 +1203,11 @@
      "date": "2027-05-02",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.3017,
-     "draw": 0.2537,
-     "loss": 0.4446,
-     "xg_for": 1.2549,
-     "xg_against": 1.5726
+     "win": 0.3149,
+     "draw": 0.2547,
+     "loss": 0.4304,
+     "xg_for": 1.2873,
+     "xg_against": 1.544
     },
     {
      "round": "Matchday 35",
@@ -1236,11 +1236,11 @@
      "date": "2027-05-23",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1769,
-     "draw": 0.227,
-     "loss": 0.5961,
-     "xg_for": 0.9159,
-     "xg_against": 1.8738
+     "win": 0.1821,
+     "draw": 0.2288,
+     "loss": 0.5891,
+     "xg_for": 0.9318,
+     "xg_against": 1.8598
     },
     {
      "round": "Matchday 38",
@@ -1263,32 +1263,32 @@
   },
   "Ath Madrid": {
    "record": {
-    "played": 14,
+    "played": 15,
     "points": 34,
     "wins": 11,
     "draws": 1,
-    "losses": 2,
-    "goals_for": 29,
-    "goals_against": 12
+    "losses": 3,
+    "goals_for": 30,
+    "goals_against": 14
    },
    "projection": {
-    "points": 78.8984,
-    "points_low": 70,
-    "points_high": 87,
-    "goals_for": 73.1733,
+    "points": 77.8065,
+    "points_low": 69,
+    "points_high": 86,
+    "goals_for": 72.7197,
     "goals_for_low": 63,
-    "goals_for_high": 84,
-    "goals_against": 37.9711,
+    "goals_for_high": 83,
+    "goals_against": 37.8978,
     "goals_against_low": 31,
-    "goals_against_high": 46,
-    "remaining": 24
+    "goals_against_high": 45,
+    "remaining": 23
    },
    "progression": [
     {
      "matches_played": 0,
      "as_of": "2026-08-14",
      "points": 65.9137,
-     "points_low": 53,
+     "points_low": 54,
      "points_high": 78,
      "goals_for": 63.0818,
      "goals_for_low": 50,
@@ -1316,11 +1316,11 @@
      "matches_played": 2,
      "as_of": "2026-08-23",
      "points": 66.2195,
-     "points_low": 55,
+     "points_low": 54,
      "points_high": 78,
      "goals_for": 63.4739,
      "goals_for_low": 51,
-     "goals_for_high": 76,
+     "goals_for_high": 77,
      "goals_against": 42.4147,
      "goals_against_low": 33,
      "goals_against_high": 53,
@@ -1334,10 +1334,10 @@
      "points_high": 79,
      "goals_for": 65.9593,
      "goals_for_low": 54,
-     "goals_for_high": 80,
+     "goals_for_high": 79,
      "goals_against": 42.3732,
      "goals_against_low": 33,
-     "goals_against_high": 53,
+     "goals_against_high": 52,
      "remaining": 35
     },
     {
@@ -1347,8 +1347,8 @@
      "points_low": 54,
      "points_high": 77,
      "goals_for": 63.7635,
-     "goals_for_low": 51,
-     "goals_for_high": 77,
+     "goals_for_low": 52,
+     "goals_for_high": 76,
      "goals_against": 45.1002,
      "goals_against_low": 36,
      "goals_against_high": 55,
@@ -1359,7 +1359,7 @@
      "as_of": "2026-09-13",
      "points": 67.9318,
      "points_low": 57,
-     "points_high": 79,
+     "points_high": 78,
      "goals_for": 66.3506,
      "goals_for_low": 54,
      "goals_for_high": 79,
@@ -1379,15 +1379,15 @@
      "goals_for_high": 83,
      "goals_against": 42.1612,
      "goals_against_low": 33,
-     "goals_against_high": 52,
+     "goals_against_high": 51,
      "remaining": 32
     },
     {
      "matches_played": 7,
      "as_of": "2026-09-20",
      "points": 72.0293,
-     "points_low": 62,
-     "points_high": 83,
+     "points_low": 61,
+     "points_high": 82,
      "goals_for": 71.0397,
      "goals_for_low": 59,
      "goals_for_high": 84,
@@ -1401,13 +1401,13 @@
      "as_of": "2026-10-10",
      "points": 73.6917,
      "points_low": 63,
-     "points_high": 83,
+     "points_high": 84,
      "goals_for": 71.8327,
      "goals_for_low": 60,
      "goals_for_high": 84,
      "goals_against": 41.3599,
      "goals_against_low": 33,
-     "goals_against_high": 51,
+     "goals_against_high": 50,
      "remaining": 30
     },
     {
@@ -1415,7 +1415,7 @@
      "as_of": "2026-10-17",
      "points": 75.054,
      "points_low": 65,
-     "points_high": 85,
+     "points_high": 84,
      "goals_for": 70.9766,
      "goals_for_low": 59,
      "goals_for_high": 83,
@@ -1431,7 +1431,7 @@
      "points_low": 66,
      "points_high": 85,
      "goals_for": 69.5621,
-     "goals_for_low": 59,
+     "goals_for_low": 58,
      "goals_for_high": 81,
      "goals_against": 39.0536,
      "goals_against_low": 31,
@@ -1443,7 +1443,7 @@
      "as_of": "2026-10-31",
      "points": 77.321,
      "points_low": 68,
-     "points_high": 86,
+     "points_high": 87,
      "goals_for": 69.965,
      "goals_for_low": 59,
      "goals_for_high": 81,
@@ -1462,7 +1462,7 @@
      "goals_for_low": 58,
      "goals_for_high": 80,
      "goals_against": 37.8648,
-     "goals_against_low": 31,
+     "goals_against_low": 30,
      "goals_against_high": 46,
      "remaining": 26
     },
@@ -1477,7 +1477,7 @@
      "goals_for_high": 82,
      "goals_against": 36.5529,
      "goals_against_low": 29,
-     "goals_against_high": 45,
+     "goals_against_high": 44,
      "remaining": 25
     },
     {
@@ -1487,12 +1487,26 @@
      "points_low": 70,
      "points_high": 87,
      "goals_for": 73.0992,
-     "goals_for_low": 63,
+     "goals_for_low": 62,
      "goals_for_high": 84,
      "goals_against": 37.9195,
      "goals_against_low": 31,
      "goals_against_high": 46,
      "remaining": 24
+    },
+    {
+     "matches_played": 15,
+     "as_of": "2026-12-02",
+     "points": 77.8065,
+     "points_low": 69,
+     "points_high": 86,
+     "goals_for": 72.7197,
+     "goals_for_low": 63,
+     "goals_for_high": 83,
+     "goals_against": 37.8978,
+     "goals_against_low": 31,
+     "goals_against_high": 45,
+     "remaining": 23
     }
    ],
    "played": [
@@ -1621,6 +1635,15 @@
      "goals_for": 3,
      "goals_against": 2,
      "result": "W"
+    },
+    {
+     "round": "Matchday 23",
+     "date": "2026-12-02",
+     "opponent": "Barcelona",
+     "venue": "Away",
+     "goals_for": 1,
+     "goals_against": 2,
+     "result": "L"
     }
    ],
    "fixtures": [
@@ -1629,307 +1652,296 @@
      "date": "2026-12-06",
      "opponent": "Betis",
      "venue": "Home",
-     "win": 0.5943,
-     "draw": 0.2171,
-     "loss": 0.1886,
-     "xg_for": 2.008,
-     "xg_against": 1.0448
+     "win": 0.5868,
+     "draw": 0.2188,
+     "loss": 0.1943,
+     "xg_for": 1.993,
+     "xg_against": 1.0629
     },
     {
      "round": "Matchday 16",
      "date": "2026-12-13",
      "opponent": "Valencia",
      "venue": "Home",
-     "win": 0.6842,
-     "draw": 0.1965,
-     "loss": 0.1193,
-     "xg_for": 2.0973,
-     "xg_against": 0.7485
+     "win": 0.6779,
+     "draw": 0.1989,
+     "loss": 0.1232,
+     "xg_for": 2.0816,
+     "xg_against": 0.7615
     },
     {
      "round": "Matchday 17",
      "date": "2026-12-20",
      "opponent": "Celta",
      "venue": "Away",
-     "win": 0.4185,
-     "draw": 0.267,
-     "loss": 0.3145,
-     "xg_for": 1.4218,
-     "xg_against": 1.1986
+     "win": 0.4112,
+     "draw": 0.2669,
+     "loss": 0.3219,
+     "xg_for": 1.4112,
+     "xg_against": 1.2194
     },
     {
      "round": "Matchday 18",
      "date": "2027-01-03",
      "opponent": "Vallecano",
      "venue": "Away",
-     "win": 0.4522,
-     "draw": 0.2671,
-     "loss": 0.2807,
-     "xg_for": 1.4638,
-     "xg_against": 1.0982
+     "win": 0.4449,
+     "draw": 0.2674,
+     "loss": 0.2876,
+     "xg_for": 1.4529,
+     "xg_against": 1.1172
     },
     {
      "round": "Matchday 19",
      "date": "2027-01-10",
      "opponent": "Santander",
      "venue": "Home",
-     "win": 0.7284,
-     "draw": 0.166,
-     "loss": 0.1056,
-     "xg_for": 2.466,
-     "xg_against": 0.8392
+     "win": 0.7221,
+     "draw": 0.1685,
+     "loss": 0.1094,
+     "xg_for": 2.4476,
+     "xg_against": 0.8538
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-17",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.6529,
-     "draw": 0.1927,
-     "loss": 0.1544,
-     "xg_for": 2.2686,
-     "xg_against": 1.0186
+     "win": 0.6609,
+     "draw": 0.1891,
+     "loss": 0.1501,
+     "xg_for": 2.3097,
+     "xg_against": 1.0175
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-24",
      "opponent": "La Coruna",
      "venue": "Away",
-     "win": 0.5159,
-     "draw": 0.25,
-     "loss": 0.2341,
-     "xg_for": 1.6586,
-     "xg_against": 1.0378
+     "win": 0.5085,
+     "draw": 0.251,
+     "loss": 0.2404,
+     "xg_for": 1.6462,
+     "xg_against": 1.0558
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-31",
      "opponent": "Espanol",
      "venue": "Home",
-     "win": 0.6986,
-     "draw": 0.1894,
-     "loss": 0.112,
-     "xg_for": 2.1583,
-     "xg_against": 0.7369
-    },
-    {
-     "round": "Matchday 23",
-     "date": "2027-02-07",
-     "opponent": "Barcelona",
-     "venue": "Away",
-     "win": 0.16,
-     "draw": 0.18,
-     "loss": 0.66,
-     "xg_for": 1.1752,
-     "xg_against": 2.4968
+     "win": 0.6925,
+     "draw": 0.1919,
+     "loss": 0.1157,
+     "xg_for": 2.1421,
+     "xg_against": 0.7497
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-14",
      "opponent": "Osasuna",
      "venue": "Away",
-     "win": 0.4792,
-     "draw": 0.2583,
-     "loss": 0.2625,
-     "xg_for": 1.563,
-     "xg_against": 1.0918
+     "win": 0.4718,
+     "draw": 0.259,
+     "loss": 0.2692,
+     "xg_for": 1.5513,
+     "xg_against": 1.1108
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-21",
      "opponent": "Elche",
      "venue": "Home",
-     "win": 0.7208,
-     "draw": 0.1727,
-     "loss": 0.1066,
-     "xg_for": 2.3662,
-     "xg_against": 0.7994
+     "win": 0.7145,
+     "draw": 0.1752,
+     "loss": 0.1103,
+     "xg_for": 2.3485,
+     "xg_against": 0.8133
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-28",
      "opponent": "Malaga",
      "venue": "Away",
-     "win": 0.5534,
-     "draw": 0.2411,
-     "loss": 0.2054,
-     "xg_for": 1.7457,
-     "xg_against": 0.9697
+     "win": 0.5462,
+     "draw": 0.2426,
+     "loss": 0.2112,
+     "xg_for": 1.7327,
+     "xg_against": 0.9866
     },
     {
      "round": "Matchday 27",
      "date": "2027-03-07",
      "opponent": "Celta",
      "venue": "Home",
-     "win": 0.6197,
-     "draw": 0.2191,
-     "loss": 0.1612,
-     "xg_for": 1.9395,
-     "xg_against": 0.8787
+     "win": 0.6128,
+     "draw": 0.2211,
+     "loss": 0.1661,
+     "xg_for": 1.925,
+     "xg_against": 0.8939
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-14",
      "opponent": "Santander",
      "venue": "Away",
-     "win": 0.5262,
-     "draw": 0.2362,
-     "loss": 0.2376,
-     "xg_for": 1.8078,
-     "xg_against": 1.1448
+     "win": 0.5185,
+     "draw": 0.2373,
+     "loss": 0.2442,
+     "xg_for": 1.7943,
+     "xg_against": 1.1647
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-21",
      "opponent": "Getafe",
      "venue": "Home",
-     "win": 0.6838,
-     "draw": 0.2116,
-     "loss": 0.1046,
-     "xg_for": 1.8843,
-     "xg_against": 0.5839
+     "win": 0.6781,
+     "draw": 0.214,
+     "loss": 0.1079,
+     "xg_for": 1.8702,
+     "xg_against": 0.594
     },
     {
      "round": "Matchday 30",
      "date": "2027-04-04",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.2105,
-     "draw": 0.2206,
-     "loss": 0.5688,
-     "xg_for": 1.1347,
-     "xg_against": 1.9872
+     "win": 0.1968,
+     "draw": 0.2143,
+     "loss": 0.589,
+     "xg_for": 1.1114,
+     "xg_against": 2.0562
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-11",
      "opponent": "Levante",
      "venue": "Home",
-     "win": 0.7343,
-     "draw": 0.165,
-     "loss": 0.1008,
-     "xg_for": 2.4531,
-     "xg_against": 0.8036
+     "win": 0.7281,
+     "draw": 0.1675,
+     "loss": 0.1044,
+     "xg_for": 2.4348,
+     "xg_against": 0.8175
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-18",
      "opponent": "Sevilla",
      "venue": "Home",
-     "win": 0.6652,
-     "draw": 0.196,
-     "loss": 0.1388,
-     "xg_for": 2.1716,
-     "xg_against": 0.8861
+     "win": 0.6584,
+     "draw": 0.1982,
+     "loss": 0.1434,
+     "xg_for": 2.1554,
+     "xg_against": 0.9015
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-21",
      "opponent": "Villarreal",
      "venue": "Away",
-     "win": 0.3433,
-     "draw": 0.2453,
-     "loss": 0.4114,
-     "xg_for": 1.4483,
-     "xg_against": 1.6046
+     "win": 0.3356,
+     "draw": 0.2441,
+     "loss": 0.4204,
+     "xg_for": 1.4374,
+     "xg_against": 1.6325
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-02",
      "opponent": "Alaves",
      "venue": "Home",
-     "win": 0.6558,
-     "draw": 0.2047,
-     "loss": 0.1395,
-     "xg_for": 2.0611,
-     "xg_against": 0.8349
+     "win": 0.6491,
+     "draw": 0.2069,
+     "loss": 0.1439,
+     "xg_for": 2.0457,
+     "xg_against": 0.8494
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-09",
      "opponent": "Valencia",
      "venue": "Away",
-     "win": 0.4895,
-     "draw": 0.2619,
-     "loss": 0.2486,
-     "xg_for": 1.5375,
-     "xg_against": 1.021
+     "win": 0.4823,
+     "draw": 0.2627,
+     "loss": 0.255,
+     "xg_for": 1.526,
+     "xg_against": 1.0388
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-16",
      "opponent": "Vallecano",
      "venue": "Home",
-     "win": 0.6501,
-     "draw": 0.2101,
-     "loss": 0.1398,
-     "xg_for": 1.9968,
-     "xg_against": 0.805
+     "win": 0.6435,
+     "draw": 0.2123,
+     "loss": 0.1442,
+     "xg_for": 1.9819,
+     "xg_against": 0.819
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Ath Bilbao",
      "venue": "Home",
-     "win": 0.5961,
-     "draw": 0.227,
-     "loss": 0.1769,
-     "xg_for": 1.8738,
-     "xg_against": 0.9159
+     "win": 0.5891,
+     "draw": 0.2288,
+     "loss": 0.1821,
+     "xg_for": 1.8598,
+     "xg_against": 0.9318
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Betis",
      "venue": "Away",
-     "win": 0.3837,
-     "draw": 0.2536,
-     "loss": 0.3627,
-     "xg_for": 1.472,
-     "xg_against": 1.4251
+     "win": 0.376,
+     "draw": 0.253,
+     "loss": 0.371,
+     "xg_for": 1.461,
+     "xg_against": 1.4499
     }
    ],
    "rating": {
-    "gf": 1.7646,
-    "ga": 1.0483,
-    "sotf": 5.1925,
-    "sota": 3.649
+    "gf": 1.7493,
+    "ga": 1.0674,
+    "sotf": 5.1886,
+    "sota": 3.716
    }
   },
   "Barcelona": {
    "record": {
-    "played": 14,
-    "points": 39,
-    "wins": 13,
+    "played": 15,
+    "points": 42,
+    "wins": 14,
     "draws": 0,
     "losses": 1,
-    "goals_for": 56,
-    "goals_against": 16
+    "goals_for": 58,
+    "goals_against": 17
    },
    "projection": {
-    "points": 94.5729,
+    "points": 95.3248,
     "points_low": 87,
-    "points_high": 102,
-    "goals_for": 122.338,
-    "goals_for_low": 109,
+    "points_high": 103,
+    "goals_for": 121.6991,
+    "goals_for_low": 108,
     "goals_for_high": 136,
-    "goals_against": 40.2799,
+    "goals_against": 40.1619,
     "goals_against_low": 33,
-    "goals_against_high": 48,
-    "remaining": 24
+    "goals_against_high": 47,
+    "remaining": 23
    },
    "progression": [
     {
      "matches_played": 0,
      "as_of": "2026-08-14",
      "points": 81.6838,
-     "points_low": 71,
+     "points_low": 70,
      "points_high": 92,
      "goals_for": 86.9857,
      "goals_for_low": 70,
      "goals_for_high": 104,
      "goals_against": 37.4927,
-     "goals_against_low": 29,
+     "goals_against_low": 28,
      "goals_against_high": 47,
      "remaining": 38
     },
@@ -1941,7 +1953,7 @@
      "points_high": 94,
      "goals_for": 91.4293,
      "goals_for_low": 75,
-     "goals_for_high": 108,
+     "goals_for_high": 109,
      "goals_against": 35.8963,
      "goals_against_low": 27,
      "goals_against_high": 45,
@@ -1969,7 +1981,7 @@
      "points_high": 96,
      "goals_for": 95.4362,
      "goals_for_low": 79,
-     "goals_for_high": 112,
+     "goals_for_high": 113,
      "goals_against": 36.4065,
      "goals_against_low": 28,
      "goals_against_high": 46,
@@ -1979,11 +1991,11 @@
      "matches_played": 4,
      "as_of": "2026-09-06",
      "points": 87.7063,
-     "points_low": 78,
+     "points_low": 77,
      "points_high": 97,
      "goals_for": 100.3518,
      "goals_for_low": 84,
-     "goals_for_high": 118,
+     "goals_for_high": 117,
      "goals_against": 34.908,
      "goals_against_low": 27,
      "goals_against_high": 44,
@@ -2021,8 +2033,8 @@
      "matches_played": 7,
      "as_of": "2026-09-19",
      "points": 90.6002,
-     "points_low": 81,
-     "points_high": 99,
+     "points_low": 80,
+     "points_high": 100,
      "goals_for": 110.4907,
      "goals_for_low": 95,
      "goals_for_high": 127,
@@ -2039,21 +2051,21 @@
      "points_high": 100,
      "goals_for": 111.3696,
      "goals_for_low": 96,
-     "goals_for_high": 127,
+     "goals_for_high": 128,
      "goals_against": 37.15,
-     "goals_against_low": 30,
-     "goals_against_high": 46,
+     "goals_against_low": 29,
+     "goals_against_high": 45,
      "remaining": 30
     },
     {
      "matches_played": 9,
      "as_of": "2026-10-17",
      "points": 92.929,
-     "points_low": 83,
-     "points_high": 101,
+     "points_low": 84,
+     "points_high": 102,
      "goals_for": 115.7359,
-     "goals_for_low": 100,
-     "goals_for_high": 131,
+     "goals_for_low": 101,
+     "goals_for_high": 132,
      "goals_against": 38.3281,
      "goals_against_low": 31,
      "goals_against_high": 47,
@@ -2077,11 +2089,11 @@
      "matches_played": 11,
      "as_of": "2026-10-31",
      "points": 91.5128,
-     "points_low": 82,
-     "points_high": 99,
+     "points_low": 83,
+     "points_high": 100,
      "goals_for": 118.4221,
      "goals_for_low": 104,
-     "goals_for_high": 134,
+     "goals_for_high": 133,
      "goals_against": 39.6757,
      "goals_against_low": 32,
      "goals_against_high": 48,
@@ -2108,7 +2120,7 @@
      "points_low": 85,
      "points_high": 101,
      "goals_for": 118.1695,
-     "goals_for_low": 105,
+     "goals_for_low": 104,
      "goals_for_high": 132,
      "goals_against": 40.0833,
      "goals_against_low": 33,
@@ -2119,7 +2131,7 @@
      "matches_played": 14,
      "as_of": "2026-11-29",
      "points": 94.5891,
-     "points_low": 87,
+     "points_low": 86,
      "points_high": 102,
      "goals_for": 122.4537,
      "goals_for_low": 109,
@@ -2128,6 +2140,20 @@
      "goals_against_low": 33,
      "goals_against_high": 48,
      "remaining": 24
+    },
+    {
+     "matches_played": 15,
+     "as_of": "2026-12-02",
+     "points": 95.3248,
+     "points_low": 87,
+     "points_high": 103,
+     "goals_for": 121.6991,
+     "goals_for_low": 108,
+     "goals_for_high": 136,
+     "goals_against": 40.1619,
+     "goals_against_low": 33,
+     "goals_against_high": 47,
+     "remaining": 23
     }
    ],
    "played": [
@@ -2256,6 +2282,15 @@
      "goals_for": 5,
      "goals_against": 1,
      "result": "W"
+    },
+    {
+     "round": "Matchday 23",
+     "date": "2026-12-02",
+     "opponent": "Ath Madrid",
+     "venue": "Home",
+     "goals_for": 2,
+     "goals_against": 1,
+     "result": "W"
     }
    ],
    "fixtures": [
@@ -2264,271 +2299,260 @@
      "date": "2026-12-06",
      "opponent": "Celta",
      "venue": "Home",
-     "win": 0.7925,
-     "draw": 0.1298,
-     "loss": 0.0777,
-     "xg_for": 2.9248,
-     "xg_against": 0.8508
+     "win": 0.7904,
+     "draw": 0.1309,
+     "loss": 0.0787,
+     "xg_for": 2.9124,
+     "xg_against": 0.8532
     },
     {
      "round": "Matchday 16",
      "date": "2026-12-13",
      "opponent": "Malaga",
      "venue": "Away",
-     "win": 0.7332,
-     "draw": 0.1578,
-     "loss": 0.1089,
-     "xg_for": 2.6326,
-     "xg_against": 0.9389
+     "win": 0.7309,
+     "draw": 0.1589,
+     "loss": 0.1102,
+     "xg_for": 2.6214,
+     "xg_against": 0.9416
     },
     {
      "round": "Matchday 17",
      "date": "2026-12-20",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.8257,
-     "draw": 0.1063,
-     "loss": 0.0681,
-     "xg_for": 3.4211,
-     "xg_against": 0.9863
+     "win": 0.8356,
+     "draw": 0.1012,
+     "loss": 0.0632,
+     "xg_for": 3.4943,
+     "xg_against": 0.9711
     },
     {
      "round": "Matchday 18",
      "date": "2027-01-03",
      "opponent": "Espanol",
      "venue": "Away",
-     "win": 0.6847,
-     "draw": 0.1804,
-     "loss": 0.1349,
-     "xg_for": 2.386,
-     "xg_against": 0.9732
+     "win": 0.6823,
+     "draw": 0.1814,
+     "loss": 0.1363,
+     "xg_for": 2.3758,
+     "xg_against": 0.9761
     },
     {
      "round": "Matchday 19",
      "date": "2027-01-10",
      "opponent": "Osasuna",
      "venue": "Away",
-     "win": 0.6607,
-     "draw": 0.1867,
-     "loss": 0.1527,
-     "xg_for": 2.3569,
-     "xg_against": 1.0571
+     "win": 0.6581,
+     "draw": 0.1876,
+     "loss": 0.1543,
+     "xg_for": 2.3469,
+     "xg_against": 1.0602
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-17",
      "opponent": "Elche",
      "venue": "Home",
-     "win": 0.8728,
-     "draw": 0.0847,
-     "loss": 0.0425,
-     "xg_for": 3.5683,
-     "xg_against": 0.774
+     "win": 0.8712,
+     "draw": 0.0857,
+     "loss": 0.0432,
+     "xg_for": 3.5531,
+     "xg_against": 0.7763
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-24",
      "opponent": "Alaves",
      "venue": "Away",
-     "win": 0.6357,
-     "draw": 0.195,
-     "loss": 0.1693,
-     "xg_for": 2.2785,
-     "xg_against": 1.1027
+     "win": 0.6331,
+     "draw": 0.1959,
+     "loss": 0.171,
+     "xg_for": 2.2688,
+     "xg_against": 1.1059
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-31",
      "opponent": "Valencia",
      "venue": "Home",
-     "win": 0.8431,
-     "draw": 0.1047,
-     "loss": 0.0522,
-     "xg_for": 3.1627,
-     "xg_against": 0.7247
-    },
-    {
-     "round": "Matchday 23",
-     "date": "2027-02-07",
-     "opponent": "Ath Madrid",
-     "venue": "Home",
-     "win": 0.66,
-     "draw": 0.18,
-     "loss": 0.16,
-     "xg_for": 2.4968,
-     "xg_against": 1.1752
+     "win": 0.8413,
+     "draw": 0.1058,
+     "loss": 0.0529,
+     "xg_for": 3.1493,
+     "xg_against": 0.7268
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-14",
      "opponent": "Villarreal",
      "venue": "Away",
-     "win": 0.5191,
-     "draw": 0.2093,
-     "loss": 0.2716,
-     "xg_for": 2.184,
-     "xg_against": 1.5536
+     "win": 0.5163,
+     "draw": 0.2099,
+     "loss": 0.2738,
+     "xg_for": 2.1747,
+     "xg_against": 1.5581
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-21",
      "opponent": "Levante",
      "venue": "Home",
-     "win": 0.8827,
-     "draw": 0.0784,
-     "loss": 0.0389,
-     "xg_for": 3.6993,
-     "xg_against": 0.778
+     "win": 0.8812,
+     "draw": 0.0793,
+     "loss": 0.0395,
+     "xg_for": 3.6835,
+     "xg_against": 0.7803
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-28",
      "opponent": "Ath Bilbao",
      "venue": "Away",
-     "win": 0.5698,
-     "draw": 0.2148,
-     "loss": 0.2155,
-     "xg_for": 2.0715,
-     "xg_against": 1.2096
+     "win": 0.5671,
+     "draw": 0.2155,
+     "loss": 0.2174,
+     "xg_for": 2.0627,
+     "xg_against": 1.2131
     },
     {
      "round": "Matchday 27",
      "date": "2027-03-07",
      "opponent": "Betis",
      "venue": "Home",
-     "win": 0.7751,
-     "draw": 0.1327,
-     "loss": 0.0923,
-     "xg_for": 3.0281,
-     "xg_against": 1.0116
+     "win": 0.7728,
+     "draw": 0.1337,
+     "loss": 0.0935,
+     "xg_for": 3.0152,
+     "xg_against": 1.0145
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-14",
      "opponent": "La Coruna",
      "venue": "Home",
-     "win": 0.865,
-     "draw": 0.0906,
-     "loss": 0.0443,
-     "xg_for": 3.4119,
-     "xg_against": 0.7366
+     "win": 0.8634,
+     "draw": 0.0916,
+     "loss": 0.045,
+     "xg_for": 3.3974,
+     "xg_against": 0.7387
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-21",
      "opponent": "Vallecano",
      "venue": "Away",
-     "win": 0.6308,
-     "draw": 0.1997,
-     "loss": 0.1694,
-     "xg_for": 2.2074,
-     "xg_against": 1.0633
+     "win": 0.6283,
+     "draw": 0.2007,
+     "loss": 0.1711,
+     "xg_for": 2.198,
+     "xg_against": 1.0664
     },
     {
      "round": "Matchday 30",
      "date": "2027-04-04",
      "opponent": "Sevilla",
      "venue": "Home",
-     "win": 0.8318,
-     "draw": 0.1069,
-     "loss": 0.0613,
-     "xg_for": 3.2748,
-     "xg_against": 0.8579
+     "win": 0.8299,
+     "draw": 0.1079,
+     "loss": 0.0622,
+     "xg_for": 3.2608,
+     "xg_against": 0.8604
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-11",
      "opponent": "Santander",
      "venue": "Away",
-     "win": 0.7124,
-     "draw": 0.1596,
-     "loss": 0.1279,
-     "xg_for": 2.7261,
-     "xg_against": 1.1084
+     "win": 0.71,
+     "draw": 0.1607,
+     "loss": 0.1294,
+     "xg_for": 2.7145,
+     "xg_against": 1.1116
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-18",
      "opponent": "Espanol",
      "venue": "Home",
-     "win": 0.8542,
-     "draw": 0.0982,
-     "loss": 0.0476,
-     "xg_for": 3.2547,
-     "xg_against": 0.7135
+     "win": 0.8525,
+     "draw": 0.0992,
+     "loss": 0.0483,
+     "xg_for": 3.2408,
+     "xg_against": 0.7155
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-21",
      "opponent": "Celta",
      "venue": "Away",
-     "win": 0.596,
-     "draw": 0.2079,
-     "loss": 0.1961,
-     "xg_for": 2.1441,
-     "xg_against": 1.1605
+     "win": 0.5934,
+     "draw": 0.2087,
+     "loss": 0.1979,
+     "xg_for": 2.135,
+     "xg_against": 1.1639
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-02",
      "opponent": "Osasuna",
      "venue": "Home",
-     "win": 0.8398,
-     "draw": 0.105,
-     "loss": 0.0552,
-     "xg_for": 3.2151,
-     "xg_against": 0.7749
+     "win": 0.838,
+     "draw": 0.106,
+     "loss": 0.056,
+     "xg_for": 3.2014,
+     "xg_against": 0.7772
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-09",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.3465,
-     "draw": 0.2214,
-     "loss": 0.4322,
-     "xg_for": 1.7111,
-     "xg_against": 1.9241
+     "win": 0.3334,
+     "draw": 0.2202,
+     "loss": 0.4464,
+     "xg_for": 1.6814,
+     "xg_against": 1.9625
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-16",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.6259,
-     "draw": 0.1848,
-     "loss": 0.1893,
-     "xg_for": 2.5079,
-     "xg_against": 1.3454
+     "win": 0.6399,
+     "draw": 0.1804,
+     "loss": 0.1797,
+     "xg_for": 2.5616,
+     "xg_against": 1.3247
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Malaga",
      "venue": "Home",
-     "win": 0.8871,
-     "draw": 0.0779,
-     "loss": 0.0351,
-     "xg_for": 3.5911,
-     "xg_against": 0.6883
+     "win": 0.8856,
+     "draw": 0.0788,
+     "loss": 0.0356,
+     "xg_for": 3.5758,
+     "xg_against": 0.6903
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Getafe",
      "venue": "Away",
-     "win": 0.6758,
-     "draw": 0.1993,
-     "loss": 0.1249,
-     "xg_for": 2.0831,
-     "xg_against": 0.7712
+     "win": 0.6735,
+     "draw": 0.2003,
+     "loss": 0.1261,
+     "xg_for": 2.0742,
+     "xg_against": 0.7734
     }
    ],
    "rating": {
-    "gf": 2.712,
-    "ga": 1.038,
-    "sotf": 6.666,
-    "sota": 3.3852
+    "gf": 2.6978,
+    "ga": 1.0372,
+    "sotf": 6.6727,
+    "sota": 3.4174
    }
   },
   "Betis": {
@@ -2542,13 +2566,13 @@
     "goals_against": 17
    },
    "projection": {
-    "points": 63.6918,
+    "points": 63.7614,
     "points_low": 55,
-    "points_high": 72,
-    "goals_for": 58.0952,
+    "points_high": 73,
+    "goals_for": 58.1651,
     "goals_for_low": 49,
     "goals_for_high": 68,
-    "goals_against": 49.2815,
+    "goals_against": 49.253,
     "goals_against_low": 41,
     "goals_against_high": 58,
     "remaining": 24
@@ -2899,11 +2923,11 @@
      "date": "2026-12-06",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1886,
-     "draw": 0.2171,
-     "loss": 0.5943,
-     "xg_for": 1.0448,
-     "xg_against": 2.008
+     "win": 0.1943,
+     "draw": 0.2188,
+     "loss": 0.5868,
+     "xg_for": 1.0629,
+     "xg_against": 1.993
     },
     {
      "round": "Matchday 16",
@@ -2965,11 +2989,11 @@
      "date": "2027-01-24",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.1333,
-     "draw": 0.1785,
-     "loss": 0.6882,
-     "xg_for": 0.9767,
-     "xg_against": 2.4101
+     "win": 0.1275,
+     "draw": 0.1743,
+     "loss": 0.6982,
+     "xg_for": 0.9638,
+     "xg_against": 2.4511
     },
     {
      "round": "Matchday 22",
@@ -2998,11 +3022,11 @@
      "date": "2027-02-14",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.3247,
-     "draw": 0.2411,
-     "loss": 0.4341,
-     "xg_for": 1.4315,
-     "xg_against": 1.6852
+     "win": 0.339,
+     "draw": 0.2418,
+     "loss": 0.4192,
+     "xg_for": 1.4684,
+     "xg_against": 1.6545
     },
     {
      "round": "Matchday 25",
@@ -3031,11 +3055,11 @@
      "date": "2027-03-07",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0923,
-     "draw": 0.1327,
-     "loss": 0.7751,
-     "xg_for": 1.0116,
-     "xg_against": 3.0281
+     "win": 0.0935,
+     "draw": 0.1337,
+     "loss": 0.7728,
+     "xg_for": 1.0145,
+     "xg_against": 3.0152
     },
     {
      "round": "Matchday 28",
@@ -3152,11 +3176,11 @@
      "date": "2027-05-30",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.3627,
-     "draw": 0.2536,
-     "loss": 0.3837,
-     "xg_for": 1.4251,
-     "xg_against": 1.472
+     "win": 0.371,
+     "draw": 0.253,
+     "loss": 0.376,
+     "xg_for": 1.4499,
+     "xg_against": 1.461
     }
    ],
    "rating": {
@@ -3177,14 +3201,14 @@
     "goals_against": 14
    },
    "projection": {
-    "points": 44.8805,
+    "points": 44.9462,
     "points_low": 36,
     "points_high": 54,
-    "goals_for": 42.3713,
+    "goals_for": 42.4408,
     "goals_for_low": 34,
     "goals_for_high": 51,
-    "goals_against": 46.7589,
-    "goals_against_low": 38,
+    "goals_against": 46.7195,
+    "goals_against_low": 39,
     "goals_against_high": 55,
     "remaining": 24
    },
@@ -3534,11 +3558,11 @@
      "date": "2026-12-06",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0777,
-     "draw": 0.1298,
-     "loss": 0.7925,
-     "xg_for": 0.8508,
-     "xg_against": 2.9248
+     "win": 0.0787,
+     "draw": 0.1309,
+     "loss": 0.7904,
+     "xg_for": 0.8532,
+     "xg_against": 2.9124
     },
     {
      "round": "Matchday 16",
@@ -3556,11 +3580,11 @@
      "date": "2026-12-20",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.3145,
-     "draw": 0.267,
-     "loss": 0.4185,
-     "xg_for": 1.1986,
-     "xg_against": 1.4218
+     "win": 0.3219,
+     "draw": 0.2669,
+     "loss": 0.4112,
+     "xg_for": 1.2194,
+     "xg_against": 1.4112
     },
     {
      "round": "Matchday 18",
@@ -3666,11 +3690,11 @@
      "date": "2027-03-07",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1612,
-     "draw": 0.2191,
-     "loss": 0.6197,
-     "xg_for": 0.8787,
-     "xg_against": 1.9395
+     "win": 0.1661,
+     "draw": 0.2211,
+     "loss": 0.6128,
+     "xg_for": 0.8939,
+     "xg_against": 1.925
     },
     {
      "round": "Matchday 28",
@@ -3688,11 +3712,11 @@
      "date": "2027-03-21",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.2469,
-     "draw": 0.2451,
-     "loss": 0.508,
-     "xg_for": 1.1205,
-     "xg_against": 1.7065
+     "win": 0.239,
+     "draw": 0.2426,
+     "loss": 0.5184,
+     "xg_for": 1.1057,
+     "xg_against": 1.7356
     },
     {
      "round": "Matchday 30",
@@ -3732,11 +3756,11 @@
      "date": "2027-04-21",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1961,
-     "draw": 0.2079,
-     "loss": 0.596,
-     "xg_for": 1.1605,
-     "xg_against": 2.1441
+     "win": 0.1979,
+     "draw": 0.2087,
+     "loss": 0.5934,
+     "xg_for": 1.1639,
+     "xg_against": 2.135
     },
     {
      "round": "Matchday 34",
@@ -3776,11 +3800,11 @@
      "date": "2027-05-23",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.4756,
-     "draw": 0.2497,
-     "loss": 0.2747,
-     "xg_for": 1.6423,
-     "xg_against": 1.1933
+     "win": 0.4909,
+     "draw": 0.2465,
+     "loss": 0.2626,
+     "xg_for": 1.6847,
+     "xg_against": 1.1715
     },
     {
      "round": "Matchday 38",
@@ -3812,14 +3836,14 @@
     "goals_against": 24
    },
    "projection": {
-    "points": 39.186,
+    "points": 39.2235,
     "points_low": 31,
     "points_high": 48,
-    "goals_for": 45.4715,
+    "goals_for": 45.5061,
     "goals_for_low": 38,
-    "goals_for_high": 54,
-    "goals_against": 61.4915,
-    "goals_against_low": 52,
+    "goals_for_high": 53,
+    "goals_against": 61.4709,
+    "goals_against_low": 53,
     "goals_against_high": 71,
     "remaining": 24
    },
@@ -4224,11 +4248,11 @@
      "date": "2027-01-17",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0425,
-     "draw": 0.0847,
-     "loss": 0.8728,
-     "xg_for": 0.774,
-     "xg_against": 3.5683
+     "win": 0.0432,
+     "draw": 0.0857,
+     "loss": 0.8712,
+     "xg_for": 0.7763,
+     "xg_against": 3.5531
     },
     {
      "round": "Matchday 21",
@@ -4279,22 +4303,22 @@
      "date": "2027-02-21",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1066,
-     "draw": 0.1727,
-     "loss": 0.7208,
-     "xg_for": 0.7994,
-     "xg_against": 2.3662
+     "win": 0.1103,
+     "draw": 0.1752,
+     "loss": 0.7145,
+     "xg_for": 0.8133,
+     "xg_against": 2.3485
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-28",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.2022,
-     "draw": 0.2201,
-     "loss": 0.5777,
-     "xg_for": 1.0954,
-     "xg_against": 1.9858
+     "win": 0.2131,
+     "draw": 0.2237,
+     "loss": 0.5632,
+     "xg_for": 1.1236,
+     "xg_against": 1.9497
     },
     {
      "round": "Matchday 27",
@@ -4367,11 +4391,11 @@
      "date": "2027-04-21",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.0692,
-     "draw": 0.1289,
-     "loss": 0.8019,
-     "xg_for": 0.7473,
-     "xg_against": 2.84
+     "win": 0.0655,
+     "draw": 0.1246,
+     "loss": 0.8099,
+     "xg_for": 0.7375,
+     "xg_against": 2.8884
     },
     {
      "round": "Matchday 34",
@@ -4447,13 +4471,13 @@
     "goals_against": 14
    },
    "projection": {
-    "points": 42.7836,
+    "points": 42.8316,
     "points_low": 35,
     "points_high": 52,
-    "goals_for": 39.7619,
-    "goals_for_low": 32,
+    "goals_for": 39.8061,
+    "goals_for_low": 33,
     "goals_for_high": 47,
-    "goals_against": 50.1821,
+    "goals_against": 50.1619,
     "goals_against_low": 42,
     "goals_against_high": 60,
     "remaining": 24
@@ -4837,11 +4861,11 @@
      "date": "2027-01-03",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1349,
-     "draw": 0.1804,
-     "loss": 0.6847,
-     "xg_for": 0.9732,
-     "xg_against": 2.386
+     "win": 0.1363,
+     "draw": 0.1814,
+     "loss": 0.6823,
+     "xg_for": 0.9761,
+     "xg_against": 2.3758
     },
     {
      "round": "Matchday 19",
@@ -4881,11 +4905,11 @@
      "date": "2027-01-31",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.112,
-     "draw": 0.1894,
-     "loss": 0.6986,
-     "xg_for": 0.7369,
-     "xg_against": 2.1583
+     "win": 0.1157,
+     "draw": 0.1919,
+     "loss": 0.6925,
+     "xg_for": 0.7497,
+     "xg_against": 2.1421
     },
     {
      "round": "Matchday 23",
@@ -4947,11 +4971,11 @@
      "date": "2027-03-14",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.0747,
-     "draw": 0.1449,
-     "loss": 0.7804,
-     "xg_for": 0.6889,
-     "xg_against": 2.5904
+     "win": 0.071,
+     "draw": 0.1404,
+     "loss": 0.7886,
+     "xg_for": 0.6798,
+     "xg_against": 2.6346
     },
     {
      "round": "Matchday 29",
@@ -4991,22 +5015,22 @@
      "date": "2027-04-18",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0476,
-     "draw": 0.0982,
-     "loss": 0.8542,
-     "xg_for": 0.7135,
-     "xg_against": 3.2547
+     "win": 0.0483,
+     "draw": 0.0992,
+     "loss": 0.8525,
+     "xg_for": 0.7155,
+     "xg_against": 3.2408
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-21",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.3794,
-     "draw": 0.2639,
-     "loss": 0.3567,
-     "xg_for": 1.3773,
-     "xg_against": 1.3278
+     "win": 0.3936,
+     "draw": 0.2629,
+     "loss": 0.3435,
+     "xg_for": 1.4128,
+     "xg_against": 1.3037
     },
     {
      "round": "Matchday 34",
@@ -5082,13 +5106,13 @@
     "goals_against": 21
    },
    "projection": {
-    "points": 38.6288,
-    "points_low": 31,
+    "points": 38.6785,
+    "points_low": 30,
     "points_high": 47,
-    "goals_for": 28.838,
-    "goals_for_low": 22,
+    "goals_for": 28.8822,
+    "goals_for_low": 23,
     "goals_for_high": 36,
-    "goals_against": 51.8015,
+    "goals_against": 51.7954,
     "goals_against_low": 44,
     "goals_against_high": 60,
     "remaining": 24
@@ -5450,11 +5474,11 @@
      "date": "2026-12-13",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.1861,
-     "draw": 0.2578,
-     "loss": 0.5561,
-     "xg_for": 0.8,
-     "xg_against": 1.5814
+     "win": 0.1951,
+     "draw": 0.2615,
+     "loss": 0.5434,
+     "xg_for": 0.8207,
+     "xg_against": 1.5526
     },
     {
      "round": "Matchday 17",
@@ -5472,11 +5496,11 @@
      "date": "2027-01-03",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.0719,
-     "draw": 0.165,
-     "loss": 0.7631,
-     "xg_for": 0.5458,
-     "xg_against": 2.2616
+     "win": 0.0686,
+     "draw": 0.1604,
+     "loss": 0.771,
+     "xg_for": 0.5387,
+     "xg_against": 2.3002
     },
     {
      "round": "Matchday 19",
@@ -5582,22 +5606,22 @@
      "date": "2027-03-14",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.3362,
-     "draw": 0.2938,
-     "loss": 0.37,
-     "xg_for": 1.0913,
-     "xg_against": 1.1593
+     "win": 0.3486,
+     "draw": 0.2935,
+     "loss": 0.3579,
+     "xg_for": 1.1195,
+     "xg_against": 1.1382
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-21",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1046,
-     "draw": 0.2116,
-     "loss": 0.6838,
-     "xg_for": 0.5839,
-     "xg_against": 1.8843
+     "win": 0.1079,
+     "draw": 0.214,
+     "loss": 0.6781,
+     "xg_for": 0.594,
+     "xg_against": 1.8702
     },
     {
      "round": "Matchday 30",
@@ -5626,11 +5650,11 @@
      "date": "2027-04-18",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.1629,
-     "draw": 0.2474,
-     "loss": 0.5897,
-     "xg_for": 0.7446,
-     "xg_against": 1.6579
+     "win": 0.1573,
+     "draw": 0.2436,
+     "loss": 0.5991,
+     "xg_for": 0.7348,
+     "xg_against": 1.6862
     },
     {
      "round": "Matchday 33",
@@ -5692,11 +5716,11 @@
      "date": "2027-05-30",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1249,
-     "draw": 0.1993,
-     "loss": 0.6758,
-     "xg_for": 0.7712,
-     "xg_against": 2.0831
+     "win": 0.1261,
+     "draw": 0.2003,
+     "loss": 0.6735,
+     "xg_for": 0.7734,
+     "xg_against": 2.0742
     }
    ],
    "rating": {
@@ -5717,14 +5741,14 @@
     "goals_against": 22
    },
    "projection": {
-    "points": 41.6139,
+    "points": 41.6407,
     "points_low": 33,
     "points_high": 50,
-    "goals_for": 43.5027,
+    "goals_for": 43.5374,
     "goals_for_low": 36,
     "goals_for_high": 51,
-    "goals_against": 59.2776,
-    "goals_against_low": 50,
+    "goals_against": 59.3055,
+    "goals_against_low": 51,
     "goals_against_high": 69,
     "remaining": 24
    },
@@ -6096,11 +6120,11 @@
      "date": "2026-12-20",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.1749,
-     "draw": 0.2168,
-     "loss": 0.6084,
-     "xg_for": 0.9701,
-     "xg_against": 1.9907
+     "win": 0.1683,
+     "draw": 0.2131,
+     "loss": 0.6186,
+     "xg_for": 0.9574,
+     "xg_against": 2.0247
     },
     {
      "round": "Matchday 18",
@@ -6140,11 +6164,11 @@
      "date": "2027-01-24",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.2341,
-     "draw": 0.25,
-     "loss": 0.5159,
-     "xg_for": 1.0378,
-     "xg_against": 1.6586
+     "win": 0.2404,
+     "draw": 0.251,
+     "loss": 0.5085,
+     "xg_for": 1.0558,
+     "xg_against": 1.6462
     },
     {
      "round": "Matchday 22",
@@ -6184,11 +6208,11 @@
      "date": "2027-02-21",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.3778,
-     "draw": 0.258,
-     "loss": 0.3642,
-     "xg_for": 1.4219,
-     "xg_against": 1.392
+     "win": 0.3922,
+     "draw": 0.2571,
+     "loss": 0.3507,
+     "xg_for": 1.4586,
+     "xg_against": 1.3666
     },
     {
      "round": "Matchday 26",
@@ -6217,11 +6241,11 @@
      "date": "2027-03-14",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0443,
-     "draw": 0.0906,
-     "loss": 0.865,
-     "xg_for": 0.7366,
-     "xg_against": 3.4119
+     "win": 0.045,
+     "draw": 0.0916,
+     "loss": 0.8634,
+     "xg_for": 0.7387,
+     "xg_against": 3.3974
     },
     {
      "round": "Matchday 29",
@@ -6327,11 +6351,11 @@
      "date": "2027-05-30",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.071,
-     "draw": 0.136,
-     "loss": 0.793,
-     "xg_for": 0.7112,
-     "xg_against": 2.7156
+     "win": 0.0673,
+     "draw": 0.1316,
+     "loss": 0.801,
+     "xg_for": 0.7018,
+     "xg_against": 2.7618
     }
    ],
    "rating": {
@@ -6352,13 +6376,13 @@
     "goals_against": 25
    },
    "projection": {
-    "points": 38.55,
+    "points": 38.5717,
     "points_low": 30,
     "points_high": 47,
-    "goals_for": 45.8744,
+    "goals_for": 45.9059,
     "goals_for_low": 38,
     "goals_for_high": 54,
-    "goals_against": 64.7438,
+    "goals_against": 64.7692,
     "goals_against_low": 55,
     "goals_against_high": 75,
     "remaining": 24
@@ -6753,11 +6777,11 @@
      "date": "2027-01-10",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.0645,
-     "draw": 0.1215,
-     "loss": 0.814,
-     "xg_for": 0.7512,
-     "xg_against": 2.9443
+     "win": 0.061,
+     "draw": 0.1172,
+     "loss": 0.8218,
+     "xg_for": 0.7413,
+     "xg_against": 2.9945
     },
     {
      "round": "Matchday 20",
@@ -6786,11 +6810,11 @@
      "date": "2027-01-31",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.3744,
-     "draw": 0.2481,
-     "loss": 0.3776,
-     "xg_for": 1.502,
-     "xg_against": 1.5092
+     "win": 0.3892,
+     "draw": 0.2474,
+     "loss": 0.3634,
+     "xg_for": 1.5407,
+     "xg_against": 1.4818
     },
     {
      "round": "Matchday 23",
@@ -6819,11 +6843,11 @@
      "date": "2027-02-21",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0389,
-     "draw": 0.0784,
-     "loss": 0.8827,
-     "xg_for": 0.778,
-     "xg_against": 3.6993
+     "win": 0.0395,
+     "draw": 0.0793,
+     "loss": 0.8812,
+     "xg_for": 0.7803,
+     "xg_against": 3.6835
     },
     {
      "round": "Matchday 26",
@@ -6885,11 +6909,11 @@
      "date": "2027-04-11",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1008,
-     "draw": 0.165,
-     "loss": 0.7343,
-     "xg_for": 0.8036,
-     "xg_against": 2.4531
+     "win": 0.1044,
+     "draw": 0.1675,
+     "loss": 0.7281,
+     "xg_for": 0.8175,
+     "xg_against": 2.4348
     },
     {
      "round": "Matchday 32",
@@ -6918,11 +6942,11 @@
      "date": "2027-05-02",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.1672,
-     "draw": 0.2028,
-     "loss": 0.63,
-     "xg_for": 1.0247,
-     "xg_against": 2.1584
+     "win": 0.1606,
+     "draw": 0.199,
+     "loss": 0.6404,
+     "xg_for": 1.0112,
+     "xg_against": 2.1952
     },
     {
      "round": "Matchday 35",
@@ -6987,13 +7011,13 @@
     "goals_against": 28
    },
    "projection": {
-    "points": 29.2584,
+    "points": 29.2958,
     "points_low": 21,
     "points_high": 38,
-    "goals_for": 36.7743,
+    "goals_for": 36.8091,
     "goals_for_low": 30,
     "goals_for_high": 44,
-    "goals_against": 67.3016,
+    "goals_against": 67.2613,
     "goals_against_low": 58,
     "goals_against_high": 77,
     "remaining": 24
@@ -7355,11 +7379,11 @@
      "date": "2026-12-13",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1089,
-     "draw": 0.1578,
-     "loss": 0.7332,
-     "xg_for": 0.9389,
-     "xg_against": 2.6326
+     "win": 0.1102,
+     "draw": 0.1589,
+     "loss": 0.7309,
+     "xg_for": 0.9416,
+     "xg_against": 2.6214
     },
     {
      "round": "Matchday 17",
@@ -7399,22 +7423,22 @@
      "date": "2027-01-17",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.1504,
-     "draw": 0.2043,
-     "loss": 0.6453,
-     "xg_for": 0.9066,
-     "xg_against": 2.0953
+     "win": 0.1444,
+     "draw": 0.2003,
+     "loss": 0.6553,
+     "xg_for": 0.8946,
+     "xg_against": 2.131
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-24",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.1748,
-     "draw": 0.2161,
-     "loss": 0.6091,
-     "xg_for": 0.9741,
-     "xg_against": 1.9985
+     "win": 0.1844,
+     "draw": 0.2203,
+     "loss": 0.5953,
+     "xg_for": 0.9992,
+     "xg_against": 1.9621
     },
     {
      "round": "Matchday 22",
@@ -7465,11 +7489,11 @@
      "date": "2027-02-28",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.2054,
-     "draw": 0.2411,
-     "loss": 0.5534,
-     "xg_for": 0.9697,
-     "xg_against": 1.7457
+     "win": 0.2112,
+     "draw": 0.2426,
+     "loss": 0.5462,
+     "xg_for": 0.9866,
+     "xg_against": 1.7327
     },
     {
      "round": "Matchday 27",
@@ -7586,11 +7610,11 @@
      "date": "2027-05-23",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0351,
-     "draw": 0.0779,
-     "loss": 0.8871,
-     "xg_for": 0.6883,
-     "xg_against": 3.5911
+     "win": 0.0356,
+     "draw": 0.0788,
+     "loss": 0.8856,
+     "xg_for": 0.6903,
+     "xg_against": 3.5758
     },
     {
      "round": "Matchday 38",
@@ -7622,15 +7646,15 @@
     "goals_against": 24
    },
    "projection": {
-    "points": 43.8262,
+    "points": 43.8946,
     "points_low": 35,
     "points_high": 53,
-    "goals_for": 41.8708,
+    "goals_for": 41.9387,
     "goals_for_low": 34,
     "goals_for_high": 50,
-    "goals_against": 60.7991,
+    "goals_against": 60.7828,
     "goals_against_low": 52,
-    "goals_against_high": 70,
+    "goals_against_high": 71,
     "remaining": 24
    },
    "progression": [
@@ -7990,11 +8014,11 @@
      "date": "2026-12-13",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.0851,
-     "draw": 0.1519,
-     "loss": 0.763,
-     "xg_for": 0.7482,
-     "xg_against": 2.5589
+     "win": 0.0811,
+     "draw": 0.1474,
+     "loss": 0.7715,
+     "xg_for": 0.7384,
+     "xg_against": 2.6025
     },
     {
      "round": "Matchday 17",
@@ -8012,22 +8036,22 @@
      "date": "2027-01-03",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.2291,
-     "draw": 0.2378,
-     "loss": 0.5332,
-     "xg_for": 1.0967,
-     "xg_against": 1.7893
+     "win": 0.2405,
+     "draw": 0.2407,
+     "loss": 0.5189,
+     "xg_for": 1.1249,
+     "xg_against": 1.7567
     },
     {
      "round": "Matchday 19",
      "date": "2027-01-10",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1527,
-     "draw": 0.1867,
-     "loss": 0.6607,
-     "xg_for": 1.0571,
-     "xg_against": 2.3569
+     "win": 0.1543,
+     "draw": 0.1876,
+     "loss": 0.6581,
+     "xg_for": 1.0602,
+     "xg_against": 2.3469
     },
     {
      "round": "Matchday 20",
@@ -8078,11 +8102,11 @@
      "date": "2027-02-14",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.2625,
-     "draw": 0.2583,
-     "loss": 0.4792,
-     "xg_for": 1.0918,
-     "xg_against": 1.563
+     "win": 0.2692,
+     "draw": 0.259,
+     "loss": 0.4718,
+     "xg_for": 1.1108,
+     "xg_against": 1.5513
     },
     {
      "round": "Matchday 25",
@@ -8155,11 +8179,11 @@
      "date": "2027-04-11",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.1999,
-     "draw": 0.229,
-     "loss": 0.5711,
-     "xg_for": 1.0207,
-     "xg_against": 1.8759
+     "win": 0.1929,
+     "draw": 0.2257,
+     "loss": 0.5815,
+     "xg_for": 1.0072,
+     "xg_against": 1.9079
     },
     {
      "round": "Matchday 32",
@@ -8188,22 +8212,22 @@
      "date": "2027-05-02",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0552,
-     "draw": 0.105,
-     "loss": 0.8398,
-     "xg_for": 0.7749,
-     "xg_against": 3.2151
+     "win": 0.056,
+     "draw": 0.106,
+     "loss": 0.838,
+     "xg_for": 0.7772,
+     "xg_against": 3.2014
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-09",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.4131,
-     "draw": 0.2571,
-     "loss": 0.3298,
-     "xg_for": 1.496,
-     "xg_against": 1.3117
+     "win": 0.4279,
+     "draw": 0.2554,
+     "loss": 0.3167,
+     "xg_for": 1.5345,
+     "xg_against": 1.2878
     },
     {
      "round": "Matchday 36",
@@ -8248,25 +8272,25 @@
   },
   "Real Madrid": {
    "record": {
-    "played": 14,
-    "points": 33,
-    "wins": 11,
+    "played": 15,
+    "points": 36,
+    "wins": 12,
     "draws": 0,
     "losses": 3,
-    "goals_for": 34,
+    "goals_for": 38,
     "goals_against": 13
    },
    "projection": {
-    "points": 83.6208,
-    "points_low": 75,
-    "points_high": 92,
-    "goals_for": 86.3071,
-    "goals_for_low": 75,
-    "goals_for_high": 98,
-    "goals_against": 36.331,
-    "goals_against_low": 30,
-    "goals_against_high": 44,
-    "remaining": 24
+    "points": 85.4094,
+    "points_low": 77,
+    "points_high": 93,
+    "goals_for": 89.2092,
+    "goals_for_low": 78,
+    "goals_for_high": 101,
+    "goals_against": 34.7264,
+    "goals_against_low": 28,
+    "goals_against_high": 42,
+    "remaining": 23
    },
    "progression": [
     {
@@ -8276,7 +8300,7 @@
      "points_low": 65,
      "points_high": 88,
      "goals_for": 76.7846,
-     "goals_for_low": 61,
+     "goals_for_low": 62,
      "goals_for_high": 93,
      "goals_against": 37.2607,
      "goals_against_low": 28,
@@ -8287,7 +8311,7 @@
      "matches_played": 1,
      "as_of": "2026-08-22",
      "points": 78.0839,
-     "points_low": 66,
+     "points_low": 67,
      "points_high": 89,
      "goals_for": 76.8826,
      "goals_for_low": 62,
@@ -8305,9 +8329,9 @@
      "points_high": 90,
      "goals_for": 79.8264,
      "goals_for_low": 65,
-     "goals_for_high": 96,
+     "goals_for_high": 95,
      "goals_against": 37.2779,
-     "goals_against_low": 29,
+     "goals_against_low": 28,
      "goals_against_high": 47,
      "remaining": 36
     },
@@ -8318,7 +8342,7 @@
      "points_low": 70,
      "points_high": 91,
      "goals_for": 82.8956,
-     "goals_for_low": 68,
+     "goals_for_low": 69,
      "goals_for_high": 98,
      "goals_against": 36.2054,
      "goals_against_low": 28,
@@ -8349,7 +8373,7 @@
      "goals_for_low": 69,
      "goals_for_high": 98,
      "goals_against": 36.8143,
-     "goals_against_low": 29,
+     "goals_against_low": 28,
      "goals_against_high": 46,
      "remaining": 33
     },
@@ -8357,10 +8381,10 @@
      "matches_played": 6,
      "as_of": "2026-09-15",
      "points": 80.8266,
-     "points_low": 71,
+     "points_low": 70,
      "points_high": 91,
      "goals_for": 84.7657,
-     "goals_for_low": 71,
+     "goals_for_low": 70,
      "goals_for_high": 99,
      "goals_against": 38.2594,
      "goals_against_low": 30,
@@ -8375,7 +8399,7 @@
      "points_high": 88,
      "goals_for": 83.9051,
      "goals_for_low": 70,
-     "goals_for_high": 99,
+     "goals_for_high": 97,
      "goals_against": 39.7333,
      "goals_against_low": 32,
      "goals_against_high": 48,
@@ -8388,8 +8412,8 @@
      "points_low": 70,
      "points_high": 89,
      "goals_for": 81.9345,
-     "goals_for_low": 69,
-     "goals_for_high": 96,
+     "goals_for_low": 68,
+     "goals_for_high": 95,
      "goals_against": 38.1722,
      "goals_against_low": 30,
      "goals_against_high": 47,
@@ -8416,11 +8440,11 @@
      "points_low": 73,
      "points_high": 92,
      "goals_for": 85.2822,
-     "goals_for_low": 72,
-     "goals_for_high": 98,
+     "goals_for_low": 73,
+     "goals_for_high": 99,
      "goals_against": 37.5439,
      "goals_against_low": 30,
-     "goals_against_high": 46,
+     "goals_against_high": 45,
      "remaining": 28
     },
     {
@@ -8447,7 +8471,7 @@
      "goals_for_low": 76,
      "goals_for_high": 101,
      "goals_against": 34.5974,
-     "goals_against_low": 27,
+     "goals_against_low": 28,
      "goals_against_high": 42,
      "remaining": 26
     },
@@ -8455,11 +8479,11 @@
      "matches_played": 13,
      "as_of": "2026-11-21",
      "points": 86.3238,
-     "points_low": 78,
+     "points_low": 77,
      "points_high": 95,
      "goals_for": 87.9104,
      "goals_for_low": 76,
-     "goals_for_high": 101,
+     "goals_for_high": 100,
      "goals_against": 34.6702,
      "goals_against_low": 28,
      "goals_against_high": 42,
@@ -8475,9 +8499,23 @@
      "goals_for_low": 75,
      "goals_for_high": 98,
      "goals_against": 36.2866,
-     "goals_against_low": 30,
-     "goals_against_high": 43,
+     "goals_against_low": 29,
+     "goals_against_high": 44,
      "remaining": 24
+    },
+    {
+     "matches_played": 15,
+     "as_of": "2026-12-02",
+     "points": 85.4094,
+     "points_low": 77,
+     "points_high": 93,
+     "goals_for": 89.2092,
+     "goals_for_low": 78,
+     "goals_for_high": 101,
+     "goals_against": 34.7264,
+     "goals_against_low": 28,
+     "goals_against_high": 42,
+     "remaining": 23
     }
    ],
    "played": [
@@ -8606,6 +8644,15 @@
      "goals_for": 1,
      "goals_against": 2,
      "result": "L"
+    },
+    {
+     "round": "Matchday 23",
+     "date": "2026-12-02",
+     "opponent": "Sociedad",
+     "venue": "Away",
+     "goals_for": 4,
+     "goals_against": 0,
+     "result": "W"
     }
    ],
    "fixtures": [
@@ -8614,271 +8661,260 @@
      "date": "2026-12-06",
      "opponent": "Ath Bilbao",
      "venue": "Away",
-     "win": 0.4829,
-     "draw": 0.2496,
-     "loss": 0.2675,
-     "xg_for": 1.6487,
-     "xg_against": 1.1679
+     "win": 0.4933,
+     "draw": 0.2474,
+     "loss": 0.2593,
+     "xg_for": 1.6768,
+     "xg_against": 1.1526
     },
     {
      "round": "Matchday 16",
      "date": "2026-12-13",
      "opponent": "Osasuna",
      "venue": "Home",
-     "win": 0.763,
-     "draw": 0.1519,
-     "loss": 0.0851,
-     "xg_for": 2.5589,
-     "xg_against": 0.7482
+     "win": 0.7715,
+     "draw": 0.1474,
+     "loss": 0.0811,
+     "xg_for": 2.6025,
+     "xg_against": 0.7384
     },
     {
      "round": "Matchday 17",
      "date": "2026-12-20",
      "opponent": "La Coruna",
      "venue": "Away",
-     "win": 0.6084,
-     "draw": 0.2168,
-     "loss": 0.1749,
-     "xg_for": 1.9907,
-     "xg_against": 0.9701
+     "win": 0.6186,
+     "draw": 0.2131,
+     "loss": 0.1683,
+     "xg_for": 2.0247,
+     "xg_against": 0.9574
     },
     {
      "round": "Matchday 18",
      "date": "2027-01-03",
      "opponent": "Getafe",
      "venue": "Home",
-     "win": 0.7631,
-     "draw": 0.165,
-     "loss": 0.0719,
-     "xg_for": 2.2616,
-     "xg_against": 0.5458
+     "win": 0.771,
+     "draw": 0.1604,
+     "loss": 0.0686,
+     "xg_for": 2.3002,
+     "xg_against": 0.5387
     },
     {
      "round": "Matchday 19",
      "date": "2027-01-10",
      "opponent": "Levante",
      "venue": "Home",
-     "win": 0.814,
-     "draw": 0.1215,
-     "loss": 0.0645,
-     "xg_for": 2.9443,
-     "xg_against": 0.7512
+     "win": 0.8218,
+     "draw": 0.1172,
+     "loss": 0.061,
+     "xg_for": 2.9945,
+     "xg_against": 0.7413
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-17",
      "opponent": "Malaga",
      "venue": "Away",
-     "win": 0.6453,
-     "draw": 0.2043,
-     "loss": 0.1504,
-     "xg_for": 2.0953,
-     "xg_against": 0.9066
+     "win": 0.6553,
+     "draw": 0.2003,
+     "loss": 0.1444,
+     "xg_for": 2.131,
+     "xg_against": 0.8946
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-24",
      "opponent": "Betis",
      "venue": "Home",
-     "win": 0.6882,
-     "draw": 0.1785,
-     "loss": 0.1333,
-     "xg_for": 2.4101,
-     "xg_against": 0.9767
+     "win": 0.6982,
+     "draw": 0.1743,
+     "loss": 0.1275,
+     "xg_for": 2.4511,
+     "xg_against": 0.9638
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-31",
      "opponent": "Vallecano",
      "venue": "Away",
-     "win": 0.5422,
-     "draw": 0.2405,
-     "loss": 0.2173,
-     "xg_for": 1.7569,
-     "xg_against": 1.0266
-    },
-    {
-     "round": "Matchday 23",
-     "date": "2027-02-07",
-     "opponent": "Sociedad",
-     "venue": "Away",
-     "win": 0.5336,
-     "draw": 0.2215,
-     "loss": 0.2449,
-     "xg_for": 1.9961,
-     "xg_against": 1.299
+     "win": 0.5525,
+     "draw": 0.2375,
+     "loss": 0.21,
+     "xg_for": 1.7868,
+     "xg_against": 1.0131
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-14",
      "opponent": "Ath Bilbao",
      "venue": "Home",
-     "win": 0.6869,
-     "draw": 0.187,
-     "loss": 0.1261,
-     "xg_for": 2.249,
-     "xg_against": 0.8562
+     "win": 0.6965,
+     "draw": 0.1828,
+     "loss": 0.1208,
+     "xg_for": 2.2874,
+     "xg_against": 0.8449
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-21",
      "opponent": "Sevilla",
      "venue": "Away",
-     "win": 0.5531,
-     "draw": 0.2272,
-     "loss": 0.2197,
-     "xg_for": 1.9107,
-     "xg_against": 1.13
+     "win": 0.5638,
+     "draw": 0.2242,
+     "loss": 0.212,
+     "xg_for": 1.9433,
+     "xg_against": 1.1151
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-28",
      "opponent": "Valencia",
      "venue": "Home",
-     "win": 0.7674,
-     "draw": 0.1521,
-     "loss": 0.0805,
-     "xg_for": 2.5172,
-     "xg_against": 0.6997
+     "win": 0.7757,
+     "draw": 0.1476,
+     "loss": 0.0767,
+     "xg_for": 2.5601,
+     "xg_against": 0.6905
     },
     {
      "round": "Matchday 27",
      "date": "2027-03-07",
      "opponent": "Villarreal",
      "venue": "Away",
-     "win": 0.4324,
-     "draw": 0.2361,
-     "loss": 0.3314,
-     "xg_for": 1.7382,
-     "xg_against": 1.5001
+     "win": 0.4433,
+     "draw": 0.235,
+     "loss": 0.3217,
+     "xg_for": 1.7678,
+     "xg_against": 1.4803
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-14",
      "opponent": "Espanol",
      "venue": "Home",
-     "win": 0.7804,
-     "draw": 0.1449,
-     "loss": 0.0747,
-     "xg_for": 2.5904,
-     "xg_against": 0.6889
+     "win": 0.7886,
+     "draw": 0.1404,
+     "loss": 0.071,
+     "xg_for": 2.6346,
+     "xg_against": 0.6798
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-21",
      "opponent": "Celta",
      "venue": "Away",
-     "win": 0.508,
-     "draw": 0.2451,
-     "loss": 0.2469,
-     "xg_for": 1.7065,
-     "xg_against": 1.1205
+     "win": 0.5184,
+     "draw": 0.2426,
+     "loss": 0.239,
+     "xg_for": 1.7356,
+     "xg_against": 1.1057
     },
     {
      "round": "Matchday 30",
      "date": "2027-04-04",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.5688,
-     "draw": 0.2206,
-     "loss": 0.2105,
-     "xg_for": 1.9872,
-     "xg_against": 1.1347
+     "win": 0.589,
+     "draw": 0.2143,
+     "loss": 0.1968,
+     "xg_for": 2.0562,
+     "xg_against": 1.1114
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-11",
      "opponent": "Osasuna",
      "venue": "Away",
-     "win": 0.5711,
-     "draw": 0.229,
-     "loss": 0.1999,
-     "xg_for": 1.8759,
-     "xg_against": 1.0207
+     "win": 0.5815,
+     "draw": 0.2257,
+     "loss": 0.1929,
+     "xg_for": 1.9079,
+     "xg_against": 1.0072
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-18",
      "opponent": "Getafe",
      "venue": "Away",
-     "win": 0.5897,
-     "draw": 0.2474,
-     "loss": 0.1629,
-     "xg_for": 1.6579,
-     "xg_against": 0.7446
+     "win": 0.5991,
+     "draw": 0.2436,
+     "loss": 0.1573,
+     "xg_for": 1.6862,
+     "xg_against": 0.7348
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-21",
      "opponent": "Elche",
      "venue": "Home",
-     "win": 0.8019,
-     "draw": 0.1289,
-     "loss": 0.0692,
-     "xg_for": 2.84,
-     "xg_against": 0.7473
+     "win": 0.8099,
+     "draw": 0.1246,
+     "loss": 0.0655,
+     "xg_for": 2.8884,
+     "xg_against": 0.7375
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-02",
      "opponent": "Levante",
      "venue": "Away",
-     "win": 0.63,
-     "draw": 0.2028,
-     "loss": 0.1672,
-     "xg_for": 2.1584,
-     "xg_against": 1.0247
+     "win": 0.6404,
+     "draw": 0.199,
+     "loss": 0.1606,
+     "xg_for": 2.1952,
+     "xg_against": 1.0112
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-09",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.4322,
-     "draw": 0.2214,
-     "loss": 0.3465,
-     "xg_for": 1.9241,
-     "xg_against": 1.7111
+     "win": 0.4464,
+     "draw": 0.2202,
+     "loss": 0.3334,
+     "xg_for": 1.9625,
+     "xg_against": 1.6814
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-16",
      "opponent": "Santander",
      "venue": "Home",
-     "win": 0.8095,
-     "draw": 0.1228,
-     "loss": 0.0677,
-     "xg_for": 2.9598,
-     "xg_against": 0.7846
+     "win": 0.8174,
+     "draw": 0.1185,
+     "loss": 0.0641,
+     "xg_for": 3.0102,
+     "xg_against": 0.7742
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Alaves",
      "venue": "Away",
-     "win": 0.5464,
-     "draw": 0.2354,
-     "loss": 0.2183,
-     "xg_for": 1.8135,
-     "xg_against": 1.0647
+     "win": 0.5568,
+     "draw": 0.2324,
+     "loss": 0.2109,
+     "xg_for": 1.8444,
+     "xg_against": 1.0507
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "La Coruna",
      "venue": "Home",
-     "win": 0.793,
-     "draw": 0.136,
-     "loss": 0.071,
-     "xg_for": 2.7156,
-     "xg_against": 0.7112
+     "win": 0.801,
+     "draw": 0.1316,
+     "loss": 0.0673,
+     "xg_for": 2.7618,
+     "xg_against": 0.7018
     }
    ],
    "rating": {
-    "gf": 2.0798,
-    "ga": 0.9534,
-    "sotf": 6.5397,
-    "sota": 3.5447
+    "gf": 2.1182,
+    "ga": 0.9343,
+    "sotf": 6.5889,
+    "sota": 3.5338
    }
   },
   "Santander": {
@@ -8892,15 +8928,15 @@
     "goals_against": 33
    },
    "projection": {
-    "points": 46.7605,
+    "points": 46.8225,
     "points_low": 38,
-    "points_high": 55,
-    "goals_for": 52.2362,
+    "points_high": 56,
+    "goals_for": 52.2932,
     "goals_for_low": 44,
-    "goals_for_high": 60,
-    "goals_against": 73.285,
+    "goals_for_high": 61,
+    "goals_against": 73.2542,
     "goals_against_low": 64,
-    "goals_against_high": 83,
+    "goals_against_high": 84,
     "remaining": 24
    },
    "progression": [
@@ -9293,11 +9329,11 @@
      "date": "2027-01-10",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1056,
-     "draw": 0.166,
-     "loss": 0.7284,
-     "xg_for": 0.8392,
-     "xg_against": 2.466
+     "win": 0.1094,
+     "draw": 0.1685,
+     "loss": 0.7221,
+     "xg_for": 0.8538,
+     "xg_against": 2.4476
     },
     {
      "round": "Matchday 20",
@@ -9392,11 +9428,11 @@
      "date": "2027-03-14",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.2376,
-     "draw": 0.2362,
-     "loss": 0.5262,
-     "xg_for": 1.1448,
-     "xg_against": 1.8078
+     "win": 0.2442,
+     "draw": 0.2373,
+     "loss": 0.5185,
+     "xg_for": 1.1647,
+     "xg_against": 1.7943
     },
     {
      "round": "Matchday 29",
@@ -9425,22 +9461,22 @@
      "date": "2027-04-11",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1279,
-     "draw": 0.1596,
-     "loss": 0.7124,
-     "xg_for": 1.1084,
-     "xg_against": 2.7261
+     "win": 0.1294,
+     "draw": 0.1607,
+     "loss": 0.71,
+     "xg_for": 1.1116,
+     "xg_against": 2.7145
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-18",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.2032,
-     "draw": 0.2139,
-     "loss": 0.5829,
-     "xg_for": 1.1499,
-     "xg_against": 2.0695
+     "win": 0.2143,
+     "draw": 0.2175,
+     "loss": 0.5682,
+     "xg_for": 1.1796,
+     "xg_against": 2.0319
     },
     {
      "round": "Matchday 33",
@@ -9480,11 +9516,11 @@
      "date": "2027-05-16",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.0677,
-     "draw": 0.1228,
-     "loss": 0.8095,
-     "xg_for": 0.7846,
-     "xg_against": 2.9598
+     "win": 0.0641,
+     "draw": 0.1185,
+     "loss": 0.8174,
+     "xg_for": 0.7742,
+     "xg_against": 3.0102
     },
     {
      "round": "Matchday 37",
@@ -9527,13 +9563,13 @@
     "goals_against": 22
    },
    "projection": {
-    "points": 53.6699,
+    "points": 53.7075,
     "points_low": 45,
     "points_high": 63,
-    "goals_for": 53.8819,
+    "goals_for": 53.9276,
     "goals_for_low": 45,
     "goals_for_high": 63,
-    "goals_against": 56.9104,
+    "goals_against": 56.8884,
     "goals_against_low": 48,
     "goals_against_high": 66,
     "remaining": 24
@@ -9994,11 +10030,11 @@
      "date": "2027-02-21",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.2197,
-     "draw": 0.2272,
-     "loss": 0.5531,
-     "xg_for": 1.13,
-     "xg_against": 1.9107
+     "win": 0.212,
+     "draw": 0.2242,
+     "loss": 0.5638,
+     "xg_for": 1.1151,
+     "xg_against": 1.9433
     },
     {
      "round": "Matchday 26",
@@ -10016,11 +10052,11 @@
      "date": "2027-03-07",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.4474,
-     "draw": 0.2456,
-     "loss": 0.307,
-     "xg_for": 1.6562,
-     "xg_against": 1.336
+     "win": 0.4629,
+     "draw": 0.2431,
+     "loss": 0.2939,
+     "xg_for": 1.6989,
+     "xg_against": 1.3117
     },
     {
      "round": "Matchday 28",
@@ -10049,11 +10085,11 @@
      "date": "2027-04-04",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0613,
-     "draw": 0.1069,
-     "loss": 0.8318,
-     "xg_for": 0.8579,
-     "xg_against": 3.2748
+     "win": 0.0622,
+     "draw": 0.1079,
+     "loss": 0.8299,
+     "xg_for": 0.8604,
+     "xg_against": 3.2608
     },
     {
      "round": "Matchday 31",
@@ -10071,11 +10107,11 @@
      "date": "2027-04-18",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1388,
-     "draw": 0.196,
-     "loss": 0.6652,
-     "xg_for": 0.8861,
-     "xg_against": 2.1716
+     "win": 0.1434,
+     "draw": 0.1982,
+     "loss": 0.6584,
+     "xg_for": 0.9015,
+     "xg_against": 2.1554
     },
     {
      "round": "Matchday 33",
@@ -10153,36 +10189,36 @@
   },
   "Sociedad": {
    "record": {
-    "played": 14,
+    "played": 15,
     "points": 22,
     "wins": 7,
     "draws": 1,
-    "losses": 6,
+    "losses": 7,
     "goals_for": 25,
-    "goals_against": 27
+    "goals_against": 31
    },
    "projection": {
-    "points": 54.6959,
-    "points_low": 46,
-    "points_high": 64,
-    "goals_for": 60.4205,
-    "goals_for_low": 52,
-    "goals_for_high": 70,
-    "goals_against": 64.2283,
-    "goals_against_low": 55,
-    "goals_against_high": 74,
-    "remaining": 24
+    "points": 52.8651,
+    "points_low": 44,
+    "points_high": 62,
+    "goals_for": 58.5245,
+    "goals_for_low": 50,
+    "goals_for_high": 68,
+    "goals_against": 67.0975,
+    "goals_against_low": 58,
+    "goals_against_high": 77,
+    "remaining": 23
    },
    "progression": [
     {
      "matches_played": 0,
      "as_of": "2026-08-14",
      "points": 52.3421,
-     "points_low": 41,
+     "points_low": 40,
      "points_high": 64,
      "goals_for": 51.485,
      "goals_for_low": 40,
-     "goals_for_high": 63,
+     "goals_for_high": 64,
      "goals_against": 52.1199,
      "goals_against_low": 41,
      "goals_against_high": 64,
@@ -10198,7 +10234,7 @@
      "goals_for_low": 38,
      "goals_for_high": 61,
      "goals_against": 51.4667,
-     "goals_against_low": 41,
+     "goals_against_low": 40,
      "goals_against_high": 63,
      "remaining": 37
     },
@@ -10207,7 +10243,7 @@
      "as_of": "2026-08-26",
      "points": 49.0334,
      "points_low": 38,
-     "points_high": 60,
+     "points_high": 61,
      "goals_for": 49.1689,
      "goals_for_low": 38,
      "goals_for_high": 60,
@@ -10220,11 +10256,11 @@
      "matches_played": 3,
      "as_of": "2026-08-29",
      "points": 50.778,
-     "points_low": 40,
+     "points_low": 39,
      "points_high": 62,
      "goals_for": 50.2585,
      "goals_for_low": 40,
-     "goals_for_high": 62,
+     "goals_for_high": 61,
      "goals_against": 54.434,
      "goals_against_low": 44,
      "goals_against_high": 66,
@@ -10240,7 +10276,7 @@
      "goals_for_low": 38,
      "goals_for_high": 59,
      "goals_against": 52.5738,
-     "goals_against_low": 43,
+     "goals_against_low": 42,
      "goals_against_high": 64,
      "remaining": 34
     },
@@ -10262,11 +10298,11 @@
      "matches_played": 6,
      "as_of": "2026-09-13",
      "points": 49.9393,
-     "points_low": 40,
+     "points_low": 39,
      "points_high": 61,
      "goals_for": 48.9112,
      "goals_for_low": 39,
-     "goals_for_high": 59,
+     "goals_for_high": 60,
      "goals_against": 56.3564,
      "goals_against_low": 46,
      "goals_against_high": 67,
@@ -10280,9 +10316,9 @@
      "points_high": 63,
      "goals_for": 52.0282,
      "goals_for_low": 42,
-     "goals_for_high": 62,
+     "goals_for_high": 63,
      "goals_against": 57.3601,
-     "goals_against_low": 47,
+     "goals_against_low": 48,
      "goals_against_high": 68,
      "remaining": 31
     },
@@ -10297,7 +10333,7 @@
      "goals_for_high": 64,
      "goals_against": 58.7244,
      "goals_against_low": 49,
-     "goals_against_high": 70,
+     "goals_against_high": 69,
      "remaining": 30
     },
     {
@@ -10308,7 +10344,7 @@
      "points_high": 67,
      "goals_for": 60.0895,
      "goals_for_low": 50,
-     "goals_for_high": 70,
+     "goals_for_high": 71,
      "goals_against": 59.8611,
      "goals_against_low": 50,
      "goals_against_high": 71,
@@ -10322,7 +10358,7 @@
      "points_high": 68,
      "goals_for": 60.2967,
      "goals_for_low": 50,
-     "goals_for_high": 70,
+     "goals_for_high": 71,
      "goals_against": 59.3876,
      "goals_against_low": 50,
      "goals_against_high": 70,
@@ -10338,7 +10374,7 @@
      "goals_for_low": 50,
      "goals_for_high": 70,
      "goals_against": 59.936,
-     "goals_against_low": 50,
+     "goals_against_low": 51,
      "goals_against_high": 70,
      "remaining": 27
     },
@@ -10349,7 +10385,7 @@
      "points_low": 49,
      "points_high": 68,
      "goals_for": 58.9353,
-     "goals_for_low": 50,
+     "goals_for_low": 49,
      "goals_for_high": 69,
      "goals_against": 58.0074,
      "goals_against_low": 49,
@@ -10377,12 +10413,26 @@
      "points_low": 46,
      "points_high": 64,
      "goals_for": 60.4802,
-     "goals_for_low": 51,
+     "goals_for_low": 52,
      "goals_for_high": 70,
      "goals_against": 64.2857,
      "goals_against_low": 55,
      "goals_against_high": 74,
      "remaining": 24
+    },
+    {
+     "matches_played": 15,
+     "as_of": "2026-12-02",
+     "points": 52.8651,
+     "points_low": 44,
+     "points_high": 62,
+     "goals_for": 58.5245,
+     "goals_for_low": 50,
+     "goals_for_high": 68,
+     "goals_against": 67.0975,
+     "goals_against_low": 58,
+     "goals_against_high": 77,
+     "remaining": 23
     }
    ],
    "played": [
@@ -10511,6 +10561,15 @@
      "goals_for": 2,
      "goals_against": 4,
      "result": "L"
+    },
+    {
+     "round": "Matchday 23",
+     "date": "2026-12-02",
+     "opponent": "Real Madrid",
+     "venue": "Home",
+     "goals_for": 0,
+     "goals_against": 4,
+     "result": "L"
     }
    ],
    "fixtures": [
@@ -10519,271 +10578,260 @@
      "date": "2026-12-06",
      "opponent": "Villarreal",
      "venue": "Away",
-     "win": 0.2006,
-     "draw": 0.2047,
-     "loss": 0.5947,
-     "xg_for": 1.2154,
-     "xg_against": 2.1986
+     "win": 0.1894,
+     "draw": 0.1996,
+     "loss": 0.6109,
+     "xg_for": 1.1933,
+     "xg_against": 2.2553
     },
     {
      "round": "Matchday 16",
      "date": "2026-12-13",
      "opponent": "Getafe",
      "venue": "Home",
-     "win": 0.5561,
-     "draw": 0.2578,
-     "loss": 0.1861,
-     "xg_for": 1.5814,
-     "xg_against": 0.8
+     "win": 0.5434,
+     "draw": 0.2615,
+     "loss": 0.1951,
+     "xg_for": 1.5526,
+     "xg_against": 0.8207
     },
     {
      "round": "Matchday 17",
      "date": "2026-12-20",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0681,
-     "draw": 0.1063,
-     "loss": 0.8257,
-     "xg_for": 0.9863,
-     "xg_against": 3.4211
+     "win": 0.0632,
+     "draw": 0.1012,
+     "loss": 0.8356,
+     "xg_for": 0.9711,
+     "xg_against": 3.4943
     },
     {
      "round": "Matchday 18",
      "date": "2027-01-03",
      "opponent": "Osasuna",
      "venue": "Home",
-     "win": 0.5332,
-     "draw": 0.2378,
-     "loss": 0.2291,
-     "xg_for": 1.7893,
-     "xg_against": 1.0967
+     "win": 0.5189,
+     "draw": 0.2407,
+     "loss": 0.2405,
+     "xg_for": 1.7567,
+     "xg_against": 1.1249
     },
     {
      "round": "Matchday 19",
      "date": "2027-01-10",
      "opponent": "Alaves",
      "venue": "Away",
-     "win": 0.3071,
-     "draw": 0.2542,
-     "loss": 0.4387,
-     "xg_for": 1.2681,
-     "xg_against": 1.5605
+     "win": 0.2944,
+     "draw": 0.2518,
+     "loss": 0.4538,
+     "xg_for": 1.245,
+     "xg_against": 1.6007
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-17",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1544,
-     "draw": 0.1927,
-     "loss": 0.6529,
-     "xg_for": 1.0186,
-     "xg_against": 2.2686
+     "win": 0.1501,
+     "draw": 0.1891,
+     "loss": 0.6609,
+     "xg_for": 1.0175,
+     "xg_against": 2.3097
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-24",
      "opponent": "Malaga",
      "venue": "Home",
-     "win": 0.6091,
-     "draw": 0.2161,
-     "loss": 0.1748,
-     "xg_for": 1.9985,
-     "xg_against": 0.9741
+     "win": 0.5953,
+     "draw": 0.2203,
+     "loss": 0.1844,
+     "xg_for": 1.9621,
+     "xg_against": 0.9992
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-31",
      "opponent": "Levante",
      "venue": "Away",
-     "win": 0.3776,
-     "draw": 0.2481,
-     "loss": 0.3744,
-     "xg_for": 1.5092,
-     "xg_against": 1.502
-    },
-    {
-     "round": "Matchday 23",
-     "date": "2027-02-07",
-     "opponent": "Real Madrid",
-     "venue": "Home",
-     "win": 0.2449,
-     "draw": 0.2215,
-     "loss": 0.5336,
-     "xg_for": 1.299,
-     "xg_against": 1.9961
+     "win": 0.3634,
+     "draw": 0.2474,
+     "loss": 0.3892,
+     "xg_for": 1.4818,
+     "xg_against": 1.5407
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-14",
      "opponent": "Betis",
      "venue": "Home",
-     "win": 0.4341,
-     "draw": 0.2411,
-     "loss": 0.3247,
-     "xg_for": 1.6852,
-     "xg_against": 1.4315
+     "win": 0.4192,
+     "draw": 0.2418,
+     "loss": 0.339,
+     "xg_for": 1.6545,
+     "xg_against": 1.4684
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-21",
      "opponent": "La Coruna",
      "venue": "Away",
-     "win": 0.3642,
-     "draw": 0.258,
-     "loss": 0.3778,
-     "xg_for": 1.392,
-     "xg_against": 1.4219
+     "win": 0.3507,
+     "draw": 0.2571,
+     "loss": 0.3922,
+     "xg_for": 1.3666,
+     "xg_against": 1.4586
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-28",
      "opponent": "Elche",
      "venue": "Home",
-     "win": 0.5777,
-     "draw": 0.2201,
-     "loss": 0.2022,
-     "xg_for": 1.9858,
-     "xg_against": 1.0954
+     "win": 0.5632,
+     "draw": 0.2237,
+     "loss": 0.2131,
+     "xg_for": 1.9497,
+     "xg_against": 1.1236
     },
     {
      "round": "Matchday 27",
      "date": "2027-03-07",
      "opponent": "Sevilla",
      "venue": "Away",
-     "win": 0.307,
-     "draw": 0.2456,
-     "loss": 0.4474,
-     "xg_for": 1.336,
-     "xg_against": 1.6562
+     "win": 0.2939,
+     "draw": 0.2431,
+     "loss": 0.4629,
+     "xg_for": 1.3117,
+     "xg_against": 1.6989
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-14",
      "opponent": "Getafe",
      "venue": "Away",
-     "win": 0.37,
-     "draw": 0.2938,
-     "loss": 0.3362,
-     "xg_for": 1.1593,
-     "xg_against": 1.0913
+     "win": 0.3579,
+     "draw": 0.2935,
+     "loss": 0.3486,
+     "xg_for": 1.1382,
+     "xg_against": 1.1195
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-21",
      "opponent": "Alaves",
      "venue": "Home",
-     "win": 0.5081,
-     "draw": 0.2429,
-     "loss": 0.249,
-     "xg_for": 1.7298,
-     "xg_against": 1.144
+     "win": 0.4937,
+     "draw": 0.2454,
+     "loss": 0.2609,
+     "xg_for": 1.6983,
+     "xg_against": 1.1735
     },
     {
      "round": "Matchday 30",
      "date": "2027-04-04",
      "opponent": "Valencia",
      "venue": "Home",
-     "win": 0.5432,
-     "draw": 0.2402,
-     "loss": 0.2166,
-     "xg_for": 1.7601,
-     "xg_against": 1.0256
+     "win": 0.5293,
+     "draw": 0.2433,
+     "loss": 0.2274,
+     "xg_for": 1.7281,
+     "xg_against": 1.052
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-11",
      "opponent": "Vallecano",
      "venue": "Away",
-     "win": 0.3071,
-     "draw": 0.2596,
-     "loss": 0.4333,
-     "xg_for": 1.2285,
-     "xg_against": 1.5047
+     "win": 0.2946,
+     "draw": 0.2573,
+     "loss": 0.4481,
+     "xg_for": 1.2061,
+     "xg_against": 1.5435
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-18",
      "opponent": "Santander",
      "venue": "Home",
-     "win": 0.5829,
-     "draw": 0.2139,
-     "loss": 0.2032,
-     "xg_for": 2.0695,
-     "xg_against": 1.1499
+     "win": 0.5682,
+     "draw": 0.2175,
+     "loss": 0.2143,
+     "xg_for": 2.0319,
+     "xg_against": 1.1796
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-21",
      "opponent": "Espanol",
      "venue": "Away",
-     "win": 0.3567,
-     "draw": 0.2639,
-     "loss": 0.3794,
-     "xg_for": 1.3278,
-     "xg_against": 1.3773
+     "win": 0.3435,
+     "draw": 0.2629,
+     "loss": 0.3936,
+     "xg_for": 1.3037,
+     "xg_against": 1.4128
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-02",
      "opponent": "Ath Bilbao",
      "venue": "Home",
-     "win": 0.4446,
-     "draw": 0.2537,
-     "loss": 0.3017,
-     "xg_for": 1.5726,
-     "xg_against": 1.2549
+     "win": 0.4304,
+     "draw": 0.2547,
+     "loss": 0.3149,
+     "xg_for": 1.544,
+     "xg_against": 1.2873
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-09",
      "opponent": "Osasuna",
      "venue": "Away",
-     "win": 0.3298,
-     "draw": 0.2571,
-     "loss": 0.4131,
-     "xg_for": 1.3117,
-     "xg_against": 1.496
+     "win": 0.3167,
+     "draw": 0.2554,
+     "loss": 0.4279,
+     "xg_for": 1.2878,
+     "xg_against": 1.5345
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-16",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1893,
-     "draw": 0.1848,
-     "loss": 0.6259,
-     "xg_for": 1.3454,
-     "xg_against": 2.5079
+     "win": 0.1797,
+     "draw": 0.1804,
+     "loss": 0.6399,
+     "xg_for": 1.3247,
+     "xg_against": 2.5616
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Celta",
      "venue": "Away",
-     "win": 0.2747,
-     "draw": 0.2497,
-     "loss": 0.4756,
-     "xg_for": 1.1933,
-     "xg_against": 1.6423
+     "win": 0.2626,
+     "draw": 0.2465,
+     "loss": 0.4909,
+     "xg_for": 1.1715,
+     "xg_against": 1.6847
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Villarreal",
      "venue": "Home",
-     "win": 0.3915,
-     "draw": 0.2365,
-     "loss": 0.372,
-     "xg_for": 1.6579,
-     "xg_against": 1.6118
+     "win": 0.3766,
+     "draw": 0.236,
+     "loss": 0.3874,
+     "xg_for": 1.6278,
+     "xg_against": 1.6533
     }
    ],
    "rating": {
-    "gf": 1.4796,
-    "ga": 1.5524,
-    "sotf": 4.5186,
-    "sota": 4.5629
+    "gf": 1.45,
+    "ga": 1.6013,
+    "sotf": 4.4882,
+    "sota": 4.6517
    }
   },
   "Valencia": {
@@ -10797,13 +10845,13 @@
     "goals_against": 21
    },
    "projection": {
-    "points": 41.5385,
+    "points": 41.5952,
     "points_low": 33,
     "points_high": 50,
-    "goals_for": 36.4128,
+    "goals_for": 36.4628,
     "goals_for_low": 29,
     "goals_for_high": 44,
-    "goals_against": 55.1264,
+    "goals_against": 55.0966,
     "goals_against_low": 47,
     "goals_against_high": 64,
     "remaining": 24
@@ -11165,11 +11213,11 @@
      "date": "2026-12-13",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1193,
-     "draw": 0.1965,
-     "loss": 0.6842,
-     "xg_for": 0.7485,
-     "xg_against": 2.0973
+     "win": 0.1232,
+     "draw": 0.1989,
+     "loss": 0.6779,
+     "xg_for": 0.7615,
+     "xg_against": 2.0816
     },
     {
      "round": "Matchday 17",
@@ -11231,11 +11279,11 @@
      "date": "2027-01-31",
      "opponent": "Barcelona",
      "venue": "Away",
-     "win": 0.0522,
-     "draw": 0.1047,
-     "loss": 0.8431,
-     "xg_for": 0.7247,
-     "xg_against": 3.1627
+     "win": 0.0529,
+     "draw": 0.1058,
+     "loss": 0.8413,
+     "xg_for": 0.7268,
+     "xg_against": 3.1493
     },
     {
      "round": "Matchday 23",
@@ -11275,11 +11323,11 @@
      "date": "2027-02-28",
      "opponent": "Real Madrid",
      "venue": "Away",
-     "win": 0.0805,
-     "draw": 0.1521,
-     "loss": 0.7674,
-     "xg_for": 0.6997,
-     "xg_against": 2.5172
+     "win": 0.0767,
+     "draw": 0.1476,
+     "loss": 0.7757,
+     "xg_for": 0.6905,
+     "xg_against": 2.5601
     },
     {
      "round": "Matchday 27",
@@ -11319,11 +11367,11 @@
      "date": "2027-04-04",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.2166,
-     "draw": 0.2402,
-     "loss": 0.5432,
-     "xg_for": 1.0256,
-     "xg_against": 1.7601
+     "win": 0.2274,
+     "draw": 0.2433,
+     "loss": 0.5293,
+     "xg_for": 1.052,
+     "xg_against": 1.7281
     },
     {
      "round": "Matchday 31",
@@ -11374,11 +11422,11 @@
      "date": "2027-05-09",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.2486,
-     "draw": 0.2619,
-     "loss": 0.4895,
-     "xg_for": 1.021,
-     "xg_against": 1.5375
+     "win": 0.255,
+     "draw": 0.2627,
+     "loss": 0.4823,
+     "xg_for": 1.0388,
+     "xg_against": 1.526
     },
     {
      "round": "Matchday 36",
@@ -11432,13 +11480,13 @@
     "goals_against": 22
    },
    "projection": {
-    "points": 47.2158,
+    "points": 47.2753,
     "points_low": 38,
     "points_high": 57,
-    "goals_for": 45.8808,
+    "goals_for": 45.9422,
     "goals_for_low": 38,
-    "goals_for_high": 54,
-    "goals_against": 55.0622,
+    "goals_for_high": 55,
+    "goals_against": 55.0345,
     "goals_against_low": 47,
     "goals_against_high": 64,
     "remaining": 25
@@ -11810,11 +11858,11 @@
      "date": "2027-01-03",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.2807,
-     "draw": 0.2671,
-     "loss": 0.4522,
-     "xg_for": 1.0982,
-     "xg_against": 1.4638
+     "win": 0.2876,
+     "draw": 0.2674,
+     "loss": 0.4449,
+     "xg_for": 1.1172,
+     "xg_against": 1.4529
     },
     {
      "round": "Matchday 19",
@@ -11854,11 +11902,11 @@
      "date": "2027-01-31",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.2173,
-     "draw": 0.2405,
-     "loss": 0.5422,
-     "xg_for": 1.0266,
-     "xg_against": 1.7569
+     "win": 0.21,
+     "draw": 0.2375,
+     "loss": 0.5525,
+     "xg_for": 1.0131,
+     "xg_against": 1.7868
     },
     {
      "round": "Matchday 23",
@@ -11931,11 +11979,11 @@
      "date": "2027-03-21",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.1694,
-     "draw": 0.1997,
-     "loss": 0.6308,
-     "xg_for": 1.0633,
-     "xg_against": 2.2074
+     "win": 0.1711,
+     "draw": 0.2007,
+     "loss": 0.6283,
+     "xg_for": 1.0664,
+     "xg_against": 2.198
     },
     {
      "round": "Matchday 30",
@@ -11953,11 +12001,11 @@
      "date": "2027-04-11",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.4333,
-     "draw": 0.2596,
-     "loss": 0.3071,
-     "xg_for": 1.5047,
-     "xg_against": 1.2285
+     "win": 0.4481,
+     "draw": 0.2573,
+     "loss": 0.2946,
+     "xg_for": 1.5435,
+     "xg_against": 1.2061
     },
     {
      "round": "Matchday 32",
@@ -12008,11 +12056,11 @@
      "date": "2027-05-16",
      "opponent": "Ath Madrid",
      "venue": "Away",
-     "win": 0.1398,
-     "draw": 0.2101,
-     "loss": 0.6501,
-     "xg_for": 0.805,
-     "xg_against": 1.9968
+     "win": 0.1442,
+     "draw": 0.2123,
+     "loss": 0.6435,
+     "xg_for": 0.819,
+     "xg_against": 1.9819
     },
     {
      "round": "Matchday 37",
@@ -12055,13 +12103,13 @@
     "goals_against": 19
    },
    "projection": {
-    "points": 58.6771,
+    "points": 58.769,
     "points_low": 49,
     "points_high": 68,
-    "goals_for": 63.136,
+    "goals_for": 63.2469,
     "goals_for_low": 53,
-    "goals_for_high": 73,
-    "goals_against": 49.3404,
+    "goals_for_high": 74,
+    "goals_against": 49.2975,
     "goals_against_low": 42,
     "goals_against_high": 58,
     "remaining": 24
@@ -12412,11 +12460,11 @@
      "date": "2026-12-06",
      "opponent": "Sociedad",
      "venue": "Home",
-     "win": 0.5947,
-     "draw": 0.2047,
-     "loss": 0.2006,
-     "xg_for": 2.1986,
-     "xg_against": 1.2154
+     "win": 0.6109,
+     "draw": 0.1996,
+     "loss": 0.1894,
+     "xg_for": 2.2553,
+     "xg_against": 1.1933
     },
     {
      "round": "Matchday 16",
@@ -12511,11 +12559,11 @@
      "date": "2027-02-14",
      "opponent": "Barcelona",
      "venue": "Home",
-     "win": 0.2716,
-     "draw": 0.2093,
-     "loss": 0.5191,
-     "xg_for": 1.5536,
-     "xg_against": 2.184
+     "win": 0.2738,
+     "draw": 0.2099,
+     "loss": 0.5163,
+     "xg_for": 1.5581,
+     "xg_against": 2.1747
     },
     {
      "round": "Matchday 25",
@@ -12544,11 +12592,11 @@
      "date": "2027-03-07",
      "opponent": "Real Madrid",
      "venue": "Home",
-     "win": 0.3314,
-     "draw": 0.2361,
-     "loss": 0.4324,
-     "xg_for": 1.5001,
-     "xg_against": 1.7382
+     "win": 0.3217,
+     "draw": 0.235,
+     "loss": 0.4433,
+     "xg_for": 1.4803,
+     "xg_against": 1.7678
     },
     {
      "round": "Matchday 28",
@@ -12610,11 +12658,11 @@
      "date": "2027-04-21",
      "opponent": "Ath Madrid",
      "venue": "Home",
-     "win": 0.4114,
-     "draw": 0.2453,
-     "loss": 0.3433,
-     "xg_for": 1.6046,
-     "xg_against": 1.4483
+     "win": 0.4204,
+     "draw": 0.2441,
+     "loss": 0.3356,
+     "xg_for": 1.6325,
+     "xg_against": 1.4374
     },
     {
      "round": "Matchday 34",
@@ -12665,11 +12713,11 @@
      "date": "2027-05-30",
      "opponent": "Sociedad",
      "venue": "Away",
-     "win": 0.372,
-     "draw": 0.2365,
-     "loss": 0.3915,
-     "xg_for": 1.6118,
-     "xg_against": 1.6579
+     "win": 0.3874,
+     "draw": 0.236,
+     "loss": 0.3766,
+     "xg_for": 1.6533,
+     "xg_against": 1.6278
     }
    ],
    "rating": {
@@ -12683,224 +12731,224 @@
  "table": [
   {
    "club": "Barcelona",
-   "played": 14,
-   "points": 39,
-   "goal_difference": 40,
-   "projected_points": 94.5729,
+   "played": 15,
+   "points": 42,
+   "goal_difference": 41,
+   "projected_points": 95.3248,
    "points_low": 87,
-   "points_high": 102,
-   "projected_goals_for": 122.338,
-   "projected_goals_against": 40.2799
+   "points_high": 103,
+   "projected_goals_for": 121.6991,
+   "projected_goals_against": 40.1619
   },
   {
    "club": "Real Madrid",
-   "played": 14,
-   "points": 33,
-   "goal_difference": 21,
-   "projected_points": 83.6208,
-   "points_low": 75,
-   "points_high": 92,
-   "projected_goals_for": 86.3071,
-   "projected_goals_against": 36.331
+   "played": 15,
+   "points": 36,
+   "goal_difference": 25,
+   "projected_points": 85.4094,
+   "points_low": 77,
+   "points_high": 93,
+   "projected_goals_for": 89.2092,
+   "projected_goals_against": 34.7264
   },
   {
    "club": "Ath Madrid",
-   "played": 14,
+   "played": 15,
    "points": 34,
-   "goal_difference": 17,
-   "projected_points": 78.8984,
-   "points_low": 70,
-   "points_high": 87,
-   "projected_goals_for": 73.1733,
-   "projected_goals_against": 37.9711
+   "goal_difference": 16,
+   "projected_points": 77.8065,
+   "points_low": 69,
+   "points_high": 86,
+   "projected_goals_for": 72.7197,
+   "projected_goals_against": 37.8978
   },
   {
    "club": "Betis",
    "played": 14,
    "points": 27,
    "goal_difference": 4,
-   "projected_points": 63.6918,
+   "projected_points": 63.7614,
    "points_low": 55,
-   "points_high": 72,
-   "projected_goals_for": 58.0952,
-   "projected_goals_against": 49.2815
+   "points_high": 73,
+   "projected_goals_for": 58.1651,
+   "projected_goals_against": 49.253
   },
   {
    "club": "Villarreal",
    "played": 14,
    "points": 18,
    "goal_difference": 2,
-   "projected_points": 58.6771,
+   "projected_points": 58.769,
    "points_low": 49,
    "points_high": 68,
-   "projected_goals_for": 63.136,
-   "projected_goals_against": 49.3404
-  },
-  {
-   "club": "Sociedad",
-   "played": 14,
-   "points": 22,
-   "goal_difference": -2,
-   "projected_points": 54.6959,
-   "points_low": 46,
-   "points_high": 64,
-   "projected_goals_for": 60.4205,
-   "projected_goals_against": 64.2283
+   "projected_goals_for": 63.2469,
+   "projected_goals_against": 49.2975
   },
   {
    "club": "Ath Bilbao",
    "played": 13,
    "points": 19,
    "goal_difference": 4,
-   "projected_points": 54.5106,
-   "points_low": 46,
+   "projected_points": 54.5279,
+   "points_low": 45,
    "points_high": 64,
-   "projected_goals_for": 52.5984,
-   "projected_goals_against": 47.1848
+   "projected_goals_for": 52.6235,
+   "projected_goals_against": 47.1998
   },
   {
    "club": "Sevilla",
    "played": 14,
    "points": 22,
    "goal_difference": 0,
-   "projected_points": 53.6699,
+   "projected_points": 53.7075,
    "points_low": 45,
    "points_high": 63,
-   "projected_goals_for": 53.8819,
-   "projected_goals_against": 56.9104
+   "projected_goals_for": 53.9276,
+   "projected_goals_against": 56.8884
+  },
+  {
+   "club": "Sociedad",
+   "played": 15,
+   "points": 22,
+   "goal_difference": -6,
+   "projected_points": 52.8651,
+   "points_low": 44,
+   "points_high": 62,
+   "projected_goals_for": 58.5245,
+   "projected_goals_against": 67.0975
   },
   {
    "club": "Alaves",
    "played": 14,
    "points": 19,
    "goal_difference": 1,
-   "projected_points": 50.3715,
+   "projected_points": 50.4487,
    "points_low": 42,
    "points_high": 59,
-   "projected_goals_for": 50.026,
-   "projected_goals_against": 51.6142
+   "projected_goals_for": 50.0994,
+   "projected_goals_against": 51.5654
   },
   {
    "club": "Vallecano",
    "played": 13,
    "points": 15,
    "goal_difference": -6,
-   "projected_points": 47.2158,
+   "projected_points": 47.2753,
    "points_low": 38,
    "points_high": 57,
-   "projected_goals_for": 45.8808,
-   "projected_goals_against": 55.0622
+   "projected_goals_for": 45.9422,
+   "projected_goals_against": 55.0345
   },
   {
    "club": "Santander",
    "played": 14,
    "points": 20,
    "goal_difference": -10,
-   "projected_points": 46.7605,
+   "projected_points": 46.8225,
    "points_low": 38,
-   "points_high": 55,
-   "projected_goals_for": 52.2362,
-   "projected_goals_against": 73.285
+   "points_high": 56,
+   "projected_goals_for": 52.2932,
+   "projected_goals_against": 73.2542
   },
   {
    "club": "Celta",
    "played": 14,
    "points": 13,
    "goal_difference": -2,
-   "projected_points": 44.8805,
+   "projected_points": 44.9462,
    "points_low": 36,
    "points_high": 54,
-   "projected_goals_for": 42.3713,
-   "projected_goals_against": 46.7589
+   "projected_goals_for": 42.4408,
+   "projected_goals_against": 46.7195
   },
   {
    "club": "Osasuna",
    "played": 14,
    "points": 16,
    "goal_difference": -10,
-   "projected_points": 43.8262,
+   "projected_points": 43.8946,
    "points_low": 35,
    "points_high": 53,
-   "projected_goals_for": 41.8708,
-   "projected_goals_against": 60.7991
+   "projected_goals_for": 41.9387,
+   "projected_goals_against": 60.7828
   },
   {
    "club": "Espanol",
    "played": 14,
    "points": 16,
    "goal_difference": 0,
-   "projected_points": 42.7836,
+   "projected_points": 42.8316,
    "points_low": 35,
    "points_high": 52,
-   "projected_goals_for": 39.7619,
-   "projected_goals_against": 50.1821
+   "projected_goals_for": 39.8061,
+   "projected_goals_against": 50.1619
   },
   {
    "club": "La Coruna",
    "played": 14,
    "points": 15,
    "goal_difference": -5,
-   "projected_points": 41.6139,
+   "projected_points": 41.6407,
    "points_low": 33,
    "points_high": 50,
-   "projected_goals_for": 43.5027,
-   "projected_goals_against": 59.2776
+   "projected_goals_for": 43.5374,
+   "projected_goals_against": 59.3055
   },
   {
    "club": "Valencia",
    "played": 14,
    "points": 13,
    "goal_difference": -11,
-   "projected_points": 41.5385,
+   "projected_points": 41.5952,
    "points_low": 33,
    "points_high": 50,
-   "projected_goals_for": 36.4128,
-   "projected_goals_against": 55.1264
+   "projected_goals_for": 36.4628,
+   "projected_goals_against": 55.0966
   },
   {
    "club": "Elche",
    "played": 14,
    "points": 11,
    "goal_difference": -7,
-   "projected_points": 39.186,
+   "projected_points": 39.2235,
    "points_low": 31,
    "points_high": 48,
-   "projected_goals_for": 45.4715,
-   "projected_goals_against": 61.4915
+   "projected_goals_for": 45.5061,
+   "projected_goals_against": 61.4709
   },
   {
    "club": "Getafe",
    "played": 14,
    "points": 13,
    "goal_difference": -13,
-   "projected_points": 38.6288,
-   "points_low": 31,
+   "projected_points": 38.6785,
+   "points_low": 30,
    "points_high": 47,
-   "projected_goals_for": 28.838,
-   "projected_goals_against": 51.8015
+   "projected_goals_for": 28.8822,
+   "projected_goals_against": 51.7954
   },
   {
    "club": "Levante",
    "played": 14,
    "points": 12,
    "goal_difference": -7,
-   "projected_points": 38.55,
+   "projected_points": 38.5717,
    "points_low": 30,
    "points_high": 47,
-   "projected_goals_for": 45.8744,
-   "projected_goals_against": 64.7438
+   "projected_goals_for": 45.9059,
+   "projected_goals_against": 64.7692
   },
   {
    "club": "Malaga",
    "played": 14,
    "points": 5,
    "goal_difference": -16,
-   "projected_points": 29.2584,
+   "projected_points": 29.2958,
    "points_low": 21,
    "points_high": 38,
-   "projected_goals_for": 36.7743,
-   "projected_goals_against": 67.3016
+   "projected_goals_for": 36.8091,
+   "projected_goals_against": 67.2613
   }
  ],
- "results_through": "2026-11-30"
+ "results_through": "2026-12-02"
 }

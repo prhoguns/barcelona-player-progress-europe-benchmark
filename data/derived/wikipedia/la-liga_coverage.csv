@@ -9540,6 +9540,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-11-08,Barcelona,Home,1,True,True,la-liga,2026,Ath Madrid
 2026-11-22,Getafe,Away,3,True,True,la-liga,2026,Ath Madrid
 2026-11-28,Elche,Away,3,True,True,la-liga,2026,Ath Madrid
+2026-12-02,Barcelona,Away,1,True,True,la-liga,2026,Ath Madrid
 2026-08-23,Elche,Away,5,True,True,la-liga,2026,Barcelona
 2026-08-27,Ath Bilbao,Home,2,True,True,la-liga,2026,Barcelona
 2026-08-31,Vallecano,Home,5,True,True,la-liga,2026,Barcelona
@@ -9554,6 +9555,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-11-08,Ath Madrid,Away,2,True,True,la-liga,2026,Barcelona
 2026-11-22,Villarreal,Home,3,True,True,la-liga,2026,Barcelona
 2026-11-29,La Coruna,Away,5,True,True,la-liga,2026,Barcelona
+2026-12-02,Ath Madrid,Home,2,True,True,la-liga,2026,Barcelona
 2026-08-21,Sociedad,Home,1,True,True,la-liga,2026,Betis
 2026-08-25,Valencia,Away,1,True,True,la-liga,2026,Betis
 2026-08-29,Levante,Away,2,True,True,la-liga,2026,Betis
@@ -9680,6 +9682,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-11-07,Valencia,Away,3,True,True,la-liga,2026,Real Madrid
 2026-11-21,Celta,Home,2,True,True,la-liga,2026,Real Madrid
 2026-11-28,Alaves,Home,1,True,True,la-liga,2026,Real Madrid
+2026-12-02,Sociedad,Away,4,True,True,la-liga,2026,Real Madrid
 2026-08-16,Villarreal,Home,2,True,True,la-liga,2026,Santander
 2026-08-23,Getafe,Away,0,True,True,la-liga,2026,Santander
 2026-08-28,Elche,Home,3,True,True,la-liga,2026,Santander
@@ -9722,6 +9725,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-11-08,Vallecano,Home,1,False,False,la-liga,2026,Sociedad
 2026-11-22,Santander,Away,2,True,True,la-liga,2026,Sociedad
 2026-11-29,Sevilla,Home,2,True,True,la-liga,2026,Sociedad
+2026-12-02,Real Madrid,Home,0,True,True,la-liga,2026,Sociedad
 2026-08-22,Celta,Home,0,True,True,la-liga,2026,Valencia
 2026-08-25,Betis,Home,0,True,True,la-liga,2026,Valencia
 2026-08-30,La Coruna,Away,1,True,True,la-liga,2026,Valencia
