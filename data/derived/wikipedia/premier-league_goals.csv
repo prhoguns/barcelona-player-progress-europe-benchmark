@@ -17773,6 +17773,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-15,Real Sociedad,Pre-season and friendlies,Morgan Rogers,Morgan Rogers,11,False,False,False,premier-league,2026,Chelsea
 2026-08-15,Real Sociedad,Pre-season and friendlies,"João Pedro (footballer, born 2001)",João Pedro,47,False,False,False,premier-league,2026,Chelsea
 2026-08-15,Real Sociedad,Pre-season and friendlies,"João Pedro (footballer, born 2001)",João Pedro,77,False,False,False,premier-league,2026,Chelsea
+2026-12-05,Liverpool,Premier League,Moisés Caicedo,Moisés Caicedo,17,False,False,False,premier-league,2026,Chelsea
+2026-12-05,Liverpool,Premier League,Emmanuel Emegha,Emmanuel Emegha,82,False,False,False,premier-league,2026,Chelsea
+2026-12-05,Liverpool,Premier League,Estêvão Willian,Estêvão Willian,87,False,False,False,premier-league,2026,Chelsea
 2026-08-27,Luton Town,EFL Cup,Danny Welbeck,Danny Welbeck,50,False,False,False,premier-league,2026,Chelsea
 2026-08-27,Luton Town,EFL Cup,Hakeem Odoffin,Hakeem Odoffin,79,False,True,False,premier-league,2026,Chelsea
 2026-09-09,Leeds United,EFL Cup,Cole Palmer,Cole Palmer,53,True,False,False,premier-league,2026,Chelsea
@@ -17846,8 +17849,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-10-22,Beşiktaş {{fbaicon|TUR}},UEFA Europa League,Yeremy Pino,Yeremy Pino,51,False,False,False,premier-league,2026,Crystal Palace
 2026-10-22,Beşiktaş {{fbaicon|TUR}},UEFA Europa League,Jean-Philippe Mateta,Jean-Philippe Mateta,55,False,False,False,premier-league,2026,Crystal Palace
 2026-11-05,{{fbaicon|GER}} TSG Hoffenheim,UEFA Europa League,Daichi Kamada,Daichi Kamada,90+1,False,False,False,premier-league,2026,Crystal Palace
-2026-11-26,{{fbaicon|ESP}} Real Sociedad,UEFA Europa League,Jean-Philippe Mateta,Jean-Philippe Mateta,72,True,False,False,premier-league,2026,Crystal Palace
-2026-11-26,{{fbaicon|ESP}} Real Sociedad,UEFA Europa League,Dwight McNeil,Dwight McNeil,81,False,False,False,premier-league,2026,Crystal Palace
+2026-11-26,{{fbaicon|ESP}} Real Sociedad,UEFA Europa League,Jean-Philippe Mateta,Jean-Philippe Mateta,73,True,False,False,premier-league,2026,Crystal Palace
+2026-11-26,{{fbaicon|ESP}} Real Sociedad,UEFA Europa League,Dwight McNeil,Dwight McNeil,82,False,False,False,premier-league,2026,Crystal Palace
 2026-08-22,Crystal Palace,league,Kiernan Dewsbury-Hall,Kiernan Dewsbury-Hall,42,False,False,True,premier-league,2026,Everton
 2026-08-22,Crystal Palace,league,"Thierno Barry (footballer, born 2002)",Thierno Barry,53,False,False,True,premier-league,2026,Everton
 2026-08-29,Bournemouth,league,James Tarkowski,James Tarkowski,90+1,False,False,True,premier-league,2026,Everton

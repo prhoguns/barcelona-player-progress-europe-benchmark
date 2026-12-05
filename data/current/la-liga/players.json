@@ -2438,12 +2438,34 @@
     {
      "player_id": "Isaac Romero",
      "player": "Isaac Romero",
+     "goals": 6,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 1,
+      "Mid-season": 1,
+      "league": 4
+     }
+    },
+    {
+     "player_id": "Robbie Ure",
+     "player": "Robbie Ure",
      "goals": 5,
      "penalties": 0,
      "by_competition": {
-      "Copa del Rey": 0,
-      "Mid-season": 1,
-      "league": 4
+      "Copa del Rey": 4,
+      "Mid-season": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Gerard Fernández",
+     "player": "Gerard Fernández",
+     "goals": 3,
+     "penalties": 3,
+     "by_competition": {
+      "Copa del Rey": 2,
+      "Mid-season": 0,
+      "league": 1
      }
     },
     {
@@ -2458,19 +2480,8 @@
      }
     },
     {
-     "player_id": "Gerard Fernández",
-     "player": "Gerard Fernández",
-     "goals": 2,
-     "penalties": 2,
-     "by_competition": {
-      "Copa del Rey": 1,
-      "Mid-season": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Rubén Vargas",
-     "player": "Rubén Vargas",
+     "player_id": "Chidera Ejuke",
+     "player": "Chidera Ejuke",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
@@ -2480,14 +2491,14 @@
      }
     },
     {
-     "player_id": "Miguel Sierra (footballer)",
-     "player": "Miguel Sierra",
+     "player_id": "Manu Bueno",
+     "player": "Manu Bueno",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "Copa del Rey": 0,
+      "Copa del Rey": 1,
       "Mid-season": 0,
-      "league": 2
+      "league": 1
      }
     },
     {
@@ -2513,23 +2524,23 @@
      }
     },
     {
-     "player_id": "Robbie Ure",
-     "player": "Robbie Ure",
+     "player_id": "Miguel Sierra (footballer)",
+     "player": "Miguel Sierra",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "Mid-season": 0,
+      "league": 2
+     }
+    },
+    {
+     "player_id": "Rubén Vargas",
+     "player": "Rubén Vargas",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
-      "Mid-season": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Chidera Ejuke",
-     "player": "Chidera Ejuke",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
       "Mid-season": 0,
       "league": 1
      }
@@ -2568,8 +2579,8 @@
      }
     },
     {
-     "player_id": "Manu Bueno",
-     "player": "Manu Bueno",
+     "player_id": "Oso (footballer)",
+     "player": "Oso",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -2579,14 +2590,14 @@
      }
     },
     {
-     "player_id": "Oso (footballer)",
-     "player": "Oso",
+     "player_id": "Tamiou Kpebane",
+     "player": "Tamiou Kpebane",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "Copa del Rey": 0,
+      "Copa del Rey": 1,
       "Mid-season": 0,
-      "league": 1
+      "league": 0
      }
     }
    ],
