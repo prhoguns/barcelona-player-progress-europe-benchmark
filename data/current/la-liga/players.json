@@ -558,9 +558,10 @@
     {
      "player_id": "Raphinha",
      "player": "Raphinha",
-     "goals": 23,
+     "goals": 25,
      "penalties": 4,
      "by_competition": {
+      "La Liga": 2,
       "UEFA Champions League": 4,
       "league": 19
      }
@@ -571,6 +572,7 @@
      "goals": 15,
      "penalties": 1,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 12
      }
@@ -581,8 +583,20 @@
      "goals": 9,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 8
+     }
+    },
+    {
+     "player_id": "Anthony Gordon (footballer)",
+     "player": "Anthony Gordon",
+     "goals": 6,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "UEFA Champions League": 3,
+      "league": 2
      }
     },
     {
@@ -591,6 +605,7 @@
      "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 2
      }
@@ -601,17 +616,19 @@
      "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 2,
       "league": 3
      }
     },
     {
-     "player_id": "Anthony Gordon (footballer)",
-     "player": "Anthony Gordon",
-     "goals": 5,
+     "player_id": "Dani Olmo",
+     "player": "Dani Olmo",
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "UEFA Champions League": 3,
+      "La Liga": 0,
+      "UEFA Champions League": 0,
       "league": 2
      }
     },
@@ -621,6 +638,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -631,18 +649,9 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Dani Olmo",
-     "player": "Dani Olmo",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "UEFA Champions League": 0,
-      "league": 2
      }
     },
     {
@@ -651,8 +660,20 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Gavi (footballer)",
+     "player": "Gavi",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "UEFA Champions League": 0,
+      "league": 0
      }
     },
     {
@@ -661,6 +682,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -671,6 +693,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -681,6 +704,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -691,6 +715,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2764,9 +2789,10 @@
     {
      "player_id": "Luka Sučić",
      "player": "Luka Sučić",
-     "goals": 7,
+     "goals": 8,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 1,
       "UEFA Europa League": 2,
       "league": 5
      }
@@ -2777,6 +2803,7 @@
      "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 2,
       "league": 3
      }
@@ -2787,6 +2814,7 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 3
      }
@@ -2797,6 +2825,7 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 3,
       "league": 0
      }
@@ -2807,6 +2836,7 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 3
      }
@@ -2817,6 +2847,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 2
      }
@@ -2827,6 +2858,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 1,
       "league": 1
      }
@@ -2837,6 +2869,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 1,
       "league": 1
      }
@@ -2847,6 +2880,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2857,6 +2891,7 @@
      "goals": 1,
      "penalties": 1,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2867,6 +2902,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2877,6 +2913,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2887,6 +2924,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2897,6 +2935,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Europa League": 0,
       "league": 1
      }

@@ -16570,6 +16570,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Basel,Pre-season and friendlies,Jesse Bisiwu,Jesse Bisiwu,90+1,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Hamza Abdelkarim,Hamza Abdelkarim,29,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Raphinha,Raphinha,45,True,False,False,la-liga,2026,Barcelona
+2026-12-05,Celta Vigo,La Liga,Gavi (footballer),Gavi,42,False,False,False,la-liga,2026,Barcelona
+2026-12-05,Celta Vigo,La Liga,Anthony Gordon (footballer),Anthony Gordon,57,False,False,False,la-liga,2026,Barcelona
+2026-12-05,Celta Vigo,La Liga,Raphinha,Raphinha,68,False,False,False,la-liga,2026,Barcelona
+2026-12-05,Celta Vigo,La Liga,Raphinha,Raphinha,81,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Raphinha,Raphinha,3,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Raphinha,Raphinha,57,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Karim Adeyemi,Karim Adeyemi,22,False,False,False,la-liga,2026,Barcelona
@@ -16897,6 +16901,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-22,Santander,league,Gonçalo Guedes,Gonçalo Guedes,60,False,False,True,la-liga,2026,Sociedad
 2026-11-29,Sevilla,league,Luka Sučić,Luka Sučić,49,False,False,True,la-liga,2026,Sociedad
 2026-11-29,Sevilla,league,Dani Díaz,Dani Díaz,90,False,False,True,la-liga,2026,Sociedad
+2026-12-05,Villarreal,La Liga,Luka Sučić,Luka Sučić,78,False,False,False,la-liga,2026,Sociedad
 2026-09-17,{{fbaicon|ENG}} Bournemouth,UEFA Europa League,"Sergio Gómez (footballer, born 2000)",Sergio Gómez,57,False,False,False,la-liga,2026,Sociedad
 2026-10-15,Union Saint-Gilloise {{fbaicon|BEL}},UEFA Europa League,Beñat Turrientes,Beñat Turrientes,46,False,False,False,la-liga,2026,Sociedad
 2026-10-22,Lillestrøm {{fbaicon|NOR}},UEFA Europa League,"Sergio Gómez (footballer, born 2000)",Sergio Gómez,25,False,False,False,la-liga,2026,Sociedad
