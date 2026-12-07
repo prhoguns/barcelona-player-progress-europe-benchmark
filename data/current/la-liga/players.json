@@ -920,6 +920,7 @@
      "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 3,
       "league": 2
      }
@@ -930,17 +931,8 @@
      "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 2,
-      "league": 3
-     }
-    },
-    {
-     "player_id": "Abde Ezzalzouli",
-     "player": "Abde Ezzalzouli",
-     "goals": 4,
-     "penalties": 0,
-     "by_competition": {
-      "UEFA Champions League": 1,
       "league": 3
      }
     },
@@ -950,6 +942,7 @@
      "goals": 4,
      "penalties": 2,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 2,
       "league": 2
      }
@@ -957,10 +950,22 @@
     {
      "player_id": "Rodrigo Riquelme (footballer, born 2000)",
      "player": "Rodrigo Riquelme",
-     "goals": 3,
+     "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 1,
       "UEFA Champions League": 0,
+      "league": 3
+     }
+    },
+    {
+     "player_id": "Abde Ezzalzouli",
+     "player": "Abde Ezzalzouli",
+     "goals": 4,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "UEFA Champions League": 1,
       "league": 3
      }
     },
@@ -970,6 +975,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -980,6 +986,29 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
+      "UEFA Champions League": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Junior Firpo",
+     "player": "Junior Firpo",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 1,
+      "UEFA Champions League": 0,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "José Antonio Morante (footballer, born 2007)",
+     "player": "José Antonio Morante",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -990,16 +1019,18 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
     },
     {
-     "player_id": "José Antonio Morante (footballer, born 2007)",
-     "player": "José Antonio Morante",
+     "player_id": "Natan (footballer, born 2001)",
+     "player": "Natan",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -1010,18 +1041,20 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
     },
     {
-     "player_id": "Natan (footballer, born 2001)",
-     "player": "Natan",
+     "player_id": "Nelson Deossa",
+     "player": "Nelson Deossa",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 1,
       "UEFA Champions League": 0,
-      "league": 1
+      "league": 0
      }
     },
     {
@@ -1030,6 +1063,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -1040,6 +1074,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2009,6 +2044,7 @@
      "goals": 20,
      "penalties": 3,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 6,
       "league": 14
      }
@@ -2019,6 +2055,7 @@
      "goals": 7,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -2029,6 +2066,7 @@
      "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 4
      }
@@ -2039,6 +2077,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2049,6 +2088,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2059,6 +2099,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 1
      }
@@ -2069,6 +2110,7 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 2
      }
@@ -2079,6 +2121,7 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 2
      }
@@ -2089,7 +2132,19 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Dean Huijsen",
+     "player": "Dean Huijsen",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "UEFA Champions League": 0,
       "league": 0
      }
     },
@@ -2099,6 +2154,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -2109,6 +2165,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2119,6 +2176,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }

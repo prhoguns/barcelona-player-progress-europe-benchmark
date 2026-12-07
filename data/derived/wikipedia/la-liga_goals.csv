@@ -16613,6 +16613,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-08,Elche,league,"Rodrigo Riquelme (footballer, born 2000)",Rodrigo Riquelme,81,False,False,True,la-liga,2026,Betis
 2026-11-08,Elche,league,Marc Bartra,Marc Bartra,89,False,False,True,la-liga,2026,Betis
 2026-11-21,Sevilla,league,"Antony (footballer, born 2000)",Antony,50,False,False,True,la-liga,2026,Betis
+2026-12-01,Extremadura,Copa del Rey,"Rodrigo Riquelme (footballer, born 2000)",Rodrigo Riquelme,14,False,False,False,la-liga,2026,Betis
+2026-12-01,Extremadura,Copa del Rey,Junior Firpo,Junior Firpo,78,False,False,False,la-liga,2026,Betis
+2026-12-01,Extremadura,Copa del Rey,Nelson Deossa,Nelson Deossa,87,False,False,False,la-liga,2026,Betis
 2026-09-08,Lille {{fbaicon|FRA}},UEFA Champions League,Marc Bartra,Marc Bartra,33,False,False,False,la-liga,2026,Betis
 2026-09-08,Lille {{fbaicon|FRA}},UEFA Champions League,Marc Bartra,Marc Bartra,49,False,False,False,la-liga,2026,Betis
 2026-09-08,Lille {{fbaicon|FRA}},UEFA Champions League,Troy Parrott,Troy Parrott,53,False,False,False,la-liga,2026,Betis
@@ -16793,6 +16796,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Kylian Mbappé,Kylian Mbappé,6,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Dean Huijsen,Dean Huijsen,20,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Carlos Espí,Carlos Espí,57,False,False,False,la-liga,2026,Real Madrid
+2026-12-06,Athletic Bilbao,La Liga,Dean Huijsen,Dean Huijsen,56,False,False,False,la-liga,2026,Real Madrid
 2026-09-08,{{fbaicon|ITA}} Inter Milan,UEFA Champions League,Kylian Mbappé,Kylian Mbappé,14,False,False,False,la-liga,2026,Real Madrid
 2026-09-08,{{fbaicon|ITA}} Inter Milan,UEFA Champions League,Federico Valverde,Federico Valverde,23,False,False,False,la-liga,2026,Real Madrid
 2026-10-14,Roma {{fbaicon|ITA}},UEFA Champions League,Kylian Mbappé,Kylian Mbappé,25,False,False,False,la-liga,2026,Real Madrid
