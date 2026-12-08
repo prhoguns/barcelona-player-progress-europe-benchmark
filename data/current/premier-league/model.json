@@ -1,6 +1,6 @@
 {
  "league": "Premier League",
- "built_at_utc": "2026-12-07T19:49:23+00:00",
+ "built_at_utc": "2026-12-08T18:42:05+00:00",
  "params": {
   "alpha": 0.015,
   "carry": 0.95,
@@ -811,8 +811,8 @@
  },
  "data": {
   "seasons": "2010/11–2026/27",
-  "matches": 6210,
-  "current_matches": 130,
+  "matches": 6220,
+  "current_matches": 140,
   "test_seasons": "2015/16–2025/26",
   "validation_seasons": "2012/13–2014/15"
  }

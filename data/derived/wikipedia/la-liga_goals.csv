@@ -16484,6 +16484,11 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-28,Elche,league,Lee Kang-in,Lee Kang-in,7,False,False,True,la-liga,2026,Ath Madrid
 2026-11-28,Elche,league,Julián Alvarez,Julián Alvarez,41,False,False,True,la-liga,2026,Ath Madrid
 2026-12-02,Barcelona,league,Jonathan David,Jonathan David,88,False,False,True,la-liga,2026,Ath Madrid
+2026-12-06,Betis,league,Marc Pubill,Marc Pubill,6,False,False,True,la-liga,2026,Ath Madrid
+2026-12-06,Betis,league,Giuliano Simeone,Giuliano Simeone,31,False,False,True,la-liga,2026,Ath Madrid
+2026-12-06,Betis,league,Álex Baena,Álex Baena,64,False,False,True,la-liga,2026,Ath Madrid
+2026-12-06,Betis,league,Jonathan David,Jonathan David,67,False,False,True,la-liga,2026,Ath Madrid
+2026-12-06,Betis,league,Álex Grimaldo,Álex Grimaldo,81,True,False,True,la-liga,2026,Ath Madrid
 2026-07-29,Getafe,Pre-season and friendlies,Ademola Lookman,Ademola Lookman,5,False,False,False,la-liga,2026,Ath Madrid
 2026-07-29,Getafe,Pre-season and friendlies,Ademola Lookman,Ademola Lookman,35,False,False,False,la-liga,2026,Ath Madrid
 2026-07-29,Getafe,Pre-season and friendlies,Arnau Ortiz,Arnau Ortiz,56,False,False,False,la-liga,2026,Ath Madrid
@@ -16556,6 +16561,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-29,La Coruna,league,Raphinha,Raphinha,90+1,False,False,True,la-liga,2026,Barcelona
 2026-12-02,Ath Madrid,league,Raphinha,Raphinha,27,True,False,True,la-liga,2026,Barcelona
 2026-12-02,Ath Madrid,league,Lamine Yamal,Lamine Yamal,50,False,False,True,la-liga,2026,Barcelona
+2026-12-05,Celta,league,Gavi (footballer),Gavi,42,False,False,True,la-liga,2026,Barcelona
+2026-12-05,Celta,league,Anthony Gordon (footballer),Anthony Gordon,57,False,False,True,la-liga,2026,Barcelona
+2026-12-05,Celta,league,Raphinha,Raphinha,68,False,False,True,la-liga,2026,Barcelona
+2026-12-05,Celta,league,Raphinha,Raphinha,81,False,False,True,la-liga,2026,Barcelona
 2026-07-24,Europa,Pre-season and friendlies,Ibrahim Diarra (footballer),Ibrahim Diarra,13,False,False,False,la-liga,2026,Barcelona
 2026-07-24,Europa,Pre-season and friendlies,Héctor Fort,Héctor Fort,29,False,False,False,la-liga,2026,Barcelona
 2026-07-24,Europa,Pre-season and friendlies,Ebrima Tunkara,Ebrima Tunkara,48,False,False,False,la-liga,2026,Barcelona
@@ -16570,10 +16579,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Basel,Pre-season and friendlies,Jesse Bisiwu,Jesse Bisiwu,90+1,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Hamza Abdelkarim,Hamza Abdelkarim,29,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Raphinha,Raphinha,45,True,False,False,la-liga,2026,Barcelona
-2026-12-05,Celta Vigo,La Liga,Gavi (footballer),Gavi,42,False,False,False,la-liga,2026,Barcelona
-2026-12-05,Celta Vigo,La Liga,Anthony Gordon (footballer),Anthony Gordon,57,False,False,False,la-liga,2026,Barcelona
-2026-12-05,Celta Vigo,La Liga,Raphinha,Raphinha,68,False,False,False,la-liga,2026,Barcelona
-2026-12-05,Celta Vigo,La Liga,Raphinha,Raphinha,81,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Raphinha,Raphinha,3,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Raphinha,Raphinha,57,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Karim Adeyemi,Karim Adeyemi,22,False,False,False,la-liga,2026,Barcelona
@@ -16613,6 +16618,12 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-08,Elche,league,"Rodrigo Riquelme (footballer, born 2000)",Rodrigo Riquelme,81,False,False,True,la-liga,2026,Betis
 2026-11-08,Elche,league,Marc Bartra,Marc Bartra,89,False,False,True,la-liga,2026,Betis
 2026-11-21,Sevilla,league,"Antony (footballer, born 2000)",Antony,50,False,False,True,la-liga,2026,Betis
+2026-12-06,Ath Madrid,league,Isco,Isco,39,False,False,True,la-liga,2026,Betis
+2026-12-06,Ath Madrid,league,Abde Ezzalzouli,Abde Ezzalzouli,46,False,False,True,la-liga,2026,Betis
+2026-12-06,Ath Madrid,league,Abde Ezzalzouli,Abde Ezzalzouli,90+9,False,False,True,la-liga,2026,Betis
+2026-12-06,Ath Madrid,league,Cucho Hernández,Cucho Hernández,51,False,False,True,la-liga,2026,Betis
+2026-12-06,Ath Madrid,league,Nelson Deossa,Nelson Deossa,55,False,False,True,la-liga,2026,Betis
+2026-12-06,Ath Madrid,league,Troy Parrott,Troy Parrott,86,False,False,True,la-liga,2026,Betis
 2026-12-01,Extremadura,Copa del Rey,"Rodrigo Riquelme (footballer, born 2000)",Rodrigo Riquelme,14,False,False,False,la-liga,2026,Betis
 2026-12-01,Extremadura,Copa del Rey,Junior Firpo,Junior Firpo,78,False,False,False,la-liga,2026,Betis
 2026-12-01,Extremadura,Copa del Rey,Nelson Deossa,Nelson Deossa,87,False,False,False,la-liga,2026,Betis
@@ -16622,7 +16633,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-10-14,{{fbaicon|POR}} Porto,UEFA Champions League,Abde Ezzalzouli,Abde Ezzalzouli,47,False,False,False,la-liga,2026,Betis
 2026-10-14,{{fbaicon|POR}} Porto,UEFA Champions League,Cucho Hernández,Cucho Hernández,74,False,False,False,la-liga,2026,Betis
 2026-10-14,{{fbaicon|POR}} Porto,UEFA Champions League,Isco,Isco,84,False,False,False,la-liga,2026,Betis
-2026-10-21,{{flagicon|NED}} Feyenoord,UEFA Champions League,Isco,Isco,59,True,False,False,la-liga,2026,Betis
+2026-10-21,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Isco,Isco,59,True,False,False,la-liga,2026,Betis
 2026-11-04,Borussia Dortmund {{fbaicon|GER}},UEFA Champions League,Aitor Ruibal,Aitor Ruibal,67,False,False,False,la-liga,2026,Betis
 2026-11-24,Slovan Bratislava {{fbaicon|SVK}},UEFA Champions League,Cucho Hernández,Cucho Hernández,43,False,False,False,la-liga,2026,Betis
 2026-11-24,Slovan Bratislava {{fbaicon|SVK}},UEFA Champions League,Cucho Hernández,Cucho Hernández,57,False,False,False,la-liga,2026,Betis
@@ -16783,6 +16794,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-02,Sociedad,league,Antonio Rüdiger,Antonio Rüdiger,65,False,False,True,la-liga,2026,Real Madrid
 2026-12-02,Sociedad,league,Arda Güler,Arda Güler,71,False,False,True,la-liga,2026,Real Madrid
 2026-12-02,Sociedad,league,Vinícius Júnior,Vinícius Júnior,76,False,False,True,la-liga,2026,Real Madrid
+2026-12-06,Ath Bilbao,league,Dean Huijsen,Dean Huijsen,56,False,False,True,la-liga,2026,Real Madrid
 2026-07-24,Alcorcón,Pre-season and friendlies,Daniel Yáñez,Daniel Yáñez,81,True,False,False,la-liga,2026,Real Madrid
 2026-07-28,Leganés,Pre-season and friendlies,Federico Valverde,Federico Valverde,21,False,False,False,la-liga,2026,Real Madrid
 2026-07-28,Leganés,Pre-season and friendlies,"Gonzalo García (footballer, born 2004)",Gonzalo García,25,False,False,False,la-liga,2026,Real Madrid
@@ -16796,7 +16808,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Kylian Mbappé,Kylian Mbappé,6,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Dean Huijsen,Dean Huijsen,20,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Carlos Espí,Carlos Espí,57,False,False,False,la-liga,2026,Real Madrid
-2026-12-06,Athletic Bilbao,La Liga,Dean Huijsen,Dean Huijsen,56,False,False,False,la-liga,2026,Real Madrid
 2026-09-08,{{fbaicon|ITA}} Inter Milan,UEFA Champions League,Kylian Mbappé,Kylian Mbappé,14,False,False,False,la-liga,2026,Real Madrid
 2026-09-08,{{fbaicon|ITA}} Inter Milan,UEFA Champions League,Federico Valverde,Federico Valverde,23,False,False,False,la-liga,2026,Real Madrid
 2026-10-14,Roma {{fbaicon|ITA}},UEFA Champions League,Kylian Mbappé,Kylian Mbappé,25,False,False,False,la-liga,2026,Real Madrid
@@ -16862,6 +16873,12 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-29,Sociedad,league,Rubén Vargas,Rubén Vargas,37,False,False,True,la-liga,2026,Sevilla
 2026-11-29,Sociedad,league,"Youssouf Fofana (footballer, born 1999)",Youssouf Fofana,84,False,False,True,la-liga,2026,Sevilla
 2026-11-29,Sociedad,league,Isaac Romero,Isaac Romero,90+6,False,False,True,la-liga,2026,Sevilla
+2026-12-07,Malaga,league,Rubén Vargas,Rubén Vargas,8,False,False,True,la-liga,2026,Sevilla
+2026-12-07,Malaga,league,Rubén Vargas,Rubén Vargas,68,False,False,True,la-liga,2026,Sevilla
+2026-12-07,Malaga,league,Gabriel Suazo,Gabriel Suazo,30,False,False,True,la-liga,2026,Sevilla
+2026-12-07,Malaga,league,"Youssouf Fofana (footballer, born 1999)",Youssouf Fofana,50,False,False,True,la-liga,2026,Sevilla
+2026-12-07,Malaga,league,Gerard Fernández,Gerard Fernández,81,False,False,True,la-liga,2026,Sevilla
+2026-12-07,Malaga,league,Isaac Romero,Isaac Romero,85,False,False,True,la-liga,2026,Sevilla
 2026-07-11,{{fbaicon|ESP}} Juventud Torremolinos,Pre-season,Miguel Sierra (footballer),Miguel Sierra,52,True,False,False,la-liga,2026,Sevilla
 2026-07-26,{{fbaicon|ESP}} Ceuta,Pre-season,Gerard Fernández,Gerard Fernández,66,False,False,False,la-liga,2026,Sevilla
 2026-07-26,{{fbaicon|ESP}} Ceuta,Pre-season,Miguel Sierra (footballer),Miguel Sierra,78,False,False,False,la-liga,2026,Sevilla
@@ -16905,7 +16922,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-22,Santander,league,Gonçalo Guedes,Gonçalo Guedes,60,False,False,True,la-liga,2026,Sociedad
 2026-11-29,Sevilla,league,Luka Sučić,Luka Sučić,49,False,False,True,la-liga,2026,Sociedad
 2026-11-29,Sevilla,league,Dani Díaz,Dani Díaz,90,False,False,True,la-liga,2026,Sociedad
-2026-12-05,Villarreal,La Liga,Luka Sučić,Luka Sučić,78,False,False,False,la-liga,2026,Sociedad
+2026-12-05,Villarreal,league,Luka Sučić,Luka Sučić,78,False,False,True,la-liga,2026,Sociedad
 2026-09-17,{{fbaicon|ENG}} Bournemouth,UEFA Europa League,"Sergio Gómez (footballer, born 2000)",Sergio Gómez,57,False,False,False,la-liga,2026,Sociedad
 2026-10-15,Union Saint-Gilloise {{fbaicon|BEL}},UEFA Europa League,Beñat Turrientes,Beñat Turrientes,46,False,False,False,la-liga,2026,Sociedad
 2026-10-22,Lillestrøm {{fbaicon|NOR}},UEFA Europa League,"Sergio Gómez (footballer, born 2000)",Sergio Gómez,25,False,False,False,la-liga,2026,Sociedad
