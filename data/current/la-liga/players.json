@@ -563,10 +563,10 @@
     {
      "player_id": "Raphinha",
      "player": "Raphinha",
-     "goals": 25,
+     "goals": 26,
      "penalties": 4,
      "by_competition": {
-      "UEFA Champions League": 4,
+      "UEFA Champions League": 5,
       "league": 21
      }
     },
@@ -583,10 +583,10 @@
     {
      "player_id": "Fermín López",
      "player": "Fermín López",
-     "goals": 9,
+     "goals": 10,
      "penalties": 0,
      "by_competition": {
-      "UEFA Champions League": 1,
+      "UEFA Champions League": 2,
       "league": 8
      }
     },
@@ -3108,12 +3108,23 @@
     {
      "player_id": "Georges Mikautadze",
      "player": "Georges Mikautadze",
-     "goals": 7,
+     "goals": 8,
      "penalties": 2,
      "by_competition": {
       "Copa del Rey": 0,
-      "UEFA Champions League": 2,
+      "UEFA Champions League": 3,
       "league": 5
+     }
+    },
+    {
+     "player_id": "Pape Gueye",
+     "player": "Pape Gueye",
+     "goals": 4,
+     "penalties": 1,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "UEFA Champions League": 1,
+      "league": 3
      }
     },
     {
@@ -3125,17 +3136,6 @@
       "Copa del Rey": 1,
       "UEFA Champions League": 2,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Pape Gueye",
-     "player": "Pape Gueye",
-     "goals": 3,
-     "penalties": 1,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "UEFA Champions League": 0,
-      "league": 3
      }
     },
     {
@@ -3161,14 +3161,14 @@
      }
     },
     {
-     "player_id": "Alberto Moleiro",
-     "player": "Alberto Moleiro",
-     "goals": 2,
+     "player_id": "Ayoze Pérez",
+     "player": "Ayoze Pérez",
+     "goals": 3,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "UEFA Champions League": 0,
-      "league": 2
+      "UEFA Champions League": 2,
+      "league": 1
      }
     },
     {
@@ -3205,30 +3205,19 @@
      }
     },
     {
-     "player_id": "Alassane Diatta",
-     "player": "Alassane Diatta",
-     "goals": 1,
+     "player_id": "Alberto Moleiro",
+     "player": "Alberto Moleiro",
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "Copa del Rey": 1,
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
-      "league": 0
+      "league": 2
      }
     },
     {
      "player_id": "Carlos Romero (footballer, born 2001)",
      "player": "Carlos Romero",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "UEFA Champions League": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Ayoze Pérez",
-     "player": "Ayoze Pérez",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -3246,6 +3235,17 @@
       "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Alassane Diatta",
+     "player": "Alassane Diatta",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 1,
+      "UEFA Champions League": 0,
+      "league": 0
      }
     },
     {

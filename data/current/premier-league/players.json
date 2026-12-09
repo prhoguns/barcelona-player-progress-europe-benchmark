@@ -407,20 +407,20 @@
      }
     },
     {
-     "player_id": "Ibrahim Mbaye",
-     "player": "Ibrahim Mbaye",
-     "goals": 1,
+     "player_id": "Leon Goretzka",
+     "player": "Leon Goretzka",
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "UEFA Champions League": 0,
+      "UEFA Champions League": 1,
       "UEFA Super Cup": 0,
       "league": 1
      }
     },
     {
-     "player_id": "Leon Goretzka",
-     "player": "Leon Goretzka",
+     "player_id": "Ibrahim Mbaye",
+     "player": "Ibrahim Mbaye",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -3383,59 +3383,54 @@
     {
      "player_id": "Erling Haaland",
      "player": "Erling Haaland",
-     "goals": 34,
-     "penalties": 2,
+     "goals": 18,
+     "penalties": 1,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 12,
-      "UEFA Champions League": 10,
+      "UEFA Champions League": 6,
       "league": 12
      }
     },
     {
      "player_id": "Rayan Cherki",
      "player": "Rayan Cherki",
-     "goals": 16,
+     "goals": 8,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 2,
-      "Premier League": 5,
-      "UEFA Champions League": 4,
+      "EFL Cup": 1,
+      "UEFA Champions League": 2,
       "league": 5
      }
     },
     {
      "player_id": "Enzo Fernández",
      "player": "Enzo Fernández",
-     "goals": 8,
+     "goals": 4,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 3,
-      "UEFA Champions League": 2,
+      "UEFA Champions League": 1,
       "league": 3
      }
     },
     {
      "player_id": "Phil Foden",
      "player": "Phil Foden",
-     "goals": 8,
+     "goals": 4,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
-      "UEFA Champions League": 6,
+      "UEFA Champions League": 3,
       "league": 1
      }
     },
     {
      "player_id": "Floyd Samba",
      "player": "Floyd Samba",
-     "goals": 4,
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 4,
-      "Premier League": 0,
+      "EFL Cup": 2,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3443,23 +3438,21 @@
     {
      "player_id": "Elliot Anderson",
      "player": "Elliot Anderson",
-     "goals": 4,
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
-      "UEFA Champions League": 2,
+      "UEFA Champions League": 1,
       "league": 1
      }
     },
     {
      "player_id": "Antoine Semenyo",
      "player": "Antoine Semenyo",
-     "goals": 4,
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 2,
       "UEFA Champions League": 0,
       "league": 2
      }
@@ -3467,11 +3460,10 @@
     {
      "player_id": "Allan (footballer, born 2004)",
      "player": "Allan",
-     "goals": 2,
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 2,
-      "Premier League": 0,
+      "EFL Cup": 1,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3479,23 +3471,21 @@
     {
      "player_id": "Ayyoub Bouaddi",
      "player": "Ayyoub Bouaddi",
-     "goals": 2,
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
-      "UEFA Champions League": 2,
+      "UEFA Champions League": 1,
       "league": 0
      }
     },
     {
      "player_id": "Joško Gvardiol",
      "player": "Joško Gvardiol",
-     "goals": 2,
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -3503,11 +3493,10 @@
     {
      "player_id": "Jérémy Doku",
      "player": "Jérémy Doku",
-     "goals": 2,
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -3515,11 +3504,10 @@
     {
      "player_id": "Mateo Kovačić",
      "player": "Mateo Kovačić",
-     "goals": 2,
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 2,
-      "Premier League": 0,
+      "EFL Cup": 1,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3527,11 +3515,10 @@
     {
      "player_id": "Marc Guéhi",
      "player": "Marc Guéhi",
-     "goals": 2,
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -3539,11 +3526,10 @@
     {
      "player_id": "Ryan McAidoo",
      "player": "Ryan McAidoo",
-     "goals": 2,
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 2,
-      "Premier League": 0,
+      "EFL Cup": 1,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3551,11 +3537,10 @@
     {
      "player_id": "Vitor Reis",
      "player": "Vitor Reis",
-     "goals": 2,
+     "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 2,
-      "Premier League": 0,
+      "EFL Cup": 1,
       "UEFA Champions League": 0,
       "league": 0
      }
