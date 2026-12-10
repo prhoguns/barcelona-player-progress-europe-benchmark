@@ -17508,6 +17508,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-04,Slavia Prague {{flagg|cxxlo|CZE}},UEFA Champions League,Noni Madueke,Noni Madueke,9,False,False,False,premier-league,2026,Arsenal
 2026-11-04,Slavia Prague {{flagg|cxxlo|CZE}},UEFA Champions League,Viktor Gyökeres,Viktor Gyökeres,38,False,False,False,premier-league,2026,Arsenal
 2026-11-24,{{flagg|cxxlo|GER}} Borussia Dortmund,UEFA Champions League,Viktor Gyökeres,Viktor Gyökeres,10,False,False,False,premier-league,2026,Arsenal
+2026-12-09,{{flagg|cxxlo|ESP}} Real Madrid,UEFA Champions League,Martin Ødegaard,Martin Ødegaard,13,False,False,False,premier-league,2026,Arsenal
+2026-12-09,{{flagg|cxxlo|ESP}} Real Madrid,UEFA Champions League,Viktor Gyökeres,Viktor Gyökeres,38,False,False,False,premier-league,2026,Arsenal
 2026-09-12,Nott'm Forest,league,"Alysson (footballer, born 2006)",Alysson,74,False,False,True,premier-league,2026,Aston Villa
 2026-09-19,Tottenham,league,Johan Manzambi,Johan Manzambi,45+4,False,False,True,premier-league,2026,Aston Villa
 2026-09-19,Tottenham,league,Nicolas Jackson,Nicolas Jackson,67,False,False,True,premier-league,2026,Aston Villa
@@ -17627,6 +17629,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-05,Sparta Prague {{fbaicon|CZE}},UEFA Europa League,"Rayan (footballer, born 2006)",Rayan,90,False,False,False,premier-league,2026,Bournemouth
 2026-11-26,Celta Vigo {{fbaicon|ESP}},UEFA Europa League,"Álvaro Rodríguez (footballer, born 2004)",Álvaro Rodríguez,47,False,False,False,premier-league,2026,Bournemouth
 2026-11-26,Celta Vigo {{fbaicon|ESP}},UEFA Europa League,"Rayan (footballer, born 2006)",Rayan,78,False,False,False,premier-league,2026,Bournemouth
+2026-12-10,{{fbaicon|CZE}} Viktoria Plzeň,UEFA Europa League,Eli Junior Kroupi,Eli Junior Kroupi,7,False,False,False,premier-league,2026,Bournemouth
+2026-12-10,{{fbaicon|CZE}} Viktoria Plzeň,UEFA Europa League,Amine Adli,Amine Adli,40,False,False,False,premier-league,2026,Bournemouth
 2026-08-22,Tottenham,league,Keane Lewis-Potter,Keane Lewis-Potter,12,False,False,True,premier-league,2026,Brentford
 2026-08-22,Tottenham,league,Vitaly Janelt,Vitaly Janelt,33,False,False,True,premier-league,2026,Brentford
 2026-08-22,Tottenham,league,Michael Kayode,Michael Kayode,49,False,False,True,premier-league,2026,Brentford
@@ -17739,6 +17743,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-26,{{fbaicon|ROU}} Universitatea Craiova,UEFA Conference League,"Ibrahim Osman (footballer, born 2004)",Ibrahim Osman,63,False,False,False,premier-league,2026,Brighton
 2026-11-26,{{fbaicon|ROU}} Universitatea Craiova,UEFA Conference League,Maxim De Cuyper,Maxim De Cuyper,33,False,False,False,premier-league,2026,Brighton
 2026-11-26,{{fbaicon|ROU}} Universitatea Craiova,UEFA Conference League,Charalampos Kostoulas,Charalampos Kostoulas,61,False,False,False,premier-league,2026,Brighton
+2026-12-10,{{fbaicon|FRA}} Monaco,UEFA Conference League,"Ibrahim Osman (footballer, born 2004)",Ibrahim Osman,6,False,False,False,premier-league,2026,Brighton
+2026-12-10,{{fbaicon|FRA}} Monaco,UEFA Conference League,Yasin Ayari,Yasin Ayari,54,False,False,False,premier-league,2026,Brighton
 2026-08-24,Fulham,league,"João Pedro (footballer, born 2001)",João Pedro,1,False,False,True,premier-league,2026,Chelsea
 2026-08-24,Fulham,league,Morgan Rogers,Morgan Rogers,41,False,False,True,premier-league,2026,Chelsea
 2026-08-24,Fulham,league,Cole Palmer,Cole Palmer,49,False,False,True,premier-league,2026,Chelsea
@@ -17861,6 +17867,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-05,{{fbaicon|GER}} TSG Hoffenheim,UEFA Europa League,Daichi Kamada,Daichi Kamada,90+1,False,False,False,premier-league,2026,Crystal Palace
 2026-11-26,{{fbaicon|ESP}} Real Sociedad,UEFA Europa League,Jean-Philippe Mateta,Jean-Philippe Mateta,73,True,False,False,premier-league,2026,Crystal Palace
 2026-11-26,{{fbaicon|ESP}} Real Sociedad,UEFA Europa League,Dwight McNeil,Dwight McNeil,82,False,False,False,premier-league,2026,Crystal Palace
+2026-12-10,Jagiellonia Białystok {{fbaicon|POL}},UEFA Europa League,Jørgen Strand Larsen,Jørgen Strand Larsen,16,False,False,False,premier-league,2026,Crystal Palace
+2026-12-10,Jagiellonia Białystok {{fbaicon|POL}},UEFA Europa League,Eddie Nketiah,Eddie Nketiah,64,False,False,False,premier-league,2026,Crystal Palace
 2026-08-22,Crystal Palace,league,Kiernan Dewsbury-Hall,Kiernan Dewsbury-Hall,42,False,False,True,premier-league,2026,Everton
 2026-08-22,Crystal Palace,league,"Thierno Barry (footballer, born 2002)",Thierno Barry,53,False,False,True,premier-league,2026,Everton
 2026-08-29,Bournemouth,league,James Tarkowski,James Tarkowski,90+1,False,False,True,premier-league,2026,Everton
@@ -18078,6 +18086,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-25,Club Brugge {{fbaicon|BEL}},UEFA Champions League,Alexander Isak,Alexander Isak,13,False,False,False,premier-league,2026,Liverpool
 2026-11-25,Club Brugge {{fbaicon|BEL}},UEFA Champions League,Alexander Isak,Alexander Isak,82,False,False,False,premier-league,2026,Liverpool
 2026-11-25,Club Brugge {{fbaicon|BEL}},UEFA Champions League,Florian Wirtz,Florian Wirtz,79,False,False,False,premier-league,2026,Liverpool
+2026-12-09,{{fbaicon|POR}} Porto,UEFA Champions League,Florian Wirtz,Florian Wirtz,60,False,False,False,premier-league,2026,Liverpool
 2026-08-23,Bournemouth,league,Marc Guéhi,Marc Guéhi,84,False,False,True,premier-league,2026,Man City
 2026-08-23,Bournemouth,league,Joško Gvardiol,Joško Gvardiol,90+1,False,False,True,premier-league,2026,Man City
 2026-08-28,Crystal Palace,league,Erling Haaland,Erling Haaland,17,False,False,True,premier-league,2026,Man City

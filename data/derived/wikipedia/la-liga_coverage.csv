@@ -9520,6 +9520,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-09-05,Ath Madrid,Home,3,True,True,la-liga,2026,Ath Bilbao
 2026-09-12,Elche,Home,1,True,True,la-liga,2026,Ath Bilbao
 2026-09-19,Alaves,Home,0,True,True,la-liga,2026,Ath Bilbao
+2026-10-10,Vallecano,Away,5,False,False,la-liga,2026,Ath Bilbao
 2026-10-17,Valencia,Away,0,True,True,la-liga,2026,Ath Bilbao
 2026-10-21,Levante,Away,1,True,True,la-liga,2026,Ath Bilbao
 2026-10-25,Getafe,Home,4,True,True,la-liga,2026,Ath Bilbao
@@ -9764,6 +9765,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-09-12,Real Madrid,Away,1,True,True,la-liga,2026,Vallecano
 2026-09-15,Espanol,Home,2,True,True,la-liga,2026,Vallecano
 2026-09-19,Osasuna,Away,1,True,True,la-liga,2026,Vallecano
+2026-10-10,Ath Bilbao,Home,0,False,False,la-liga,2026,Vallecano
 2026-10-19,Getafe,Away,1,True,True,la-liga,2026,Vallecano
 2026-10-24,Elche,Home,0,True,True,la-liga,2026,Vallecano
 2026-10-31,Celta,Home,3,True,True,la-liga,2026,Vallecano

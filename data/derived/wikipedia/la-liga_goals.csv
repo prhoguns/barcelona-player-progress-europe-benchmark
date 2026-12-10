@@ -16503,6 +16503,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-10-20,VfB Stuttgart {{fbaicon|GER}},UEFA Champions League,Julián Alvarez,Julián Alvarez,47,False,False,False,la-liga,2026,Ath Madrid
 2026-11-25,{{fbaicon|NOR}} Viking,UEFA Champions League,Alexander Sørloth,Alexander Sørloth,19,False,False,False,la-liga,2026,Ath Madrid
 2026-11-25,{{fbaicon|NOR}} Viking,UEFA Champions League,Julián Alvarez,Julián Alvarez,24,False,False,False,la-liga,2026,Ath Madrid
+2026-12-09,PSV Eindhoven {{fbaicon|NED}},UEFA Champions League,Álex Grimaldo,Álex Grimaldo,20,True,False,False,la-liga,2026,Ath Madrid
 2026-08-23,Elche,league,Raphinha,Raphinha,14,True,False,True,la-liga,2026,Barcelona
 2026-08-23,Elche,league,Raphinha,Raphinha,67,False,False,True,la-liga,2026,Barcelona
 2026-08-23,Elche,league,Karim Adeyemi,Karim Adeyemi,45+3,False,False,True,la-liga,2026,Barcelona
@@ -16828,6 +16829,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-24,{{fbaicon|NED}} PSV Eindhoven,UEFA Champions League,Kylian Mbappé,Kylian Mbappé,64,False,False,False,la-liga,2026,Real Madrid
 2026-11-24,{{fbaicon|NED}} PSV Eindhoven,UEFA Champions League,Kylian Mbappé,Kylian Mbappé,84,False,False,False,la-liga,2026,Real Madrid
 2026-11-24,{{fbaicon|NED}} PSV Eindhoven,UEFA Champions League,Vinícius Júnior,Vinícius Júnior,87,False,False,False,la-liga,2026,Real Madrid
+2026-12-09,Arsenal {{fbaicon|ENG}},UEFA Champions League,Kylian Mbappé,Kylian Mbappé,2,False,False,False,la-liga,2026,Real Madrid
+2026-12-09,Arsenal {{fbaicon|ENG}},UEFA Champions League,Kylian Mbappé,Kylian Mbappé,19,False,False,False,la-liga,2026,Real Madrid
+2026-12-09,Arsenal {{fbaicon|ENG}},UEFA Champions League,Yan Diomande,Yan Diomande,4,False,False,False,la-liga,2026,Real Madrid
+2026-12-09,Arsenal {{fbaicon|ENG}},UEFA Champions League,Jude Bellingham,Jude Bellingham,45+3,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Villarreal,league,Andrés Martín (footballer),Andrés Martín,21,True,False,True,la-liga,2026,Santander
 2026-08-16,Villarreal,league,Sergio Canales,Sergio Canales,34,False,False,True,la-liga,2026,Santander
 2026-08-28,Elche,league,Yassir Zabiri,Yassir Zabiri,15,False,False,True,la-liga,2026,Santander

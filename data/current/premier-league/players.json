@@ -9,12 +9,12 @@
     {
      "player_id": "Martin Ødegaard",
      "player": "Martin Ødegaard",
-     "goals": 5,
+     "goals": 6,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 1,
-      "UEFA Champions League": 1,
+      "UEFA Champions League": 2,
       "league": 3
      }
     },
@@ -31,18 +31,6 @@
      }
     },
     {
-     "player_id": "Bukayo Saka",
-     "player": "Bukayo Saka",
-     "goals": 4,
-     "penalties": 1,
-     "by_competition": {
-      "EFL Cup": 0,
-      "FA Community Shield": 0,
-      "UEFA Champions League": 1,
-      "league": 3
-     }
-    },
-    {
      "player_id": "Noni Madueke",
      "player": "Noni Madueke",
      "goals": 4,
@@ -55,6 +43,30 @@
      }
     },
     {
+     "player_id": "Viktor Gyökeres",
+     "player": "Viktor Gyökeres",
+     "goals": 4,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "FA Community Shield": 0,
+      "UEFA Champions League": 3,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Bukayo Saka",
+     "player": "Bukayo Saka",
+     "goals": 4,
+     "penalties": 1,
+     "by_competition": {
+      "EFL Cup": 0,
+      "FA Community Shield": 0,
+      "UEFA Champions League": 1,
+      "league": 3
+     }
+    },
+    {
      "player_id": "Eberechi Eze",
      "player": "Eberechi Eze",
      "goals": 4,
@@ -64,18 +76,6 @@
       "FA Community Shield": 0,
       "UEFA Champions League": 2,
       "league": 2
-     }
-    },
-    {
-     "player_id": "Viktor Gyökeres",
-     "player": "Viktor Gyökeres",
-     "goals": 3,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 1,
-      "FA Community Shield": 0,
-      "UEFA Champions League": 2,
-      "league": 0
      }
     },
     {
@@ -590,6 +590,17 @@
      }
     },
     {
+     "player_id": "Amine Adli",
+     "player": "Amine Adli",
+     "goals": 4,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Europa League": 2,
+      "league": 1
+     }
+    },
+    {
      "player_id": "Álvaro Rodríguez (footballer, born 2004)",
      "player": "Álvaro Rodríguez",
      "goals": 3,
@@ -601,17 +612,6 @@
      }
     },
     {
-     "player_id": "Amine Adli",
-     "player": "Amine Adli",
-     "goals": 3,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 1,
-      "UEFA Europa League": 1,
-      "league": 1
-     }
-    },
-    {
      "player_id": "Ryan Christie",
      "player": "Ryan Christie",
      "goals": 3,
@@ -619,6 +619,17 @@
      "by_competition": {
       "EFL Cup": 3,
       "UEFA Europa League": 0,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Eli Junior Kroupi",
+     "player": "Eli Junior Kroupi",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "UEFA Europa League": 1,
       "league": 0
      }
     },
@@ -1062,6 +1073,17 @@
      }
     },
     {
+     "player_id": "Yasin Ayari",
+     "player": "Yasin Ayari",
+     "goals": 4,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "UEFA Conference League": 1,
+      "league": 3
+     }
+    },
+    {
      "player_id": "Malick Yalcouyé",
      "player": "Malick Yalcouyé",
      "goals": 4,
@@ -1073,14 +1095,14 @@
      }
     },
     {
-     "player_id": "Yasin Ayari",
-     "player": "Yasin Ayari",
+     "player_id": "Ibrahim Osman (footballer, born 2004)",
+     "player": "Ibrahim Osman",
      "goals": 3,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "UEFA Conference League": 0,
-      "league": 3
+      "UEFA Conference League": 3,
+      "league": 0
      }
     },
     {
@@ -1103,17 +1125,6 @@
       "EFL Cup": 0,
       "UEFA Conference League": 0,
       "league": 2
-     }
-    },
-    {
-     "player_id": "Ibrahim Osman (footballer, born 2004)",
-     "player": "Ibrahim Osman",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "UEFA Conference League": 2,
-      "league": 0
      }
     },
     {
@@ -1800,11 +1811,11 @@
     {
      "player_id": "Jørgen Strand Larsen",
      "player": "Jørgen Strand Larsen",
-     "goals": 6,
+     "goals": 7,
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 2,
-      "UEFA Europa League": 1,
+      "UEFA Europa League": 2,
       "league": 3
      }
     },
@@ -1844,11 +1855,11 @@
     {
      "player_id": "Eddie Nketiah",
      "player": "Eddie Nketiah",
-     "goals": 3,
+     "goals": 4,
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
-      "UEFA Europa League": 1,
+      "UEFA Europa League": 2,
       "league": 1
      }
     },
@@ -3155,24 +3166,13 @@
      }
     },
     {
-     "player_id": "Alexis Mac Allister",
-     "player": "Alexis Mac Allister",
-     "goals": 5,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 1,
-      "UEFA Champions League": 3,
-      "league": 1
-     }
-    },
-    {
      "player_id": "Florian Wirtz",
      "player": "Florian Wirtz",
-     "goals": 5,
+     "goals": 6,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "UEFA Champions League": 2,
+      "UEFA Champions League": 3,
       "league": 3
      }
     },
@@ -3185,6 +3185,17 @@
       "EFL Cup": 1,
       "UEFA Champions League": 1,
       "league": 3
+     }
+    },
+    {
+     "player_id": "Alexis Mac Allister",
+     "player": "Alexis Mac Allister",
+     "goals": 5,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Champions League": 3,
+      "league": 1
      }
     },
     {
