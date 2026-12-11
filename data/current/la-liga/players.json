@@ -174,15 +174,36 @@
   "Ath Bilbao": {
    "page": "2026–27 Athletic Bilbao season",
    "matches_checked": 15,
-   "matches_complete": 12,
+   "matches_complete": 14,
    "all_competitions": [
     {
      "player_id": "Álex Berenguer",
      "player": "Álex Berenguer",
-     "goals": 4,
+     "goals": 6,
      "penalties": 2,
      "by_competition": {
-      "league": 4
+      "La Liga": 1,
+      "league": 5
+     }
+    },
+    {
+     "player_id": "Oihan Sancet",
+     "player": "Oihan Sancet",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "league": 2
+     }
+    },
+    {
+     "player_id": "Nico Williams",
+     "player": "Nico Williams",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 0,
+      "league": 3
      }
     },
     {
@@ -191,24 +212,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "league": 2
-     }
-    },
-    {
-     "player_id": "Nico Williams",
-     "player": "Nico Williams",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "league": 2
-     }
-    },
-    {
-     "player_id": "Iñaki Williams",
-     "player": "Iñaki Williams",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
+      "La Liga": 0,
       "league": 2
      }
     },
@@ -218,16 +222,58 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "league": 2
      }
     },
     {
-     "player_id": "Oihan Sancet",
-     "player": "Oihan Sancet",
+     "player_id": "Iñaki Williams",
+     "player": "Iñaki Williams",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 0,
+      "league": 2
+     }
+    },
+    {
+     "player_id": "Aymeric Laporte",
+     "player": "Aymeric Laporte",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Beñat Gerenabarrena",
+     "player": "Beñat Gerenabarrena",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 1,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Hugo Rincón",
+     "player": "Hugo Rincón",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Iñigo Ruiz de Galarreta",
+     "player": "Iñigo Ruiz de Galarreta",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "league": 0
      }
     },
     {
@@ -236,6 +282,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "league": 1
      }
     },
@@ -245,6 +292,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "league": 1
      }
     }
@@ -264,9 +312,14 @@
     88,
     14,
     45,
-    84
+    84,
+    27,
+    34,
+    38,
+    44,
+    51
    ],
-   "status": "Wikipedia scorers add up for 12 of 15 league matches, so player forecasts are withheld until the page is complete."
+   "status": "Wikipedia scorers add up for 14 of 15 league matches, so player forecasts are withheld until the page is complete."
   },
   "Ath Madrid": {
    "page": "2026–27 Atlético Madrid season",
@@ -2730,10 +2783,10 @@
     {
      "player_id": "Orri Óskarsson",
      "player": "Orri Óskarsson",
-     "goals": 5,
+     "goals": 6,
      "penalties": 0,
      "by_competition": {
-      "UEFA Europa League": 2,
+      "UEFA Europa League": 3,
       "league": 3
      }
     },
@@ -2768,6 +2821,16 @@
      }
     },
     {
+     "player_id": "Takefusa Kubo",
+     "player": "Takefusa Kubo",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "UEFA Europa League": 2,
+      "league": 1
+     }
+    },
+    {
      "player_id": "Ander Barrenetxea (footballer)",
      "player": "Ander Barrenetxea",
      "goals": 2,
@@ -2775,16 +2838,6 @@
      "by_competition": {
       "UEFA Europa League": 0,
       "league": 2
-     }
-    },
-    {
-     "player_id": "Beñat Turrientes",
-     "player": "Beñat Turrientes",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "UEFA Europa League": 1,
-      "league": 1
      }
     },
     {
@@ -2798,12 +2851,12 @@
      }
     },
     {
-     "player_id": "Dani Díaz",
-     "player": "Dani Díaz",
-     "goals": 1,
+     "player_id": "Beñat Turrientes",
+     "player": "Beñat Turrientes",
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "UEFA Europa League": 0,
+      "UEFA Europa League": 1,
       "league": 1
      }
     },
@@ -2818,8 +2871,8 @@
      }
     },
     {
-     "player_id": "Job Ochieng",
-     "player": "Job Ochieng",
+     "player_id": "Dani Díaz",
+     "player": "Dani Díaz",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -2838,8 +2891,8 @@
      }
     },
     {
-     "player_id": "Takefusa Kubo",
-     "player": "Takefusa Kubo",
+     "player_id": "Job Ochieng",
+     "player": "Job Ochieng",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -3008,7 +3061,7 @@
   "Vallecano": {
    "page": "2026–27 Rayo Vallecano season",
    "matches_checked": 15,
-   "matches_complete": 12,
+   "matches_complete": 15,
    "all_competitions": [
     {
      "player_id": "Sergio Camello",
@@ -3023,21 +3076,21 @@
     {
      "player_id": "Jorge de Frutos",
      "player": "Jorge de Frutos",
-     "goals": 3,
+     "goals": 5,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
-      "league": 2
+      "league": 4
      }
     },
     {
      "player_id": "Álvaro García (footballer, born 1992)",
      "player": "Álvaro García",
-     "goals": 3,
+     "goals": 4,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "league": 3
+      "league": 4
      }
     },
     {
@@ -3096,9 +3149,69 @@
     11,
     73,
     36,
-    55
+    55,
+    72,
+    24,
+    57
    ],
-   "status": "Wikipedia scorers add up for 12 of 15 league matches, so player forecasts are withheld until the page is complete."
+   "status": "ok",
+   "forecasts": [
+    {
+     "player_id": "Sergio Camello",
+     "player": "Sergio Camello",
+     "goals": 7,
+     "previous_share": null,
+     "projected": 11.5686,
+     "low": 7.0,
+     "high": 17.0
+    },
+    {
+     "player_id": "Jorge de Frutos",
+     "player": "Jorge de Frutos",
+     "goals": 4,
+     "previous_share": null,
+     "projected": 6.6106,
+     "low": 4.0,
+     "high": 10.0
+    },
+    {
+     "player_id": "Álvaro García (footballer, born 1992)",
+     "player": "Álvaro García",
+     "goals": 4,
+     "previous_share": null,
+     "projected": 6.6106,
+     "low": 4.0,
+     "high": 10.0
+    },
+    {
+     "player_id": "Adrià Pedrosa",
+     "player": "Adrià Pedrosa",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6527,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Andrei Rațiu",
+     "player": "Andrei Rațiu",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6527,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Unai López",
+     "player": "Unai López",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6527,
+     "low": 1.0,
+     "high": 3.0
+    }
+   ],
+   "unassigned_remaining": 15.6638
   },
   "Villarreal": {
    "page": "2026–27 Villarreal CF season",

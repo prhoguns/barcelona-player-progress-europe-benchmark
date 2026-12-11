@@ -16454,6 +16454,16 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-01,Sociedad,league,Iñaki Williams,Iñaki Williams,14,False,False,True,la-liga,2026,Ath Bilbao
 2026-11-01,Sociedad,league,Álex Berenguer,Álex Berenguer,45+2,True,False,True,la-liga,2026,Ath Bilbao
 2026-11-07,Osasuna,league,Nico Williams,Nico Williams,84,False,False,True,la-liga,2026,Ath Bilbao
+2026-11-28,Malaga,league,Oihan Sancet,Oihan Sancet,27,False,False,True,la-liga,2026,Ath Bilbao
+2026-11-28,Malaga,league,Álex Berenguer,Álex Berenguer,34,False,False,True,la-liga,2026,Ath Bilbao
+2026-11-28,Malaga,league,Nico Williams,Nico Williams,38,False,False,True,la-liga,2026,Ath Bilbao
+2026-11-28,Malaga,league,Hugo Rincón,Hugo Rincón,44,False,False,True,la-liga,2026,Ath Bilbao
+2026-12-06,Real Madrid,league,Aymeric Laporte,Aymeric Laporte,51,False,False,True,la-liga,2026,Ath Bilbao
+2026-12-09,Rayo Vallecano,La Liga,Beñat Gerenabarrena,Beñat Gerenabarrena,37,False,False,False,la-liga,2026,Ath Bilbao
+2026-12-09,Rayo Vallecano,La Liga,Oihan Sancet,Oihan Sancet,45+2,False,False,False,la-liga,2026,Ath Bilbao
+2026-12-09,Rayo Vallecano,La Liga,Iñigo Ruiz de Galarreta,Iñigo Ruiz de Galarreta,64,False,False,False,la-liga,2026,Ath Bilbao
+2026-12-09,Rayo Vallecano,La Liga,Aymeric Laporte,Aymeric Laporte,73,False,False,False,la-liga,2026,Ath Bilbao
+2026-12-09,Rayo Vallecano,La Liga,Álex Berenguer,Álex Berenguer,90+2,False,False,False,la-liga,2026,Ath Bilbao
 2026-08-19,Malaga,league,Lee Kang-in,Lee Kang-in,70,False,False,True,la-liga,2026,Ath Madrid
 2026-08-19,Malaga,league,Álex Baena,Álex Baena,85,False,False,True,la-liga,2026,Ath Madrid
 2026-08-23,Villarreal,league,Marc Pubill,Marc Pubill,59,False,False,True,la-liga,2026,Ath Madrid
@@ -16939,6 +16949,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-10-22,Lillestrøm {{fbaicon|NOR}},UEFA Europa League,Orri Óskarsson,Orri Óskarsson,64,False,False,False,la-liga,2026,Sociedad
 2026-10-22,Lillestrøm {{fbaicon|NOR}},UEFA Europa League,Arsen Zakharyan,Arsen Zakharyan,80,False,False,False,la-liga,2026,Sociedad
 2026-11-05,{{fbaicon|FRA}} Lyon,UEFA Europa League,Orri Óskarsson,Orri Óskarsson,28,False,False,False,la-liga,2026,Sociedad
+2026-12-10,{{fbaicon|POR}} Torreense,UEFA Europa League,Takefusa Kubo,Takefusa Kubo,73,False,False,False,la-liga,2026,Sociedad
+2026-12-10,{{fbaicon|POR}} Torreense,UEFA Europa League,Takefusa Kubo,Takefusa Kubo,75,False,False,False,la-liga,2026,Sociedad
+2026-12-10,{{fbaicon|POR}} Torreense,UEFA Europa League,Orri Óskarsson,Orri Óskarsson,86,False,False,False,la-liga,2026,Sociedad
 2026-08-30,La Coruna,league,Umar Sadiq,Umar Sadiq,26,False,False,True,la-liga,2026,Valencia
 2026-09-15,Alaves,league,Luis Rioja,Luis Rioja,78,False,False,True,la-liga,2026,Valencia
 2026-09-20,Sociedad,league,Aaron Mayol,Aaron Mayol,57,False,False,True,la-liga,2026,Valencia
@@ -16969,6 +16982,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-10-31,Celta,league,Unai López,Unai López,73,False,False,True,la-liga,2026,Vallecano
 2026-10-31,Celta,league,Jorge de Frutos,Jorge de Frutos,36,False,False,True,la-liga,2026,Vallecano
 2026-10-31,Celta,league,Jorge de Frutos,Jorge de Frutos,55,False,False,True,la-liga,2026,Vallecano
+2026-11-28,Betis,league,Jorge de Frutos,Jorge de Frutos,72,False,False,True,la-liga,2026,Vallecano
+2026-12-05,Levante,league,Jorge de Frutos,Jorge de Frutos,24,False,False,True,la-liga,2026,Vallecano
+2026-12-05,Levante,league,"Álvaro García (footballer, born 1992)",Álvaro García,57,False,False,True,la-liga,2026,Vallecano
 2026-10-27,Recreativo,Copa del Rey,"Alemão (footballer, born 1998)",Alemão,43,True,False,False,la-liga,2026,Vallecano
 2026-10-27,Recreativo,Copa del Rey,"Alemão (footballer, born 1998)",Alemão,97,False,False,False,la-liga,2026,Vallecano
 2026-10-27,Recreativo,Copa del Rey,Jorge de Frutos,Jorge de Frutos,99,False,False,False,la-liga,2026,Vallecano
