@@ -616,9 +616,10 @@
     {
      "player_id": "Raphinha",
      "player": "Raphinha",
-     "goals": 26,
-     "penalties": 4,
+     "goals": 27,
+     "penalties": 5,
      "by_competition": {
+      "La Liga": 1,
       "UEFA Champions League": 5,
       "league": 21
      }
@@ -629,6 +630,7 @@
      "goals": 15,
      "penalties": 1,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 12
      }
@@ -636,11 +638,34 @@
     {
      "player_id": "Fermín López",
      "player": "Fermín López",
-     "goals": 10,
+     "goals": 12,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 2,
       "UEFA Champions League": 2,
       "league": 8
+     }
+    },
+    {
+     "player_id": "Gabriel Jesus",
+     "player": "Gabriel Jesus",
+     "goals": 7,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 2,
+      "UEFA Champions League": 2,
+      "league": 3
+     }
+    },
+    {
+     "player_id": "Karim Adeyemi",
+     "player": "Karim Adeyemi",
+     "goals": 6,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "UEFA Champions League": 3,
+      "league": 2
      }
     },
     {
@@ -649,27 +674,8 @@
      "goals": 6,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 3,
-      "league": 3
-     }
-    },
-    {
-     "player_id": "Karim Adeyemi",
-     "player": "Karim Adeyemi",
-     "goals": 5,
-     "penalties": 0,
-     "by_competition": {
-      "UEFA Champions League": 3,
-      "league": 2
-     }
-    },
-    {
-     "player_id": "Gabriel Jesus",
-     "player": "Gabriel Jesus",
-     "goals": 5,
-     "penalties": 0,
-     "by_competition": {
-      "UEFA Champions League": 2,
       "league": 3
      }
     },
@@ -679,6 +685,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 2
      }
@@ -689,6 +696,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -699,6 +707,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -709,6 +718,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -719,6 +729,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -729,6 +740,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -739,6 +751,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -749,6 +762,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -759,6 +773,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -1400,7 +1415,7 @@
   "Elche": {
    "page": "2026–27 Elche CF season",
    "matches_checked": 15,
-   "matches_complete": 14,
+   "matches_complete": 15,
    "all_competitions": [
     {
      "player_id": "Fer Niño",
@@ -1512,7 +1527,100 @@
     26,
     48
    ],
-   "status": "Wikipedia scorers add up for 14 of 15 league matches, so player forecasts are withheld until the page is complete."
+   "status": "ok",
+   "forecasts": [
+    {
+     "player_id": "Fer Niño",
+     "player": "Fer Niño",
+     "goals": 6,
+     "previous_share": null,
+     "projected": 9.9929,
+     "low": 6.0,
+     "high": 15.0
+    },
+    {
+     "player_id": "Germán Valera",
+     "player": "Germán Valera",
+     "goals": 2,
+     "previous_share": 0.0816,
+     "projected": 3.9829,
+     "low": 2.0,
+     "high": 7.0
+    },
+    {
+     "player_id": "Buba Sangaré",
+     "player": "Buba Sangaré",
+     "goals": 2,
+     "previous_share": null,
+     "projected": 3.331,
+     "low": 2.0,
+     "high": 5.0
+    },
+    {
+     "player_id": "Martim Neto",
+     "player": "Martim Neto",
+     "goals": 1,
+     "previous_share": 0.0408,
+     "projected": 1.9914,
+     "low": 1.0,
+     "high": 4.0
+    },
+    {
+     "player_id": "Marc Aguado",
+     "player": "Marc Aguado",
+     "goals": 1,
+     "previous_share": 0.0204,
+     "projected": 1.8285,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Abiel Osorio",
+     "player": "Abiel Osorio",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6655,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Facundo Buonanotte",
+     "player": "Facundo Buonanotte",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6655,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Federico Redondo",
+     "player": "Federico Redondo",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6655,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Roy Revivo",
+     "player": "Roy Revivo",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6655,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Thomas Lemar",
+     "player": "Thomas Lemar",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6655,
+     "low": 1.0,
+     "high": 3.0
+    }
+   ],
+   "unassigned_remaining": 14.8307
   },
   "Espanol": {
    "page": "2026–27 RCD Espanyol season",
