@@ -631,6 +631,7 @@
      "goals": 27,
      "penalties": 5,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 5,
       "league": 22
      }
@@ -641,6 +642,7 @@
      "goals": 15,
      "penalties": 1,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 3,
       "league": 12
      }
@@ -651,6 +653,7 @@
      "goals": 12,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 2,
       "league": 10
      }
@@ -658,9 +661,10 @@
     {
      "player_id": "Gabriel Jesus",
      "player": "Gabriel Jesus",
-     "goals": 7,
+     "goals": 9,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 2,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -668,9 +672,10 @@
     {
      "player_id": "Karim Adeyemi",
      "player": "Karim Adeyemi",
-     "goals": 6,
+     "goals": 7,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 1,
       "UEFA Champions League": 3,
       "league": 3
      }
@@ -681,6 +686,7 @@
      "goals": 6,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 3,
       "league": 3
      }
@@ -691,6 +697,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 2
      }
@@ -701,6 +708,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -711,6 +719,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -721,6 +730,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -731,6 +741,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -741,6 +752,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -751,6 +763,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -761,6 +774,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -771,6 +785,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2468,17 +2483,6 @@
      }
     },
     {
-     "player_id": "Félix Correia",
-     "player": "Félix Correia",
-     "goals": 3,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "Mid-season": 0,
-      "league": 3
-     }
-    },
-    {
      "player_id": "Youssouf Fofana (footballer, born 1999)",
      "player": "Youssouf Fofana",
      "goals": 3,
@@ -2490,14 +2494,25 @@
      }
     },
     {
-     "player_id": "Kike Salas",
-     "player": "Kike Salas",
-     "goals": 2,
+     "player_id": "Manu Bueno",
+     "player": "Manu Bueno",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 2,
+      "Mid-season": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Félix Correia",
+     "player": "Félix Correia",
+     "goals": 3,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
       "Mid-season": 0,
-      "league": 2
+      "league": 3
      }
     },
     {
@@ -2523,14 +2538,14 @@
      }
     },
     {
-     "player_id": "Manu Bueno",
-     "player": "Manu Bueno",
+     "player_id": "Kike Salas",
+     "player": "Kike Salas",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "Copa del Rey": 1,
+      "Copa del Rey": 0,
       "Mid-season": 0,
-      "league": 1
+      "league": 2
      }
     },
     {

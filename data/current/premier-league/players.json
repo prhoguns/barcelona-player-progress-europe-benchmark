@@ -3466,10 +3466,10 @@
     {
      "player_id": "Rayan Cherki",
      "player": "Rayan Cherki",
-     "goals": 8,
+     "goals": 9,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 1,
+      "EFL Cup": 2,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -3497,17 +3497,6 @@
      }
     },
     {
-     "player_id": "Floyd Samba",
-     "player": "Floyd Samba",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 2,
-      "UEFA Champions League": 0,
-      "league": 0
-     }
-    },
-    {
      "player_id": "Elliot Anderson",
      "player": "Elliot Anderson",
      "goals": 2,
@@ -3527,6 +3516,28 @@
       "EFL Cup": 0,
       "UEFA Champions League": 0,
       "league": 2
+     }
+    },
+    {
+     "player_id": "Floyd Samba",
+     "player": "Floyd Samba",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 2,
+      "UEFA Champions League": 0,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Ayyoub Bouaddi",
+     "player": "Ayyoub Bouaddi",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "UEFA Champions League": 1,
+      "league": 0
      }
     },
     {
@@ -3552,19 +3563,19 @@
      }
     },
     {
-     "player_id": "Ayyoub Bouaddi",
-     "player": "Ayyoub Bouaddi",
+     "player_id": "Joško Gvardiol",
+     "player": "Joško Gvardiol",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "UEFA Champions League": 1,
-      "league": 0
+      "UEFA Champions League": 0,
+      "league": 1
      }
     },
     {
-     "player_id": "Joško Gvardiol",
-     "player": "Joško Gvardiol",
+     "player_id": "Marc Guéhi",
+     "player": "Marc Guéhi",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -3585,6 +3596,17 @@
      }
     },
     {
+     "player_id": "Nico O'Reilly",
+     "player": "Nico O'Reilly",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Champions League": 0,
+      "league": 0
+     }
+    },
+    {
      "player_id": "Mateo Kovačić",
      "player": "Mateo Kovačić",
      "goals": 1,
@@ -3596,14 +3618,25 @@
      }
     },
     {
-     "player_id": "Marc Guéhi",
-     "player": "Marc Guéhi",
+     "player_id": "Rayan Aït-Nouri",
+     "player": "Rayan Aït-Nouri",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 0,
+      "EFL Cup": 1,
       "UEFA Champions League": 0,
-      "league": 1
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Rico Lewis",
+     "player": "Rico Lewis",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Champions League": 0,
+      "league": 0
      }
     },
     {

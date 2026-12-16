@@ -16599,6 +16599,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Basel,Pre-season and friendlies,Jesse Bisiwu,Jesse Bisiwu,90+1,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Hamza Abdelkarim,Hamza Abdelkarim,29,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Raphinha,Raphinha,45,True,False,False,la-liga,2026,Barcelona
+2026-12-15,Zaragoza,Copa del Rey,Gabriel Jesus,Gabriel Jesus,7,False,False,False,la-liga,2026,Barcelona
+2026-12-15,Zaragoza,Copa del Rey,Gabriel Jesus,Gabriel Jesus,42,False,False,False,la-liga,2026,Barcelona
+2026-12-15,Zaragoza,Copa del Rey,Karim Adeyemi,Karim Adeyemi,12,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Raphinha,Raphinha,3,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Raphinha,Raphinha,57,False,False,False,la-liga,2026,Barcelona
 2026-09-09,{{fbaicon|NED}} Feyenoord,UEFA Champions League,Karim Adeyemi,Karim Adeyemi,22,False,False,False,la-liga,2026,Barcelona
@@ -16929,6 +16932,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-03,Atlético Paso,Copa del Rey,Chidera Ejuke,Chidera Ejuke,56,False,False,False,la-liga,2026,Sevilla
 2026-12-03,Atlético Paso,Copa del Rey,Gerard Fernández,Gerard Fernández,64,True,False,False,la-liga,2026,Sevilla
 2026-12-03,Atlético Paso,Copa del Rey,Tamiou Kpebane,Tamiou Kpebane,90,False,False,False,la-liga,2026,Sevilla
+2026-12-15,Cartagena,Copa del Rey,Manu Bueno,Manu Bueno,42,False,False,False,la-liga,2026,Sevilla
 2026-08-26,Real Madrid,league,Luka Sučić,Luka Sučić,44,False,False,True,la-liga,2026,Sociedad
 2026-08-29,Espanol,league,Ander Barrenetxea (footballer),Ander Barrenetxea,4,False,False,True,la-liga,2026,Sociedad
 2026-08-29,Espanol,league,Orri Óskarsson,Orri Óskarsson,61,False,False,True,la-liga,2026,Sociedad
