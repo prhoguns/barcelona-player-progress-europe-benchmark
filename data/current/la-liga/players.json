@@ -343,6 +343,7 @@
      "goals": 9,
      "penalties": 6,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 8
      }
@@ -353,18 +354,9 @@
      "goals": 7,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 7
-     }
-    },
-    {
-     "player_id": "Jonathan David",
-     "player": "Jonathan David",
-     "goals": 5,
-     "penalties": 0,
-     "by_competition": {
-      "UEFA Champions League": 0,
-      "league": 5
      }
     },
     {
@@ -373,6 +365,18 @@
      "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
+      "UEFA Champions League": 0,
+      "league": 5
+     }
+    },
+    {
+     "player_id": "Jonathan David",
+     "player": "Jonathan David",
+     "goals": 5,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 5
      }
@@ -383,8 +387,20 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 2,
       "league": 2
+     }
+    },
+    {
+     "player_id": "Arnau Ortiz",
+     "player": "Arnau Ortiz",
+     "goals": 4,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 4,
+      "UEFA Champions League": 0,
+      "league": 0
      }
     },
     {
@@ -393,6 +409,7 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 3
      }
@@ -403,8 +420,20 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 2
+     }
+    },
+    {
+     "player_id": "Cristian Romero",
+     "player": "Cristian Romero",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 1,
+      "UEFA Champions League": 0,
+      "league": 1
      }
     },
     {
@@ -413,6 +442,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -423,18 +453,9 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 0
-     }
-    },
-    {
-     "player_id": "Cristian Romero",
-     "player": "Cristian Romero",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "UEFA Champions League": 0,
-      "league": 1
      }
     },
     {
@@ -443,6 +464,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -453,6 +475,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -463,6 +486,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -473,6 +497,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 0
      }

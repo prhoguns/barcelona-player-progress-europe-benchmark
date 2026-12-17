@@ -17627,6 +17627,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-10-28,Aston Villa,EFL Cup,Amine Adli,Amine Adli,7,False,False,False,premier-league,2026,Bournemouth
 2026-10-28,Aston Villa,EFL Cup,"Lewis Cook (footballer, born 1997)",Lewis Cook,51,False,False,False,premier-league,2026,Bournemouth
 2026-10-28,Aston Villa,EFL Cup,"Álvaro Rodríguez (footballer, born 2004)",Álvaro Rodríguez,69,False,False,False,premier-league,2026,Bournemouth
+2026-12-16,Liverpool,EFL Cup,Bafodé Diakité,Bafodé Diakité,62,False,False,False,premier-league,2026,Bournemouth
+2026-12-16,Liverpool,EFL Cup,Amine Adli,Amine Adli,73,False,False,False,premier-league,2026,Bournemouth
 2026-09-17,Real Sociedad {{fbaicon|ESP}},UEFA Europa League,Justin Kluivert,Justin Kluivert,11,False,False,False,premier-league,2026,Bournemouth
 2026-09-17,Real Sociedad {{fbaicon|ESP}},UEFA Europa League,"Rayan (footballer, born 2006)",Rayan,20,False,False,False,premier-league,2026,Bournemouth
 2026-10-15,{{fbaicon|AUT}} Sturm Graz,UEFA Europa League,"Evanilson (footballer, born 1999)",Evanilson,43,False,False,False,premier-league,2026,Bournemouth
@@ -17876,6 +17878,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-09-08,Middlesbrough,EFL Cup,Jørgen Strand Larsen,Jørgen Strand Larsen,53,False,False,False,premier-league,2026,Crystal Palace
 2026-09-08,Middlesbrough,EFL Cup,Daichi Kamada,Daichi Kamada,72,False,False,False,premier-league,2026,Crystal Palace
 2026-10-28,Fulham,EFL Cup,Eddie Nketiah,Eddie Nketiah,37,False,False,False,premier-league,2026,Crystal Palace
+2026-12-16,Sunderland,EFL Cup,Quinten Timber,Quinten Timber,42,False,False,False,premier-league,2026,Crystal Palace
 2026-09-17,{{fbaicon|POL}} Lech Poznań,UEFA Europa League,Yeremy Pino,Yeremy Pino,10,False,False,False,premier-league,2026,Crystal Palace
 2026-09-17,{{fbaicon|POL}} Lech Poznań,UEFA Europa League,Chris Richards (soccer),Chris Richards,27,False,False,False,premier-league,2026,Crystal Palace
 2026-09-17,{{fbaicon|POL}} Lech Poznań,UEFA Europa League,Jørgen Strand Larsen,Jørgen Strand Larsen,34,True,False,False,premier-league,2026,Crystal Palace
@@ -18092,6 +18095,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-09-15,Tottenham Hotspur,EFL Cup,Cody Gakpo,Cody Gakpo,54,False,False,False,premier-league,2026,Liverpool
 2026-09-15,Tottenham Hotspur,EFL Cup,Dominik Szoboszlai,Dominik Szoboszlai,90+1,False,False,False,premier-league,2026,Liverpool
 2026-10-28,Chelsea,EFL Cup,Cody Gakpo,Cody Gakpo,43,True,False,False,premier-league,2026,Liverpool
+2026-12-16,Bournemouth,EFL Cup,"James McConnell (footballer, born 2004)",James McConnell,36,False,False,False,premier-league,2026,Liverpool
+2026-12-16,Bournemouth,EFL Cup,"Víctor Muñoz (footballer, born 2003)",Víctor Muñoz,40,False,False,False,premier-league,2026,Liverpool
+2026-12-16,Bournemouth,EFL Cup,"Víctor Muñoz (footballer, born 2003)",Víctor Muñoz,50,False,False,False,premier-league,2026,Liverpool
+2026-12-16,Bournemouth,EFL Cup,Trey Nyoni,Trey Nyoni,58,False,False,False,premier-league,2026,Liverpool
 2026-09-09,{{fbaicon|ESP}} Atlético Madrid,UEFA Champions League,Alexis Mac Allister,Alexis Mac Allister,50,False,False,False,premier-league,2026,Liverpool
 2026-09-09,{{fbaicon|ESP}} Atlético Madrid,UEFA Champions League,Dominik Szoboszlai,Dominik Szoboszlai,40,False,False,False,premier-league,2026,Liverpool
 2026-10-14,LASK {{fbaicon|AUT}},UEFA Champions League,Ronald Araújo,Ronald Araújo,22,False,False,False,premier-league,2026,Liverpool

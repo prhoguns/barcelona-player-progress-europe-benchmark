@@ -589,6 +589,17 @@
      }
     },
     {
+     "player_id": "Amine Adli",
+     "player": "Amine Adli",
+     "goals": 5,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 2,
+      "UEFA Europa League": 2,
+      "league": 1
+     }
+    },
+    {
      "player_id": "Justin Kluivert",
      "player": "Justin Kluivert",
      "goals": 5,
@@ -597,28 +608,6 @@
       "EFL Cup": 0,
       "UEFA Europa League": 2,
       "league": 3
-     }
-    },
-    {
-     "player_id": "Amine Adli",
-     "player": "Amine Adli",
-     "goals": 4,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 1,
-      "UEFA Europa League": 2,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Ryan Christie",
-     "player": "Ryan Christie",
-     "goals": 3,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 3,
-      "UEFA Europa League": 0,
-      "league": 0
      }
     },
     {
@@ -633,6 +622,17 @@
      }
     },
     {
+     "player_id": "Ryan Christie",
+     "player": "Ryan Christie",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 3,
+      "UEFA Europa League": 0,
+      "league": 0
+     }
+    },
+    {
      "player_id": "Alex Scott (footballer, born 2003)",
      "player": "Alex Scott",
      "goals": 1,
@@ -641,6 +641,17 @@
       "EFL Cup": 0,
       "UEFA Europa League": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Bafodé Diakité",
+     "player": "Bafodé Diakité",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Europa League": 0,
+      "league": 0
      }
     },
     {
@@ -1847,17 +1858,6 @@
    "matches_complete": 15,
    "all_competitions": [
     {
-     "player_id": "Jørgen Strand Larsen",
-     "player": "Jørgen Strand Larsen",
-     "goals": 7,
-     "penalties": 1,
-     "by_competition": {
-      "EFL Cup": 2,
-      "UEFA Europa League": 2,
-      "league": 3
-     }
-    },
-    {
      "player_id": "Jean-Philippe Mateta",
      "player": "Jean-Philippe Mateta",
      "goals": 7,
@@ -1866,6 +1866,17 @@
       "EFL Cup": 0,
       "UEFA Europa League": 2,
       "league": 5
+     }
+    },
+    {
+     "player_id": "Jørgen Strand Larsen",
+     "player": "Jørgen Strand Larsen",
+     "goals": 7,
+     "penalties": 1,
+     "by_competition": {
+      "EFL Cup": 2,
+      "UEFA Europa League": 2,
+      "league": 3
      }
     },
     {
@@ -1880,10 +1891,10 @@
      }
     },
     {
-     "player_id": "Daichi Kamada",
-     "player": "Daichi Kamada",
+     "player_id": "Eddie Nketiah",
+     "player": "Eddie Nketiah",
      "goals": 4,
-     "penalties": 0,
+     "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
       "UEFA Europa League": 2,
@@ -1891,10 +1902,10 @@
      }
     },
     {
-     "player_id": "Eddie Nketiah",
-     "player": "Eddie Nketiah",
+     "player_id": "Daichi Kamada",
+     "player": "Daichi Kamada",
      "goals": 4,
-     "penalties": 1,
+     "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
       "UEFA Europa League": 2,
@@ -1910,6 +1921,17 @@
       "EFL Cup": 0,
       "UEFA Europa League": 0,
       "league": 2
+     }
+    },
+    {
+     "player_id": "Ben Chilwell",
+     "player": "Ben Chilwell",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "UEFA Europa League": 0,
+      "league": 1
      }
     },
     {
@@ -1946,17 +1968,6 @@
      }
     },
     {
-     "player_id": "Ben Chilwell",
-     "player": "Ben Chilwell",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "UEFA Europa League": 0,
-      "league": 1
-     }
-    },
-    {
      "player_id": "Dwight McNeil",
      "player": "Dwight McNeil",
      "goals": 1,
@@ -1976,6 +1987,17 @@
       "EFL Cup": 0,
       "UEFA Europa League": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Quinten Timber",
+     "player": "Quinten Timber",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Europa League": 0,
+      "league": 0
      }
     }
    ],
@@ -3238,17 +3260,6 @@
      }
     },
     {
-     "player_id": "Dominik Szoboszlai",
-     "player": "Dominik Szoboszlai",
-     "goals": 5,
-     "penalties": 1,
-     "by_competition": {
-      "EFL Cup": 1,
-      "UEFA Champions League": 1,
-      "league": 3
-     }
-    },
-    {
      "player_id": "Alexis Mac Allister",
      "player": "Alexis Mac Allister",
      "goals": 5,
@@ -3257,6 +3268,28 @@
       "EFL Cup": 1,
       "UEFA Champions League": 3,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Víctor Muñoz (footballer, born 2003)",
+     "player": "Víctor Muñoz",
+     "goals": 5,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 2,
+      "UEFA Champions League": 0,
+      "league": 3
+     }
+    },
+    {
+     "player_id": "Dominik Szoboszlai",
+     "player": "Dominik Szoboszlai",
+     "goals": 5,
+     "penalties": 1,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Champions League": 1,
+      "league": 3
      }
     },
     {
@@ -3282,17 +3315,6 @@
      }
     },
     {
-     "player_id": "Víctor Muñoz (footballer, born 2003)",
-     "player": "Víctor Muñoz",
-     "goals": 3,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "UEFA Champions League": 0,
-      "league": 3
-     }
-    },
-    {
      "player_id": "Ronald Araújo",
      "player": "Ronald Araújo",
      "goals": 2,
@@ -3300,6 +3322,17 @@
      "by_competition": {
       "EFL Cup": 0,
       "UEFA Champions League": 2,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Trey Nyoni",
+     "player": "Trey Nyoni",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Champions League": 1,
       "league": 0
      }
     },
@@ -3326,6 +3359,17 @@
      }
     },
     {
+     "player_id": "James McConnell (footballer, born 2004)",
+     "player": "James McConnell",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Champions League": 0,
+      "league": 0
+     }
+    },
+    {
      "player_id": "Rio Ngumoha",
      "player": "Rio Ngumoha",
      "goals": 1,
@@ -3334,17 +3378,6 @@
       "EFL Cup": 0,
       "UEFA Champions League": 0,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Trey Nyoni",
-     "player": "Trey Nyoni",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "UEFA Champions League": 1,
-      "league": 0
      }
     }
    ],
