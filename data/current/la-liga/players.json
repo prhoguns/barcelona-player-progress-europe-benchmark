@@ -2053,6 +2053,7 @@
      "goals": 23,
      "penalties": 4,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 8,
       "league": 15
      }
@@ -2063,6 +2064,7 @@
      "goals": 8,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 3,
       "league": 5
      }
@@ -2073,6 +2075,7 @@
      "goals": 6,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 5
      }
@@ -2080,9 +2083,10 @@
     {
      "player_id": "Carlos Espí",
      "player": "Carlos Espí",
-     "goals": 5,
+     "goals": 6,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 1,
       "UEFA Champions League": 1,
       "league": 4
      }
@@ -2093,6 +2097,7 @@
      "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 2,
       "league": 3
      }
@@ -2100,9 +2105,10 @@
     {
      "player_id": "Vinícius Júnior",
      "player": "Vinícius Júnior",
-     "goals": 4,
+     "goals": 5,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 1,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2113,6 +2119,7 @@
      "goals": 4,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 3,
       "league": 1
      }
@@ -2123,6 +2130,7 @@
      "goals": 3,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 2
      }
@@ -2133,6 +2141,7 @@
      "goals": 2,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -2143,8 +2152,20 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Denzel Dumfries",
+     "player": "Denzel Dumfries",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 1,
+      "UEFA Champions League": 0,
+      "league": 0
      }
     },
     {
@@ -2153,6 +2174,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -2163,6 +2185,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2173,6 +2196,7 @@
      "goals": 1,
      "penalties": 0,
      "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }

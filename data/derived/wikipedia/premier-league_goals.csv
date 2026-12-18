@@ -17762,6 +17762,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-26,{{fbaicon|ROU}} Universitatea Craiova,UEFA Conference League,Charalampos Kostoulas,Charalampos Kostoulas,61,False,False,False,premier-league,2026,Brighton
 2026-12-10,{{fbaicon|FRA}} Monaco,UEFA Conference League,"Ibrahim Osman (footballer, born 2004)",Ibrahim Osman,6,False,False,False,premier-league,2026,Brighton
 2026-12-10,{{fbaicon|FRA}} Monaco,UEFA Conference League,Yasin Ayari,Yasin Ayari,54,False,False,False,premier-league,2026,Brighton
+2026-12-17,Panathinaikos {{fbaicon|GRE}},UEFA Conference League,Charalampos Kostoulas,Charalampos Kostoulas,32,False,False,False,premier-league,2026,Brighton
 2026-08-24,Fulham,league,"João Pedro (footballer, born 2001)",João Pedro,1,False,False,True,premier-league,2026,Chelsea
 2026-08-24,Fulham,league,Morgan Rogers,Morgan Rogers,41,False,False,True,premier-league,2026,Chelsea
 2026-08-24,Fulham,league,Cole Palmer,Cole Palmer,49,False,False,True,premier-league,2026,Chelsea
@@ -17931,6 +17932,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-10-29,Newcastle United,EFL Cup,"James Garner (footballer, born 2001)",James Garner,34,False,False,False,premier-league,2026,Everton
 2026-10-29,Newcastle United,EFL Cup,Hayden Hackney,Hayden Hackney,45,False,False,False,premier-league,2026,Everton
 2026-10-29,Newcastle United,EFL Cup,"Thierno Barry (footballer, born 2002)",Thierno Barry,69,False,False,False,premier-league,2026,Everton
+2026-12-17,Fleetwood Town,EFL Cup,James Tarkowski,James Tarkowski,26,False,False,False,premier-league,2026,Everton
+2026-12-17,Fleetwood Town,EFL Cup,"Thierno Barry (footballer, born 2002)",Thierno Barry,49,False,False,False,premier-league,2026,Everton
+2026-12-17,Fleetwood Town,EFL Cup,"Thierno Barry (footballer, born 2002)",Thierno Barry,55,False,False,False,premier-league,2026,Everton
+2026-12-17,Fleetwood Town,EFL Cup,Tyrique George,Tyrique George,90,False,False,False,premier-league,2026,Everton
 2026-08-24,Chelsea,league,"Josh King (footballer, born 2007)",Josh King,23,False,False,True,premier-league,2026,Fulham
 2026-08-24,Chelsea,league,"Gonzalo García (footballer, born 2004)",Gonzalo García,54,False,False,True,premier-league,2026,Fulham
 2026-09-05,Crystal Palace,league,"Josh King (footballer, born 2007)",Josh King,11,False,False,True,premier-league,2026,Fulham
@@ -18165,7 +18170,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-15,Bradford City,EFL Cup,Rico Lewis,Rico Lewis,33,False,False,False,premier-league,2026,Man City
 2026-12-15,Bradford City,EFL Cup,Rayan Aït-Nouri,Rayan Aït-Nouri,47,False,False,False,premier-league,2026,Man City
 2026-12-15,Bradford City,EFL Cup,Rayan Cherki,Rayan Cherki,51,False,False,False,premier-league,2026,Man City
-2026-12-15,Bradford City,EFL Cup,Macaulay Gillesphey,Macaulay Gillesphey,53,False,True,False,premier-league,2026,Man City
+2026-12-15,Bradford City,EFL Cup,Antoine Semenyo,Antoine Semenyo,53,False,False,False,premier-league,2026,Man City
 2026-09-08,Porto {{fbaicon|POR}},UEFA Champions League,Erling Haaland,Erling Haaland,47,False,False,False,premier-league,2026,Man City
 2026-09-08,Porto {{fbaicon|POR}},UEFA Champions League,Erling Haaland,Erling Haaland,90+1,False,False,False,premier-league,2026,Man City
 2026-10-14,{{fbaicon|FRA}} Paris Saint-Germain,UEFA Champions League,Erling Haaland,Erling Haaland,53,False,False,False,premier-league,2026,Man City

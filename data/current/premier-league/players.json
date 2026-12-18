@@ -1075,11 +1075,11 @@
     {
      "player_id": "Charalampos Kostoulas",
      "player": "Charalampos Kostoulas",
-     "goals": 7,
+     "goals": 8,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "UEFA Conference League": 2,
+      "UEFA Conference League": 3,
       "league": 4
      }
     },
@@ -2125,10 +2125,10 @@
     {
      "player_id": "Thierno Barry (footballer, born 2002)",
      "player": "Thierno Barry",
-     "goals": 11,
+     "goals": 13,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 4,
+      "EFL Cup": 6,
       "league": 7
      }
     },
@@ -2143,12 +2143,22 @@
      }
     },
     {
-     "player_id": "Ainsley Maitland-Niles",
-     "player": "Ainsley Maitland-Niles",
-     "goals": 1,
+     "player_id": "James Tarkowski",
+     "player": "James Tarkowski",
+     "goals": 2,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 0,
+      "EFL Cup": 1,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Tyrique George",
+     "player": "Tyrique George",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
       "league": 1
      }
     },
@@ -2163,6 +2173,16 @@
      }
     },
     {
+     "player_id": "Ainsley Maitland-Niles",
+     "player": "Ainsley Maitland-Niles",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "league": 1
+     }
+    },
+    {
      "player_id": "Brennan Johnson",
      "player": "Brennan Johnson",
      "goals": 1,
@@ -2173,8 +2193,8 @@
      }
     },
     {
-     "player_id": "Hayden Hackney",
-     "player": "Hayden Hackney",
+     "player_id": "James Garner (footballer, born 2001)",
+     "player": "James Garner",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -2193,18 +2213,8 @@
      }
     },
     {
-     "player_id": "James Tarkowski",
-     "player": "James Tarkowski",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "James Garner (footballer, born 2001)",
-     "player": "James Garner",
+     "player_id": "Hayden Hackney",
+     "player": "Hayden Hackney",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -2215,16 +2225,6 @@
     {
      "player_id": "Tyler Dibling",
      "player": "Tyler Dibling",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Tyrique George",
-     "player": "Tyrique George",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
@@ -3530,6 +3530,17 @@
      }
     },
     {
+     "player_id": "Antoine Semenyo",
+     "player": "Antoine Semenyo",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "UEFA Champions League": 0,
+      "league": 2
+     }
+    },
+    {
      "player_id": "Elliot Anderson",
      "player": "Elliot Anderson",
      "goals": 2,
@@ -3538,17 +3549,6 @@
       "EFL Cup": 0,
       "UEFA Champions League": 1,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Antoine Semenyo",
-     "player": "Antoine Semenyo",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "UEFA Champions League": 0,
-      "league": 2
      }
     },
     {
