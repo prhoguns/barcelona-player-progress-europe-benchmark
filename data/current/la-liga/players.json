@@ -653,10 +653,11 @@
     {
      "player_id": "Raphinha",
      "player": "Raphinha",
-     "goals": 27,
+     "goals": 29,
      "penalties": 5,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 2,
       "UEFA Champions League": 5,
       "league": 22
      }
@@ -668,6 +669,7 @@
      "penalties": 1,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 12
      }
@@ -679,6 +681,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 2,
       "league": 10
      }
@@ -690,6 +693,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 2,
+      "La Liga": 0,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -701,6 +705,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 3
      }
@@ -712,19 +717,21 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 3
      }
     },
     {
-     "player_id": "Dani Olmo",
-     "player": "Dani Olmo",
-     "goals": 2,
+     "player_id": "João Cancelo",
+     "player": "João Cancelo",
+     "goals": 3,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "UEFA Champions League": 0,
-      "league": 2
+      "La Liga": 1,
+      "UEFA Champions League": 1,
+      "league": 1
      }
     },
     {
@@ -734,19 +741,21 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
     },
     {
-     "player_id": "João Cancelo",
-     "player": "João Cancelo",
+     "player_id": "Dani Olmo",
+     "player": "Dani Olmo",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "UEFA Champions League": 1,
-      "league": 1
+      "La Liga": 0,
+      "UEFA Champions League": 0,
+      "league": 2
      }
     },
     {
@@ -756,6 +765,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -767,6 +777,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -778,6 +789,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -789,6 +801,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -800,6 +813,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -811,6 +825,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2494,6 +2509,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 0,
       "Mid-season": 1,
       "league": 5
      }
@@ -2501,10 +2517,11 @@
     {
      "player_id": "Robbie Ure",
      "player": "Robbie Ure",
-     "goals": 5,
+     "goals": 6,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 4,
+      "La Liga": 1,
       "Mid-season": 0,
       "league": 1
      }
@@ -2512,10 +2529,11 @@
     {
      "player_id": "Rubén Vargas",
      "player": "Rubén Vargas",
-     "goals": 4,
+     "goals": 5,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 1,
       "Mid-season": 0,
       "league": 3
      }
@@ -2527,6 +2545,7 @@
      "penalties": 3,
      "by_competition": {
       "Copa del Rey": 2,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 2
      }
@@ -2538,6 +2557,19 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
+      "Mid-season": 0,
+      "league": 3
+     }
+    },
+    {
+     "player_id": "Félix Correia",
+     "player": "Félix Correia",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 3
      }
@@ -2549,19 +2581,9 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 2,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Félix Correia",
-     "player": "Félix Correia",
-     "goals": 3,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "Mid-season": 0,
-      "league": 3
      }
     },
     {
@@ -2571,19 +2593,9 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Miguel Sierra (footballer)",
-     "player": "Miguel Sierra",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "Mid-season": 0,
-      "league": 2
      }
     },
     {
@@ -2593,28 +2605,31 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 2
      }
     },
     {
-     "player_id": "Gabriel Suazo",
-     "player": "Gabriel Suazo",
+     "player_id": "Miguel Sierra (footballer)",
+     "player": "Miguel Sierra",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 0,
+      "Mid-season": 0,
+      "league": 2
+     }
+    },
+    {
+     "player_id": "Lucas Stassin",
+     "player": "Lucas Stassin",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "Mid-season": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Jon Guridi",
-     "player": "Jon Guridi",
-     "goals": 1,
-     "penalties": 1,
-     "by_competition": {
-      "Copa del Rey": 0,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 1
      }
@@ -2626,19 +2641,57 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 1
      }
     },
     {
-     "player_id": "Lucas Stassin",
-     "player": "Lucas Stassin",
+     "player_id": "Jon Guridi",
+     "player": "Jon Guridi",
+     "goals": 1,
+     "penalties": 1,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 0,
+      "Mid-season": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Giorgi Kochorashvili",
+     "player": "Giorgi Kochorashvili",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 1,
+      "Mid-season": 0,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Gabriel Suazo",
+     "player": "Gabriel Suazo",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Marc Scuri Martí",
+     "player": "Marc Scuri Martí",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 1,
+      "Mid-season": 0,
+      "league": 0
      }
     },
     {
@@ -2648,17 +2701,19 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 1
      }
     },
     {
-     "player_id": "Tamiou Kpebane",
-     "player": "Tamiou Kpebane",
+     "player_id": "Tamiou Miguel Kpebane",
+     "player": "Tamiou Miguel Kpebane",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 0,
       "Mid-season": 0,
       "league": 0
      }

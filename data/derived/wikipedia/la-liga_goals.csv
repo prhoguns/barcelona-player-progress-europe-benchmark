@@ -16604,6 +16604,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Basel,Pre-season and friendlies,Jesse Bisiwu,Jesse Bisiwu,90+1,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Hamza Abdelkarim,Hamza Abdelkarim,29,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Raphinha,Raphinha,45,True,False,False,la-liga,2026,Barcelona
+2026-12-19,Real Sociedad,La Liga,Raphinha,Raphinha,1,False,False,False,la-liga,2026,Barcelona
+2026-12-19,Real Sociedad,La Liga,Raphinha,Raphinha,5,False,False,False,la-liga,2026,Barcelona
+2026-12-19,Real Sociedad,La Liga,João Cancelo,João Cancelo,51,False,False,False,la-liga,2026,Barcelona
 2026-12-15,Zaragoza,Copa del Rey,Gabriel Jesus,Gabriel Jesus,7,False,False,False,la-liga,2026,Barcelona
 2026-12-15,Zaragoza,Copa del Rey,Gabriel Jesus,Gabriel Jesus,42,False,False,False,la-liga,2026,Barcelona
 2026-12-15,Zaragoza,Copa del Rey,Karim Adeyemi,Karim Adeyemi,12,False,False,False,la-liga,2026,Barcelona
@@ -16929,6 +16932,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-02,Utrecht {{fbaicon|NED}},Pre-season,Gerard Fernández,Gerard Fernández,28,False,False,False,la-liga,2026,Sevilla
 2026-08-08,Bayer Leverkusen {{fbaicon|GER}},Pre-season,Miguel Sierra (footballer),Miguel Sierra,16,False,False,False,la-liga,2026,Sevilla
 2026-10-02,{{fbaicon|ENG}} Aston Villa,Mid-season,Isaac Romero,Isaac Romero,53,False,False,False,la-liga,2026,Sevilla
+2026-12-19,Racing Santander,La Liga,Robbie Ure,Robbie Ure,14,False,False,False,la-liga,2026,Sevilla
+2026-12-19,Racing Santander,La Liga,Rubén Vargas,Rubén Vargas,34,False,False,False,la-liga,2026,Sevilla
+2026-12-19,Racing Santander,La Liga,Giorgi Kochorashvili,Giorgi Kochorashvili,83,False,False,False,la-liga,2026,Sevilla
+2026-12-19,Racing Santander,La Liga,Marc Scuri Martí,Marc Scuri Martí,90,False,False,False,la-liga,2026,Sevilla
 2026-10-29,Sporting Hortaleza,Copa del Rey,Robbie Ure,Robbie Ure,24,False,False,False,la-liga,2026,Sevilla
 2026-10-29,Sporting Hortaleza,Copa del Rey,Gerard Fernández,Gerard Fernández,40,True,False,False,la-liga,2026,Sevilla
 2026-10-29,Sporting Hortaleza,Copa del Rey,Rubén Vargas,Rubén Vargas,56,False,False,False,la-liga,2026,Sevilla
@@ -16939,7 +16946,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-03,Atlético Paso,Copa del Rey,Robbie Ure,Robbie Ure,86,False,False,False,la-liga,2026,Sevilla
 2026-12-03,Atlético Paso,Copa del Rey,Chidera Ejuke,Chidera Ejuke,56,False,False,False,la-liga,2026,Sevilla
 2026-12-03,Atlético Paso,Copa del Rey,Gerard Fernández,Gerard Fernández,64,True,False,False,la-liga,2026,Sevilla
-2026-12-03,Atlético Paso,Copa del Rey,Tamiou Kpebane,Tamiou Kpebane,90,False,False,False,la-liga,2026,Sevilla
+2026-12-03,Atlético Paso,Copa del Rey,Tamiou Miguel Kpebane,Tamiou Miguel Kpebane,90,False,False,False,la-liga,2026,Sevilla
 2026-12-15,Cartagena,Copa del Rey,Manu Bueno,Manu Bueno,42,False,False,False,la-liga,2026,Sevilla
 2026-08-26,Real Madrid,league,Luka Sučić,Luka Sučić,44,False,False,True,la-liga,2026,Sociedad
 2026-08-29,Espanol,league,Ander Barrenetxea (footballer),Ander Barrenetxea,4,False,False,True,la-liga,2026,Sociedad
