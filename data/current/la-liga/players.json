@@ -344,6 +344,7 @@
      "penalties": 6,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 8
      }
@@ -355,19 +356,9 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 7
-     }
-    },
-    {
-     "player_id": "Giuliano Simeone",
-     "player": "Giuliano Simeone",
-     "goals": 5,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "UEFA Champions League": 0,
-      "league": 5
      }
     },
     {
@@ -377,19 +368,21 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 5
      }
     },
     {
-     "player_id": "Julián Alvarez",
-     "player": "Julián Alvarez",
-     "goals": 4,
+     "player_id": "Giuliano Simeone",
+     "player": "Giuliano Simeone",
+     "goals": 5,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "UEFA Champions League": 2,
-      "league": 2
+      "La Liga": 0,
+      "UEFA Champions League": 0,
+      "league": 5
      }
     },
     {
@@ -399,8 +392,21 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 4,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 0
+     }
+    },
+    {
+     "player_id": "Julián Alvarez",
+     "player": "Julián Alvarez",
+     "goals": 4,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 0,
+      "UEFA Champions League": 2,
+      "league": 2
      }
     },
     {
@@ -410,8 +416,33 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 3
+     }
+    },
+    {
+     "player_id": "Ademola Lookman",
+     "player": "Ademola Lookman",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 0,
+      "UEFA Champions League": 1,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Marcos Llorente",
+     "player": "Marcos Llorente",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "La Liga": 1,
+      "UEFA Champions League": 1,
+      "league": 0
      }
     },
     {
@@ -421,6 +452,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 2
      }
@@ -432,18 +464,8 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 0,
       "UEFA Champions League": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Ademola Lookman",
-     "player": "Ademola Lookman",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "UEFA Champions League": 1,
       "league": 1
      }
     },
@@ -454,6 +476,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -465,18 +488,20 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
     },
     {
-     "player_id": "Marcos Llorente",
-     "player": "Marcos Llorente",
+     "player_id": "Dávid Hancko",
+     "player": "Dávid Hancko",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
-      "UEFA Champions League": 1,
+      "La Liga": 1,
+      "UEFA Champions League": 0,
       "league": 0
      }
     },
@@ -487,6 +512,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -498,6 +524,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -2065,10 +2092,11 @@
     {
      "player_id": "Kylian Mbappé",
      "player": "Kylian Mbappé",
-     "goals": 23,
-     "penalties": 4,
+     "goals": 25,
+     "penalties": 5,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 2,
       "UEFA Champions League": 8,
       "league": 15
      }
@@ -2076,10 +2104,11 @@
     {
      "player_id": "Jude Bellingham",
      "player": "Jude Bellingham",
-     "goals": 8,
+     "goals": 9,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 1,
       "UEFA Champions League": 3,
       "league": 5
      }
@@ -2091,6 +2120,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 5
      }
@@ -2102,6 +2132,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 4
      }
@@ -2113,6 +2144,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 2,
       "league": 3
      }
@@ -2124,6 +2156,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -2135,6 +2168,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 3,
       "league": 1
      }
@@ -2146,6 +2180,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 2
      }
@@ -2157,6 +2192,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -2168,6 +2204,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2179,6 +2216,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -2190,6 +2228,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -2201,6 +2240,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -2212,6 +2252,7 @@
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 0,
+      "La Liga": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
