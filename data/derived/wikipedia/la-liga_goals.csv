@@ -16502,6 +16502,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-06,Betis,league,Álex Grimaldo,Álex Grimaldo,81,True,False,True,la-liga,2026,Ath Madrid
 2026-12-13,Valencia,league,José Manuel Copete,José Manuel Copete,18,False,True,True,la-liga,2026,Ath Madrid
 2026-12-13,Valencia,league,Álex Grimaldo,Álex Grimaldo,34,False,False,True,la-liga,2026,Ath Madrid
+2026-12-20,Celta,league,Marcos Llorente,Marcos Llorente,45+2,False,False,True,la-liga,2026,Ath Madrid
+2026-12-20,Celta,league,Dávid Hancko,Dávid Hancko,84,False,False,True,la-liga,2026,Ath Madrid
 2026-07-29,Getafe,Pre-season and friendlies,Ademola Lookman,Ademola Lookman,5,False,False,False,la-liga,2026,Ath Madrid
 2026-07-29,Getafe,Pre-season and friendlies,Ademola Lookman,Ademola Lookman,35,False,False,False,la-liga,2026,Ath Madrid
 2026-07-29,Getafe,Pre-season and friendlies,Arnau Ortiz,Arnau Ortiz,56,False,False,False,la-liga,2026,Ath Madrid
@@ -16510,8 +16512,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-09,Manchester City,Pre-season and friendlies,"Jorge Domínguez (footballer, born 2009)",Jorge Domínguez,43,False,False,False,la-liga,2026,Ath Madrid
 2026-08-14,Marseille,Pre-season and friendlies,Rodri Mendoza,Rodri Mendoza,39,False,False,False,la-liga,2026,Ath Madrid
 2026-08-14,Marseille,Pre-season and friendlies,Carlos Martín (footballer),Carlos Martín,78,False,False,False,la-liga,2026,Ath Madrid
-2026-12-20,Celta Vigo,La Liga,Marcos Llorente,Marcos Llorente,45+2,False,False,False,la-liga,2026,Ath Madrid
-2026-12-20,Celta Vigo,La Liga,Dávid Hancko,Dávid Hancko,84,False,False,False,la-liga,2026,Ath Madrid
 2026-12-16,Arosa,Copa del Rey,Cristian Romero,Cristian Romero,11,False,False,False,la-liga,2026,Ath Madrid
 2026-12-16,Arosa,Copa del Rey,Arnau Ortiz,Arnau Ortiz,56,False,False,False,la-liga,2026,Ath Madrid
 2026-12-16,Arosa,Copa del Rey,Arnau Ortiz,Arnau Ortiz,60,False,False,False,la-liga,2026,Ath Madrid
@@ -16592,6 +16592,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-12,Malaga,league,Gabriel Jesus,Gabriel Jesus,77,False,False,True,la-liga,2026,Barcelona
 2026-12-12,Malaga,league,Gabriel Jesus,Gabriel Jesus,80,False,False,True,la-liga,2026,Barcelona
 2026-12-12,Malaga,league,Karim Adeyemi,Karim Adeyemi,85,False,False,True,la-liga,2026,Barcelona
+2026-12-19,Sociedad,league,Raphinha,Raphinha,1,False,False,True,la-liga,2026,Barcelona
+2026-12-19,Sociedad,league,Raphinha,Raphinha,5,False,False,True,la-liga,2026,Barcelona
+2026-12-19,Sociedad,league,João Cancelo,João Cancelo,51,False,False,True,la-liga,2026,Barcelona
 2026-07-24,Europa,Pre-season and friendlies,Ibrahim Diarra (footballer),Ibrahim Diarra,13,False,False,False,la-liga,2026,Barcelona
 2026-07-24,Europa,Pre-season and friendlies,Héctor Fort,Héctor Fort,29,False,False,False,la-liga,2026,Barcelona
 2026-07-24,Europa,Pre-season and friendlies,Ebrima Tunkara,Ebrima Tunkara,48,False,False,False,la-liga,2026,Barcelona
@@ -16606,9 +16609,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Basel,Pre-season and friendlies,Jesse Bisiwu,Jesse Bisiwu,90+1,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Hamza Abdelkarim,Hamza Abdelkarim,29,False,False,False,la-liga,2026,Barcelona
 2026-08-19,Al Ahly,Pre-season and friendlies,Raphinha,Raphinha,45,True,False,False,la-liga,2026,Barcelona
-2026-12-19,Real Sociedad,La Liga,Raphinha,Raphinha,1,False,False,False,la-liga,2026,Barcelona
-2026-12-19,Real Sociedad,La Liga,Raphinha,Raphinha,5,False,False,False,la-liga,2026,Barcelona
-2026-12-19,Real Sociedad,La Liga,João Cancelo,João Cancelo,51,False,False,False,la-liga,2026,Barcelona
 2026-12-15,Zaragoza,Copa del Rey,Gabriel Jesus,Gabriel Jesus,7,False,False,False,la-liga,2026,Barcelona
 2026-12-15,Zaragoza,Copa del Rey,Gabriel Jesus,Gabriel Jesus,42,False,False,False,la-liga,2026,Barcelona
 2026-12-15,Zaragoza,Copa del Rey,Karim Adeyemi,Karim Adeyemi,12,False,False,False,la-liga,2026,Barcelona
@@ -16835,6 +16835,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-13,Osasuna,league,Arda Güler,Arda Güler,69,False,False,True,la-liga,2026,Real Madrid
 2026-12-13,Osasuna,league,Vinícius Júnior,Vinícius Júnior,77,False,False,True,la-liga,2026,Real Madrid
 2026-12-13,Osasuna,league,Carlos Espí,Carlos Espí,87,False,False,True,la-liga,2026,Real Madrid
+2026-12-20,La Coruna,league,Kylian Mbappé,Kylian Mbappé,20,True,False,True,la-liga,2026,Real Madrid
+2026-12-20,La Coruna,league,Kylian Mbappé,Kylian Mbappé,65,False,False,True,la-liga,2026,Real Madrid
+2026-12-20,La Coruna,league,Jude Bellingham,Jude Bellingham,78,False,False,True,la-liga,2026,Real Madrid
 2026-07-24,Alcorcón,Pre-season and friendlies,Daniel Yáñez,Daniel Yáñez,81,True,False,False,la-liga,2026,Real Madrid
 2026-07-28,Leganés,Pre-season and friendlies,Federico Valverde,Federico Valverde,21,False,False,False,la-liga,2026,Real Madrid
 2026-07-28,Leganés,Pre-season and friendlies,"Gonzalo García (footballer, born 2004)",Gonzalo García,25,False,False,False,la-liga,2026,Real Madrid
@@ -16848,9 +16851,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Kylian Mbappé,Kylian Mbappé,6,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Dean Huijsen,Dean Huijsen,20,False,False,False,la-liga,2026,Real Madrid
 2026-08-16,Schalke 04 {{fbaicon|GER}},Pre-season and friendlies,Carlos Espí,Carlos Espí,57,False,False,False,la-liga,2026,Real Madrid
-2026-12-20,Deportivo A Coruña,La Liga,Kylian Mbappé,Kylian Mbappé,20,True,False,False,la-liga,2026,Real Madrid
-2026-12-20,Deportivo A Coruña,La Liga,Kylian Mbappé,Kylian Mbappé,65,False,False,False,la-liga,2026,Real Madrid
-2026-12-20,Deportivo A Coruña,La Liga,Jude Bellingham,Jude Bellingham,78,False,False,False,la-liga,2026,Real Madrid
 2026-12-17,Real Ávila,Copa del Rey,Denzel Dumfries,Denzel Dumfries,5,False,False,False,la-liga,2026,Real Madrid
 2026-12-17,Real Ávila,Copa del Rey,Carlos Espí,Carlos Espí,63,False,False,False,la-liga,2026,Real Madrid
 2026-12-17,Real Ávila,Copa del Rey,Vinícius Júnior,Vinícius Júnior,74,False,False,False,la-liga,2026,Real Madrid
@@ -16929,6 +16929,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-07,Malaga,league,"Youssouf Fofana (footballer, born 1999)",Youssouf Fofana,50,False,False,True,la-liga,2026,Sevilla
 2026-12-07,Malaga,league,Gerard Fernández,Gerard Fernández,81,False,False,True,la-liga,2026,Sevilla
 2026-12-07,Malaga,league,Isaac Romero,Isaac Romero,85,False,False,True,la-liga,2026,Sevilla
+2026-12-19,Santander,league,Robbie Ure,Robbie Ure,14,False,False,True,la-liga,2026,Sevilla
+2026-12-19,Santander,league,Rubén Vargas,Rubén Vargas,34,False,False,True,la-liga,2026,Sevilla
+2026-12-19,Santander,league,Giorgi Kochorashvili,Giorgi Kochorashvili,83,False,False,True,la-liga,2026,Sevilla
+2026-12-19,Santander,league,Marc Scuri Martí,Marc Scuri Martí,90,False,False,True,la-liga,2026,Sevilla
 2026-07-11,{{fbaicon|ESP}} Juventud Torremolinos,Pre-season,Miguel Sierra (footballer),Miguel Sierra,52,True,False,False,la-liga,2026,Sevilla
 2026-07-26,{{fbaicon|ESP}} Ceuta,Pre-season,Gerard Fernández,Gerard Fernández,66,False,False,False,la-liga,2026,Sevilla
 2026-07-26,{{fbaicon|ESP}} Ceuta,Pre-season,Miguel Sierra (footballer),Miguel Sierra,78,False,False,False,la-liga,2026,Sevilla
@@ -16937,10 +16941,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-02,Utrecht {{fbaicon|NED}},Pre-season,Gerard Fernández,Gerard Fernández,28,False,False,False,la-liga,2026,Sevilla
 2026-08-08,Bayer Leverkusen {{fbaicon|GER}},Pre-season,Miguel Sierra (footballer),Miguel Sierra,16,False,False,False,la-liga,2026,Sevilla
 2026-10-02,{{fbaicon|ENG}} Aston Villa,Mid-season,Isaac Romero,Isaac Romero,53,False,False,False,la-liga,2026,Sevilla
-2026-12-19,Racing Santander,La Liga,Robbie Ure,Robbie Ure,14,False,False,False,la-liga,2026,Sevilla
-2026-12-19,Racing Santander,La Liga,Rubén Vargas,Rubén Vargas,34,False,False,False,la-liga,2026,Sevilla
-2026-12-19,Racing Santander,La Liga,Giorgi Kochorashvili,Giorgi Kochorashvili,83,False,False,False,la-liga,2026,Sevilla
-2026-12-19,Racing Santander,La Liga,Marc Scuri Martí,Marc Scuri Martí,90,False,False,False,la-liga,2026,Sevilla
 2026-10-29,Sporting Hortaleza,Copa del Rey,Robbie Ure,Robbie Ure,24,False,False,False,la-liga,2026,Sevilla
 2026-10-29,Sporting Hortaleza,Copa del Rey,Gerard Fernández,Gerard Fernández,40,True,False,False,la-liga,2026,Sevilla
 2026-10-29,Sporting Hortaleza,Copa del Rey,Rubén Vargas,Rubén Vargas,56,False,False,False,la-liga,2026,Sevilla
