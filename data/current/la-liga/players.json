@@ -174,7 +174,7 @@
   "Ath Bilbao": {
    "page": "2026–27 Athletic Bilbao season",
    "matches_checked": 17,
-   "matches_complete": 15,
+   "matches_complete": 16,
    "all_competitions": [
     {
      "player_id": "Álex Berenguer",
@@ -184,6 +184,26 @@
      "by_competition": {
       "La Liga": 1,
       "league": 5
+     }
+    },
+    {
+     "player_id": "Nico Williams",
+     "player": "Nico Williams",
+     "goals": 4,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 0,
+      "league": 4
+     }
+    },
+    {
+     "player_id": "Robert Navarro (footballer)",
+     "player": "Robert Navarro",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 0,
+      "league": 3
      }
     },
     {
@@ -197,38 +217,8 @@
      }
     },
     {
-     "player_id": "Nico Williams",
-     "player": "Nico Williams",
-     "goals": 3,
-     "penalties": 0,
-     "by_competition": {
-      "La Liga": 0,
-      "league": 3
-     }
-    },
-    {
-     "player_id": "Aymeric Laporte",
-     "player": "Aymeric Laporte",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "La Liga": 1,
-      "league": 1
-     }
-    },
-    {
      "player_id": "Aitor Paredes",
      "player": "Aitor Paredes",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "La Liga": 0,
-      "league": 2
-     }
-    },
-    {
-     "player_id": "Robert Navarro (footballer)",
-     "player": "Robert Navarro",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
@@ -244,6 +234,16 @@
      "by_competition": {
       "La Liga": 0,
       "league": 2
+     }
+    },
+    {
+     "player_id": "Aymeric Laporte",
+     "player": "Aymeric Laporte",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "La Liga": 1,
+      "league": 1
      }
     },
     {
@@ -328,9 +328,11 @@
     38,
     44,
     51,
-    85
+    85,
+    49,
+    66
    ],
-   "status": "Wikipedia scorers add up for 15 of 17 league matches, so player forecasts are withheld until the page is complete."
+   "status": "Wikipedia scorers add up for 16 of 17 league matches, so player forecasts are withheld until the page is complete."
   },
   "Ath Madrid": {
    "page": "2026–27 Atlético Madrid season",
@@ -1060,7 +1062,7 @@
   "Betis": {
    "page": "2026–27 Real Betis season",
    "matches_checked": 17,
-   "matches_complete": 15,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Abde Ezzalzouli",
@@ -1085,14 +1087,25 @@
      }
     },
     {
+     "player_id": "Rodrigo Riquelme (footballer, born 2000)",
+     "player": "Rodrigo Riquelme",
+     "goals": 6,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 3,
+      "UEFA Champions League": 0,
+      "league": 3
+     }
+    },
+    {
      "player_id": "Isco",
      "player": "Isco",
-     "goals": 5,
+     "goals": 6,
      "penalties": 2,
      "by_competition": {
       "Copa del Rey": 0,
       "UEFA Champions League": 2,
-      "league": 3
+      "league": 4
      }
     },
     {
@@ -1107,14 +1120,14 @@
      }
     },
     {
-     "player_id": "Rodrigo Riquelme (footballer, born 2000)",
-     "player": "Rodrigo Riquelme",
-     "goals": 4,
+     "player_id": "Nelson Deossa",
+     "player": "Nelson Deossa",
+     "goals": 3,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
       "UEFA Champions League": 0,
-      "league": 3
+      "league": 2
      }
     },
     {
@@ -1129,12 +1142,45 @@
      }
     },
     {
-     "player_id": "Nelson Deossa",
-     "player": "Nelson Deossa",
+     "player_id": "Aitor Ruibal",
+     "player": "Aitor Ruibal",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
       "Copa del Rey": 1,
+      "UEFA Champions League": 1,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Iker Losada",
+     "player": "Iker Losada",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 1,
+      "UEFA Champions League": 0,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Antony (footballer, born 2000)",
+     "player": "Antony",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
+      "UEFA Champions League": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Natan (footballer, born 2001)",
+     "player": "Natan",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -1162,28 +1208,6 @@
      }
     },
     {
-     "player_id": "Aitor Ruibal",
-     "player": "Aitor Ruibal",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "UEFA Champions League": 1,
-      "league": 0
-     }
-    },
-    {
-     "player_id": "Antony (footballer, born 2000)",
-     "player": "Antony",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "Copa del Rey": 0,
-      "UEFA Champions League": 0,
-      "league": 1
-     }
-    },
-    {
      "player_id": "Pablo Fornals",
      "player": "Pablo Fornals",
      "goals": 1,
@@ -1195,14 +1219,14 @@
      }
     },
     {
-     "player_id": "Natan (footballer, born 2001)",
-     "player": "Natan",
+     "player_id": "Rodrigo Marina",
+     "player": "Rodrigo Marina",
      "goals": 1,
      "penalties": 0,
      "by_competition": {
-      "Copa del Rey": 0,
+      "Copa del Rey": 1,
       "UEFA Champions League": 0,
-      "league": 1
+      "league": 0
      }
     },
     {
@@ -1225,6 +1249,17 @@
       "Copa del Rey": 0,
       "UEFA Champions League": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Álvaro Fidalgo",
+     "player": "Álvaro Fidalgo",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "Copa del Rey": 1,
+      "UEFA Champions League": 0,
+      "league": 0
      }
     }
    ],
@@ -1254,9 +1289,131 @@
     90,
     51,
     55,
-    86
+    86,
+    66,
+    10
    ],
-   "status": "Wikipedia scorers add up for 15 of 17 league matches, so player forecasts are withheld until the page is complete."
+   "status": "ok",
+   "forecasts": [
+    {
+     "player_id": "Abde Ezzalzouli",
+     "player": "Abde Ezzalzouli",
+     "goals": 5,
+     "previous_share": null,
+     "projected": 8.2464,
+     "low": 5.0,
+     "high": 12.0
+    },
+    {
+     "player_id": "Isco",
+     "player": "Isco",
+     "goals": 4,
+     "previous_share": null,
+     "projected": 6.5971,
+     "low": 4.0,
+     "high": 10.0
+    },
+    {
+     "player_id": "Cucho Hernández",
+     "player": "Cucho Hernández",
+     "goals": 3,
+     "previous_share": null,
+     "projected": 4.9478,
+     "low": 3.0,
+     "high": 8.0
+    },
+    {
+     "player_id": "Rodrigo Riquelme (footballer, born 2000)",
+     "player": "Rodrigo Riquelme",
+     "goals": 3,
+     "previous_share": null,
+     "projected": 4.9478,
+     "low": 3.0,
+     "high": 8.0
+    },
+    {
+     "player_id": "Marc Bartra",
+     "player": "Marc Bartra",
+     "goals": 3,
+     "previous_share": null,
+     "projected": 4.9478,
+     "low": 3.0,
+     "high": 8.0
+    },
+    {
+     "player_id": "Troy Parrott",
+     "player": "Troy Parrott",
+     "goals": 2,
+     "previous_share": null,
+     "projected": 3.2986,
+     "low": 2.0,
+     "high": 5.0
+    },
+    {
+     "player_id": "Nelson Deossa",
+     "player": "Nelson Deossa",
+     "goals": 2,
+     "previous_share": null,
+     "projected": 3.2986,
+     "low": 2.0,
+     "high": 5.0
+    },
+    {
+     "player_id": "José Antonio Morante (footballer, born 2007)",
+     "player": "José Antonio Morante",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6493,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Antony (footballer, born 2000)",
+     "player": "Antony",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6493,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Pablo Fornals",
+     "player": "Pablo Fornals",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6493,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Natan (footballer, born 2001)",
+     "player": "Natan",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6493,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Pablo García (footballer, born 2006)",
+     "player": "Pablo García",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6493,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Valentín Gómez",
+     "player": "Valentín Gómez",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.6493,
+     "low": 1.0,
+     "high": 3.0
+    }
+   ],
+   "unassigned_remaining": 16.232
   },
   "Celta": {
    "page": "2026–27 RC Celta de Vigo season",

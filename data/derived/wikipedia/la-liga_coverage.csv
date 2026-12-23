@@ -9532,7 +9532,7 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-11-28,Malaga,Away,4,True,True,la-liga,2026,Ath Bilbao
 2026-12-06,Real Madrid,Home,1,True,True,la-liga,2026,Ath Bilbao
 2026-12-13,La Coruna,Away,1,True,True,la-liga,2026,Ath Bilbao
-2026-12-21,Betis,Home,2,False,False,la-liga,2026,Ath Bilbao
+2026-12-21,Betis,Home,2,True,True,la-liga,2026,Ath Bilbao
 2026-08-19,Malaga,Home,2,True,True,la-liga,2026,Ath Madrid
 2026-08-23,Villarreal,Home,2,True,True,la-liga,2026,Ath Madrid
 2026-08-29,Sevilla,Away,3,True,True,la-liga,2026,Ath Madrid
@@ -9584,8 +9584,8 @@ date,opponent,venue,goals,found,complete,league,season,club
 2026-11-21,Sevilla,Away,1,True,True,la-liga,2026,Betis
 2026-11-28,Vallecano,Home,0,True,True,la-liga,2026,Betis
 2026-12-06,Ath Madrid,Away,6,True,True,la-liga,2026,Betis
-2026-12-12,Santander,Home,1,False,False,la-liga,2026,Betis
-2026-12-21,Ath Bilbao,Away,1,False,False,la-liga,2026,Betis
+2026-12-12,Santander,Home,1,True,True,la-liga,2026,Betis
+2026-12-21,Ath Bilbao,Away,1,True,True,la-liga,2026,Betis
 2026-08-22,Valencia,Away,0,True,True,la-liga,2026,Celta
 2026-08-27,Osasuna,Home,1,True,True,la-liga,2026,Celta
 2026-08-30,Ath Bilbao,Home,0,True,True,la-liga,2026,Celta

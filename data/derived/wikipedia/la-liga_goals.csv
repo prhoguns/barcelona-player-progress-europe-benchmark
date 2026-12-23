@@ -16460,6 +16460,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-28,Malaga,league,Hugo Rincón,Hugo Rincón,44,False,False,True,la-liga,2026,Ath Bilbao
 2026-12-06,Real Madrid,league,Aymeric Laporte,Aymeric Laporte,51,False,False,True,la-liga,2026,Ath Bilbao
 2026-12-13,La Coruna,league,Diego Villares,Diego Villares,85,False,False,True,la-liga,2026,Ath Bilbao
+2026-12-21,Betis,league,Robert Navarro (footballer),Robert Navarro,49,False,False,True,la-liga,2026,Ath Bilbao
+2026-12-21,Betis,league,Nico Williams,Nico Williams,66,False,False,True,la-liga,2026,Ath Bilbao
 2026-12-09,Rayo Vallecano,La Liga,Beñat Gerenabarrena,Beñat Gerenabarrena,37,False,False,False,la-liga,2026,Ath Bilbao
 2026-12-09,Rayo Vallecano,La Liga,Oihan Sancet,Oihan Sancet,45+2,False,False,False,la-liga,2026,Ath Bilbao
 2026-12-09,Rayo Vallecano,La Liga,Iñigo Ruiz de Galarreta,Iñigo Ruiz de Galarreta,64,False,False,False,la-liga,2026,Ath Bilbao
@@ -16659,9 +16661,17 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-06,Ath Madrid,league,Cucho Hernández,Cucho Hernández,51,False,False,True,la-liga,2026,Betis
 2026-12-06,Ath Madrid,league,Nelson Deossa,Nelson Deossa,55,False,False,True,la-liga,2026,Betis
 2026-12-06,Ath Madrid,league,Troy Parrott,Troy Parrott,86,False,False,True,la-liga,2026,Betis
+2026-12-12,Santander,league,Isco,Isco,66,False,False,True,la-liga,2026,Betis
+2026-12-21,Ath Bilbao,league,Nelson Deossa,Nelson Deossa,10,False,False,True,la-liga,2026,Betis
+2026-11-12,Navalcarnero,Copa del Rey,"Rodrigo Riquelme (footballer, born 2000)",Rodrigo Riquelme,5,False,False,False,la-liga,2026,Betis
+2026-11-12,Navalcarnero,Copa del Rey,"Rodrigo Riquelme (footballer, born 2000)",Rodrigo Riquelme,96,False,False,False,la-liga,2026,Betis
+2026-11-12,Navalcarnero,Copa del Rey,Rodrigo Marina,Rodrigo Marina,90+2,False,False,False,la-liga,2026,Betis
 2026-12-01,Extremadura,Copa del Rey,"Rodrigo Riquelme (footballer, born 2000)",Rodrigo Riquelme,14,False,False,False,la-liga,2026,Betis
 2026-12-01,Extremadura,Copa del Rey,Junior Firpo,Junior Firpo,78,False,False,False,la-liga,2026,Betis
 2026-12-01,Extremadura,Copa del Rey,Nelson Deossa,Nelson Deossa,87,False,False,False,la-liga,2026,Betis
+2026-12-15,Zamora,Copa del Rey,Álvaro Fidalgo,Álvaro Fidalgo,33,False,False,False,la-liga,2026,Betis
+2026-12-15,Zamora,Copa del Rey,Aitor Ruibal,Aitor Ruibal,69,False,False,False,la-liga,2026,Betis
+2026-12-15,Zamora,Copa del Rey,Iker Losada,Iker Losada,86,False,False,False,la-liga,2026,Betis
 2026-09-08,Lille {{fbaicon|FRA}},UEFA Champions League,Marc Bartra,Marc Bartra,33,False,False,False,la-liga,2026,Betis
 2026-09-08,Lille {{fbaicon|FRA}},UEFA Champions League,Marc Bartra,Marc Bartra,49,False,False,False,la-liga,2026,Betis
 2026-09-08,Lille {{fbaicon|FRA}},UEFA Champions League,Troy Parrott,Troy Parrott,53,False,False,False,la-liga,2026,Betis
