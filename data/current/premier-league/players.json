@@ -14,6 +14,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 1,
+      "Premier League": 0,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -21,11 +22,12 @@
     {
      "player_id": "Kai Havertz",
      "player": "Kai Havertz",
-     "goals": 7,
+     "goals": 8,
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 1,
+      "Premier League": 1,
       "UEFA Champions League": 0,
       "league": 6
      }
@@ -38,6 +40,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -50,6 +53,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 2,
       "league": 2
      }
@@ -62,6 +66,7 @@
      "by_competition": {
       "EFL Cup": 1,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 2
      }
@@ -74,6 +79,7 @@
      "by_competition": {
       "EFL Cup": 1,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 3,
       "league": 0
      }
@@ -86,6 +92,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 3
      }
@@ -98,6 +105,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 2
      }
@@ -110,6 +118,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 1,
+      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -122,6 +131,7 @@
      "by_competition": {
       "EFL Cup": 2,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -134,6 +144,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -146,6 +157,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -158,6 +170,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -170,6 +183,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -182,6 +196,7 @@
      "by_competition": {
       "EFL Cup": 1,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -194,6 +209,7 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
+      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -1507,12 +1523,24 @@
    "matches_complete": 16,
    "all_competitions": [
     {
+     "player_id": "João Pedro (footballer, born 2001)",
+     "player": "João Pedro",
+     "goals": 8,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "Premier League": 3,
+      "league": 5
+     }
+    },
+    {
      "player_id": "Morgan Rogers",
      "player": "Morgan Rogers",
      "goals": 7,
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 6
      }
     },
@@ -1523,17 +1551,8 @@
      "penalties": 2,
      "by_competition": {
       "EFL Cup": 2,
+      "Premier League": 0,
       "league": 4
-     }
-    },
-    {
-     "player_id": "João Pedro (footballer, born 2001)",
-     "player": "João Pedro",
-     "goals": 5,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "league": 5
      }
     },
     {
@@ -1543,6 +1562,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 4
      }
     },
@@ -1553,6 +1573,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 3
      }
     },
@@ -1563,6 +1584,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 3,
+      "Premier League": 0,
       "league": 0
      }
     },
@@ -1573,6 +1595,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 2
      }
     },
@@ -1583,6 +1606,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 2
      }
     },
@@ -1593,6 +1617,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 2
      }
     },
@@ -1603,6 +1628,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -1613,6 +1639,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -1623,6 +1650,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 0
      }
     }
@@ -1766,6 +1794,7 @@
      "penalties": 2,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 4
      }
     },
@@ -1776,6 +1805,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 2
      }
     },
@@ -1786,6 +1816,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 3
      }
     },
@@ -1796,7 +1827,19 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 2
+     }
+    },
+    {
+     "player_id": "Ephron Mason-Clark",
+     "player": "Ephron Mason-Clark",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "Premier League": 1,
+      "league": 0
      }
     },
     {
@@ -1806,16 +1849,7 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 2,
-      "league": 0
-     }
-    },
-    {
-     "player_id": "Ephron Mason-Clark",
-     "player": "Ephron Mason-Clark",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 1,
+      "Premier League": 0,
       "league": 0
      }
     },
@@ -1826,6 +1860,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -1836,6 +1871,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -1846,6 +1882,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -1856,6 +1893,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -1866,6 +1904,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     }
@@ -1980,25 +2019,27 @@
    "matches_complete": 16,
    "all_competitions": [
     {
-     "player_id": "Jørgen Strand Larsen",
-     "player": "Jørgen Strand Larsen",
-     "goals": 7,
-     "penalties": 1,
-     "by_competition": {
-      "EFL Cup": 2,
-      "UEFA Europa League": 2,
-      "league": 3
-     }
-    },
-    {
      "player_id": "Jean-Philippe Mateta",
      "player": "Jean-Philippe Mateta",
      "goals": 7,
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "UEFA Europa League": 2,
       "league": 5
+     }
+    },
+    {
+     "player_id": "Jørgen Strand Larsen",
+     "player": "Jørgen Strand Larsen",
+     "goals": 7,
+     "penalties": 1,
+     "by_competition": {
+      "EFL Cup": 2,
+      "Premier League": 0,
+      "UEFA Europa League": 2,
+      "league": 3
      }
     },
     {
@@ -2008,6 +2049,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "UEFA Europa League": 3,
       "league": 3
      }
@@ -2019,6 +2061,7 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "UEFA Europa League": 2,
       "league": 1
      }
@@ -2030,6 +2073,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "UEFA Europa League": 2,
       "league": 1
      }
@@ -2041,6 +2085,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 2
      }
@@ -2052,8 +2097,21 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 2
+     }
+    },
+    {
+     "player_id": "Ben Chilwell",
+     "player": "Ben Chilwell",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "Premier League": 0,
+      "UEFA Europa League": 0,
+      "league": 1
      }
     },
     {
@@ -2063,7 +2121,32 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "UEFA Europa League": 1,
+      "league": 0
+     }
+    },
+    {
+     "player_id": "Anan Khalaili",
+     "player": "Anan Khalaili",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "Premier League": 0,
+      "UEFA Europa League": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Axel Disasi",
+     "player": "Axel Disasi",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 0,
+      "Premier League": 1,
+      "UEFA Europa League": 0,
       "league": 0
      }
     },
@@ -2074,28 +2157,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "UEFA Europa League": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Anan Khalaili",
-     "player": "Anan Khalaili",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "UEFA Europa League": 0,
-      "league": 1
-     }
-    },
-    {
-     "player_id": "Ben Chilwell",
-     "player": "Ben Chilwell",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
+      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2107,6 +2169,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "UEFA Europa League": 1,
       "league": 0
      }
@@ -2118,6 +2181,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2129,6 +2193,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 0
      }
