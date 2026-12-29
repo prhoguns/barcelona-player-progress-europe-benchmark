@@ -3,8 +3,8 @@
  "clubs": {
   "Arsenal": {
    "page": "2026–27 Arsenal F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Martin Ødegaard",
@@ -14,7 +14,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 1,
-      "Premier League": 0,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -27,9 +26,8 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 1,
-      "Premier League": 1,
       "UEFA Champions League": 0,
-      "league": 6
+      "league": 7
      }
     },
     {
@@ -40,7 +38,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -53,7 +50,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 2,
       "league": 2
      }
@@ -66,7 +62,6 @@
      "by_competition": {
       "EFL Cup": 1,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 2
      }
@@ -79,7 +74,6 @@
      "by_competition": {
       "EFL Cup": 1,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 3,
       "league": 0
      }
@@ -92,7 +86,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 3
      }
@@ -105,7 +98,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 2
      }
@@ -118,7 +110,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -131,7 +122,6 @@
      "by_competition": {
       "EFL Cup": 2,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -144,7 +134,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -157,7 +146,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -170,7 +158,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -183,7 +170,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -196,7 +182,6 @@
      "by_competition": {
       "EFL Cup": 1,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -209,7 +194,6 @@
      "by_competition": {
       "EFL Cup": 0,
       "FA Community Shield": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -243,43 +227,44 @@
     56,
     7,
     32,
-    49
+    49,
+    71
    ],
    "status": "ok",
    "forecasts": [
     {
      "player_id": "Kai Havertz",
      "player": "Kai Havertz",
-     "goals": 6,
+     "goals": 7,
      "previous_share": 0.0282,
-     "projected": 10.5558,
-     "low": 6.0,
-     "high": 16.0
+     "projected": 11.9112,
+     "low": 7.0,
+     "high": 18.0
     },
     {
      "player_id": "Martin Ødegaard",
      "player": "Martin Ødegaard",
      "goals": 5,
      "previous_share": 0.0141,
-     "projected": 8.6904,
+     "projected": 8.4443,
      "low": 5.0,
-     "high": 14.0
+     "high": 13.0
     },
     {
      "player_id": "Bukayo Saka",
      "player": "Bukayo Saka",
      "goals": 3,
      "previous_share": 0.0986,
-     "projected": 6.2328,
+     "projected": 6.0173,
      "low": 3.0,
-     "high": 11.0
+     "high": 10.0
     },
     {
      "player_id": "Bruno Guimarães",
      "player": "Bruno Guimarães",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.1187,
+     "projected": 4.9775,
      "low": 3.0,
      "high": 8.0
     },
@@ -288,7 +273,7 @@
      "player": "Eberechi Eze",
      "goals": 2,
      "previous_share": 0.0986,
-     "projected": 4.5266,
+     "projected": 4.3581,
      "low": 2.0,
      "high": 8.0
     },
@@ -297,25 +282,25 @@
      "player": "Noni Madueke",
      "goals": 2,
      "previous_share": 0.0423,
-     "projected": 3.89,
+     "projected": 3.7639,
      "low": 2.0,
-     "high": 7.0
+     "high": 6.0
     },
     {
      "player_id": "Gabriel Magalhães",
      "player": "Gabriel Magalhães",
      "goals": 2,
      "previous_share": 0.0423,
-     "projected": 3.89,
+     "projected": 3.7639,
      "low": 2.0,
-     "high": 7.0
+     "high": 6.0
     },
     {
      "player_id": "Jurriën Timber",
      "player": "Jurriën Timber",
      "goals": 1,
      "previous_share": 0.0423,
-     "projected": 2.1837,
+     "projected": 2.1048,
      "low": 1.0,
      "high": 4.0
     },
@@ -324,7 +309,7 @@
      "player": "Riccardo Calafiori",
      "goals": 1,
      "previous_share": 0.0141,
-     "projected": 1.8654,
+     "projected": 1.8077,
      "low": 1.0,
      "high": 3.0
     },
@@ -333,7 +318,7 @@
      "player": "Piero Hincapié",
      "goals": 1,
      "previous_share": 0.0141,
-     "projected": 1.8654,
+     "projected": 1.8077,
      "low": 1.0,
      "high": 3.0
     },
@@ -342,7 +327,7 @@
      "player": "Christos Tzolis",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7062,
+     "projected": 1.6592,
      "low": 1.0,
      "high": 3.0
     },
@@ -351,17 +336,17 @@
      "player": "Ezri Konsa",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7062,
+     "projected": 1.6592,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 18.1436
+   "unassigned_remaining": 16.9339
   },
   "Aston Villa": {
    "page": "2026–27 Aston Villa F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Nicolas Jackson",
@@ -370,10 +355,9 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Champions League": 3,
       "UEFA Super Cup": 0,
-      "league": 9
+      "league": 10
      }
     },
     {
@@ -383,7 +367,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "UEFA Super Cup": 0,
       "league": 8
@@ -396,7 +379,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "UEFA Super Cup": 0,
       "league": 3
@@ -409,7 +391,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 3,
       "UEFA Super Cup": 0,
       "league": 0
@@ -422,7 +403,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "UEFA Super Cup": 1,
       "league": 2
@@ -435,7 +415,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 2,
       "UEFA Super Cup": 0,
       "league": 1
@@ -448,7 +427,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "UEFA Super Cup": 0,
       "league": 2
@@ -461,7 +439,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "UEFA Super Cup": 0,
       "league": 0
@@ -474,7 +451,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "UEFA Super Cup": 0,
       "league": 2
@@ -487,7 +463,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "UEFA Super Cup": 0,
       "league": 1
@@ -500,7 +475,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "UEFA Super Cup": 0,
       "league": 1
@@ -536,34 +510,35 @@
     78,
     80,
     9,
-    37
+    37,
+    16
    ],
    "status": "ok",
    "forecasts": [
     {
      "player_id": "Nicolas Jackson",
      "player": "Nicolas Jackson",
-     "goals": 9,
+     "goals": 10,
      "previous_share": null,
-     "projected": 14.2706,
-     "low": 9.0,
-     "high": 21.0
+     "projected": 15.3694,
+     "low": 10.0,
+     "high": 22.0
     },
     {
      "player_id": "Alysson (footballer, born 2006)",
      "player": "Alysson",
      "goals": 8,
      "previous_share": null,
-     "projected": 12.685,
+     "projected": 12.2955,
      "low": 8.0,
-     "high": 19.0
+     "high": 18.0
     },
     {
      "player_id": "Johan Manzambi",
      "player": "Johan Manzambi",
      "goals": 3,
      "previous_share": null,
-     "projected": 4.7569,
+     "projected": 4.6108,
      "low": 3.0,
      "high": 7.0
     },
@@ -572,7 +547,7 @@
      "player": "John McGinn",
      "goals": 2,
      "previous_share": 0.0893,
-     "projected": 4.0078,
+     "projected": 3.8409,
      "low": 2.0,
      "high": 7.0
     },
@@ -581,7 +556,7 @@
      "player": "Brian Madjo",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.1712,
+     "projected": 3.0739,
      "low": 2.0,
      "high": 5.0
     },
@@ -590,7 +565,7 @@
      "player": "João Gomes",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.1712,
+     "projected": 3.0739,
      "low": 2.0,
      "high": 5.0
     },
@@ -599,7 +574,7 @@
      "player": "Emiliano Buendía",
      "goals": 1,
      "previous_share": 0.1071,
-     "projected": 2.5895,
+     "projected": 2.4574,
      "low": 1.0,
      "high": 5.0
     },
@@ -608,7 +583,7 @@
      "player": "Ibrahim Mbaye",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5856,
+     "projected": 1.5369,
      "low": 1.0,
      "high": 3.0
     },
@@ -617,17 +592,17 @@
      "player": "Leon Goretzka",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5856,
+     "projected": 1.5369,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 16.8993
+   "unassigned_remaining": 16.0314
   },
   "Bournemouth": {
    "page": "2026–27 AFC Bournemouth season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Evanilson (footballer, born 1999)",
@@ -813,16 +788,16 @@
      "player": "Marcus Tavernier",
      "goals": 6,
      "previous_share": 0.1207,
-     "projected": 10.6507,
+     "projected": 10.3798,
      "low": 6.0,
-     "high": 17.0
+     "high": 16.0
     },
     {
      "player_id": "Evanilson (footballer, born 1999)",
      "player": "Evanilson",
      "goals": 6,
      "previous_share": 0.1034,
-     "projected": 10.4889,
+     "projected": 10.2274,
      "low": 6.0,
      "high": 16.0
     },
@@ -831,7 +806,7 @@
      "player": "Justin Kluivert",
      "goals": 3,
      "previous_share": 0.0345,
-     "projected": 5.0827,
+     "projected": 4.9614,
      "low": 3.0,
      "high": 8.0
     },
@@ -840,16 +815,16 @@
      "player": "Rayan",
      "goals": 1,
      "previous_share": 0.0862,
-     "projected": 2.3952,
+     "projected": 2.3139,
      "low": 1.0,
-     "high": 5.0
+     "high": 4.0
     },
     {
      "player_id": "Alex Scott (footballer, born 2003)",
      "player": "Alex Scott",
      "goals": 1,
      "previous_share": 0.0517,
-     "projected": 2.0717,
+     "projected": 2.0093,
      "low": 1.0,
      "high": 4.0
     },
@@ -858,7 +833,7 @@
      "player": "Amine Adli",
      "goals": 1,
      "previous_share": 0.0517,
-     "projected": 2.0717,
+     "projected": 2.0093,
      "low": 1.0,
      "high": 4.0
     },
@@ -867,7 +842,7 @@
      "player": "António Silva",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5864,
+     "projected": 1.5522,
      "low": 1.0,
      "high": 3.0
     },
@@ -876,17 +851,17 @@
      "player": "James Hill",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5864,
+     "projected": 1.5522,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 15.7315
+   "unassigned_remaining": 14.8151
   },
   "Brentford": {
    "page": "2026–27 Brentford F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Callum Wilson",
@@ -1062,29 +1037,29 @@
    "status": "ok",
    "forecasts": [
     {
-     "player_id": "Igor Thiago",
-     "player": "Igor Thiago",
-     "goals": 3,
-     "previous_share": 0.4,
-     "projected": 8.3851,
-     "low": 3.0,
-     "high": 15.0
-    },
-    {
      "player_id": "Keane Lewis-Potter",
      "player": "Keane Lewis-Potter",
      "goals": 5,
      "previous_share": 0.0545,
-     "projected": 8.3644,
+     "projected": 8.1412,
      "low": 5.0,
-     "high": 13.0
+     "high": 12.0
+    },
+    {
+     "player_id": "Igor Thiago",
+     "player": "Igor Thiago",
+     "goals": 3,
+     "previous_share": 0.4,
+     "projected": 8.0279,
+     "low": 3.0,
+     "high": 14.0
     },
     {
      "player_id": "Kevin Schade",
      "player": "Kevin Schade",
      "goals": 4,
      "previous_share": 0.1455,
-     "projected": 7.6248,
+     "projected": 7.3843,
      "low": 4.0,
      "high": 12.0
     },
@@ -1093,25 +1068,25 @@
      "player": "Dango Ouattara",
      "goals": 3,
      "previous_share": 0.1273,
-     "projected": 5.8852,
+     "projected": 5.6939,
      "low": 3.0,
-     "high": 10.0
+     "high": 9.0
     },
     {
      "player_id": "Vitaly Janelt",
      "player": "Vitaly Janelt",
      "goals": 3,
      "previous_share": 0.0182,
-     "projected": 4.8853,
+     "projected": 4.7603,
      "low": 3.0,
-     "high": 8.0
+     "high": 7.0
     },
     {
      "player_id": "Fábio Carvalho (footballer, born 2002)",
      "player": "Fábio Carvalho",
      "goals": 2,
      "previous_share": 0.0182,
-     "projected": 3.3124,
+     "projected": 3.2254,
      "low": 2.0,
      "high": 5.0
     },
@@ -1120,7 +1095,7 @@
      "player": "Callum Wilson",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.1458,
+     "projected": 3.0698,
      "low": 2.0,
      "high": 5.0
     },
@@ -1129,7 +1104,7 @@
      "player": "Jaidon Anthony",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.1458,
+     "projected": 3.0698,
      "low": 2.0,
      "high": 5.0
     },
@@ -1138,7 +1113,7 @@
      "player": "Kristoffer Ajer",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.1458,
+     "projected": 3.0698,
      "low": 2.0,
      "high": 5.0
     },
@@ -1147,7 +1122,7 @@
      "player": "Michael Kayode",
      "goals": 1,
      "previous_share": 0.0182,
-     "projected": 1.7395,
+     "projected": 1.6905,
      "low": 1.0,
      "high": 3.0
     },
@@ -1156,17 +1131,17 @@
      "player": "Yehor Yarmolyuk",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5729,
+     "projected": 1.5349,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 11.7389
+   "unassigned_remaining": 10.9602
   },
   "Brighton": {
    "page": "2026–27 Brighton & Hove Albion F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Charalampos Kostoulas",
@@ -1175,9 +1150,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 1,
       "UEFA Conference League": 3,
-      "league": 4
+      "league": 5
      }
     },
     {
@@ -1187,7 +1161,6 @@
      "penalties": 2,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Conference League": 0,
       "league": 6
      }
@@ -1199,9 +1172,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 2,
       "UEFA Conference League": 1,
-      "league": 3
+      "league": 5
      }
     },
     {
@@ -1211,7 +1183,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Conference League": 2,
       "league": 2
      }
@@ -1223,9 +1194,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Conference League": 1,
-      "league": 3
+      "league": 4
      }
     },
     {
@@ -1235,7 +1205,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Conference League": 1,
       "league": 2
      }
@@ -1247,7 +1216,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 0,
       "league": 4
      }
@@ -1259,7 +1227,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 3,
       "league": 0
      }
@@ -1271,7 +1238,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Conference League": 2,
       "league": 0
      }
@@ -1283,7 +1249,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 0,
       "league": 1
      }
@@ -1295,7 +1260,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 0,
       "league": 1
      }
@@ -1307,7 +1271,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 0,
       "league": 1
      }
@@ -1319,7 +1282,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 0,
       "league": 1
      }
@@ -1331,7 +1293,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 1,
       "league": 0
      }
@@ -1343,7 +1304,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 1,
       "league": 0
      }
@@ -1355,7 +1315,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 1,
       "league": 0
      }
@@ -1367,7 +1326,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Conference League": 0,
       "league": 1
      }
@@ -1402,7 +1360,11 @@
     36,
     59,
     68,
-    82
+    82,
+    6,
+    50,
+    57,
+    90
    ],
    "status": "ok",
    "forecasts": [
@@ -1411,61 +1373,61 @@
      "player": "Pascal Groß",
      "goals": 6,
      "previous_share": 0.0192,
-     "projected": 9.5383,
+     "projected": 9.2553,
      "low": 6.0,
      "high": 14.0
+    },
+    {
+     "player_id": "Jack Hinshelwood",
+     "player": "Jack Hinshelwood",
+     "goals": 5,
+     "previous_share": 0.0769,
+     "projected": 8.2156,
+     "low": 5.0,
+     "high": 13.0
+    },
+    {
+     "player_id": "Charalampos Kostoulas",
+     "player": "Charalampos Kostoulas",
+     "goals": 5,
+     "previous_share": 0.0385,
+     "projected": 7.898,
+     "low": 5.0,
+     "high": 12.0
     },
     {
      "player_id": "Diego Gómez (Paraguayan footballer)",
      "player": "Diego Gómez",
      "goals": 4,
      "previous_share": 0.0962,
-     "projected": 7.1068,
+     "projected": 6.8583,
      "low": 4.0,
      "high": 11.0
     },
     {
-     "player_id": "Charalampos Kostoulas",
-     "player": "Charalampos Kostoulas",
-     "goals": 4,
-     "previous_share": 0.0385,
-     "projected": 6.589,
-     "low": 4.0,
-     "high": 10.0
-    },
-    {
-     "player_id": "Jack Hinshelwood",
-     "player": "Jack Hinshelwood",
-     "goals": 3,
-     "previous_share": 0.0769,
-     "projected": 5.3732,
-     "low": 3.0,
-     "high": 9.0
-    },
-    {
      "player_id": "Yasin Ayari",
      "player": "Yasin Ayari",
-     "goals": 3,
+     "goals": 4,
      "previous_share": 0.0577,
-     "projected": 5.2006,
-     "low": 3.0,
-     "high": 8.0
+     "projected": 6.5407,
+     "low": 4.0,
+     "high": 10.0
     },
     {
      "player_id": "Maxim De Cuyper",
      "player": "Maxim De Cuyper",
      "goals": 2,
      "previous_share": 0.0385,
-     "projected": 3.4671,
+     "projected": 3.3498,
      "low": 2.0,
-     "high": 6.0
+     "high": 5.0
     },
     {
      "player_id": "Malick Yalcouyé",
      "player": "Malick Yalcouyé",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.1219,
+     "projected": 3.0322,
      "low": 2.0,
      "high": 5.0
     },
@@ -1474,7 +1436,7 @@
      "player": "Yankuba Minteh",
      "goals": 1,
      "previous_share": 0.0577,
-     "projected": 2.0787,
+     "projected": 1.9925,
      "low": 1.0,
      "high": 4.0
     },
@@ -1483,7 +1445,7 @@
      "player": "Lewis Dunk",
      "goals": 1,
      "previous_share": 0.0192,
-     "projected": 1.7335,
+     "projected": 1.6749,
      "low": 1.0,
      "high": 3.0
     },
@@ -1492,7 +1454,7 @@
      "player": "Chema Andrés",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5609,
+     "projected": 1.5161,
      "low": 1.0,
      "high": 3.0
     },
@@ -1501,7 +1463,7 @@
      "player": "Luka Vušković",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5609,
+     "projected": 1.5161,
      "low": 1.0,
      "high": 3.0
     },
@@ -1510,17 +1472,17 @@
      "player": "Jaouen Hadjam",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5609,
+     "projected": 1.5161,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 16.0085
+   "unassigned_remaining": 14.7283
   },
   "Chelsea": {
    "page": "2026–27 Chelsea F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "João Pedro (footballer, born 2001)",
@@ -1529,8 +1491,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 3,
-      "league": 5
+      "league": 8
      }
     },
     {
@@ -1540,7 +1501,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 6
      }
     },
@@ -1551,7 +1511,6 @@
      "penalties": 2,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "league": 4
      }
     },
@@ -1562,7 +1521,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 4
      }
     },
@@ -1573,7 +1531,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 3
      }
     },
@@ -1584,7 +1541,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 3,
-      "Premier League": 0,
       "league": 0
      }
     },
@@ -1595,7 +1551,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -1606,7 +1561,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -1617,7 +1571,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -1628,7 +1581,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -1639,7 +1591,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -1650,7 +1601,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 0
      }
     }
@@ -1685,25 +1635,28 @@
     87,
     20,
     75,
-    78
+    78,
+    7,
+    56,
+    62
    ],
    "status": "ok",
    "forecasts": [
     {
      "player_id": "João Pedro (footballer, born 2001)",
      "player": "João Pedro",
-     "goals": 5,
+     "goals": 8,
      "previous_share": 0.2586,
-     "projected": 10.4689,
-     "low": 5.0,
-     "high": 17.0
+     "projected": 14.6298,
+     "low": 9.0,
+     "high": 23.0
     },
     {
      "player_id": "Morgan Rogers",
      "player": "Morgan Rogers",
      "goals": 6,
      "previous_share": null,
-     "projected": 9.5909,
+     "projected": 9.2772,
      "low": 6.0,
      "high": 14.0
     },
@@ -1712,7 +1665,7 @@
      "player": "Cole Palmer",
      "goals": 4,
      "previous_share": 0.1724,
-     "projected": 8.045,
+     "projected": 7.6916,
      "low": 4.0,
      "high": 13.0
     },
@@ -1721,16 +1674,16 @@
      "player": "Emmanuel Emegha",
      "goals": 4,
      "previous_share": null,
-     "projected": 6.394,
+     "projected": 6.1848,
      "low": 4.0,
-     "high": 10.0
+     "high": 9.0
     },
     {
      "player_id": "Pedro Neto",
      "player": "Pedro Neto",
      "goals": 3,
      "previous_share": 0.0862,
-     "projected": 5.621,
+     "projected": 5.392,
      "low": 3.0,
      "high": 9.0
     },
@@ -1739,7 +1692,7 @@
      "player": "Estêvão Willian",
      "goals": 2,
      "previous_share": 0.0345,
-     "projected": 3.5272,
+     "projected": 3.3938,
      "low": 2.0,
      "high": 6.0
     },
@@ -1748,7 +1701,7 @@
      "player": "Levi Colwill",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.197,
+     "projected": 3.0924,
      "low": 2.0,
      "high": 5.0
     },
@@ -1757,7 +1710,7 @@
      "player": "Jordan Henderson",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.197,
+     "projected": 3.0924,
      "low": 2.0,
      "high": 5.0
     },
@@ -1766,7 +1719,7 @@
      "player": "Moisés Caicedo",
      "goals": 1,
      "previous_share": 0.0517,
-     "projected": 2.0938,
+     "projected": 1.9982,
      "low": 1.0,
      "high": 4.0
     },
@@ -1775,17 +1728,17 @@
      "player": "Roméo Lavia",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5985,
+     "projected": 1.5462,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 13.3731
+   "unassigned_remaining": 12.2049
   },
   "Coventry": {
    "page": "2026–27 Coventry City F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Jack Rudoni",
@@ -1794,7 +1747,6 @@
      "penalties": 2,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 4
      }
     },
@@ -1805,7 +1757,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -1816,7 +1767,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 3
      }
     },
@@ -1827,7 +1777,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -1838,8 +1787,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 1,
-      "league": 0
+      "league": 1
      }
     },
     {
@@ -1849,7 +1797,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "league": 0
      }
     },
@@ -1860,7 +1807,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -1871,7 +1817,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -1882,7 +1827,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -1893,7 +1837,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -1904,7 +1847,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     }
@@ -1925,7 +1867,8 @@
     42,
     88,
     53,
-    89
+    89,
+    76
    ],
    "status": "ok",
    "forecasts": [
@@ -1934,7 +1877,7 @@
      "player": "Jack Rudoni",
      "goals": 4,
      "previous_share": null,
-     "projected": 5.9829,
+     "projected": 5.8329,
      "low": 4.0,
      "high": 9.0
     },
@@ -1943,25 +1886,25 @@
      "player": "Tatsuhiro Sakamoto",
      "goals": 3,
      "previous_share": null,
-     "projected": 4.4872,
+     "projected": 4.3747,
      "low": 3.0,
      "high": 7.0
-    },
-    {
-     "player_id": "Brandon Thomas-Asante",
-     "player": "Brandon Thomas-Asante",
-     "goals": 2,
-     "previous_share": null,
-     "projected": 2.9915,
-     "low": 2.0,
-     "high": 5.0
     },
     {
      "player_id": "Taiwo Awoniyi",
      "player": "Taiwo Awoniyi",
      "goals": 2,
      "previous_share": null,
-     "projected": 2.9915,
+     "projected": 2.9165,
+     "low": 2.0,
+     "high": 5.0
+    },
+    {
+     "player_id": "Brandon Thomas-Asante",
+     "player": "Brandon Thomas-Asante",
+     "goals": 2,
+     "previous_share": null,
+     "projected": 2.9165,
      "low": 2.0,
      "high": 5.0
     },
@@ -1970,53 +1913,62 @@
      "player": "Ellis Simms",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4957,
+     "projected": 1.4582,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
+    },
+    {
+     "player_id": "Ephron Mason-Clark",
+     "player": "Ephron Mason-Clark",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.4582,
+     "low": 1.0,
+     "high": 2.0
     },
     {
      "player_id": "Sidiki Cherif",
      "player": "Sidiki Cherif",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4957,
+     "projected": 1.4582,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Jay Dasilva",
      "player": "Jay Dasilva",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4957,
+     "projected": 1.4582,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Stephen Mfuni",
      "player": "Stephen Mfuni",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4957,
+     "projected": 1.4582,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Yann Gboho",
      "player": "Yann Gboho",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4957,
+     "projected": 1.4582,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     }
    ],
-   "unassigned_remaining": 16.3592
+   "unassigned_remaining": 15.1216
   },
   "Crystal Palace": {
    "page": "2026–27 Crystal Palace F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Jean-Philippe Mateta",
@@ -2025,7 +1977,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 2,
       "league": 5
      }
@@ -2037,7 +1988,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "UEFA Europa League": 2,
       "league": 3
      }
@@ -2049,7 +1999,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 3,
       "league": 3
      }
@@ -2061,7 +2010,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Europa League": 2,
       "league": 1
      }
@@ -2073,7 +2021,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Europa League": 2,
       "league": 1
      }
@@ -2085,7 +2032,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 2
      }
@@ -2097,7 +2043,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 2
      }
@@ -2109,7 +2054,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2121,7 +2065,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 1,
       "league": 0
      }
@@ -2133,7 +2076,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2145,9 +2087,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Europa League": 0,
-      "league": 0
+      "league": 1
      }
     },
     {
@@ -2157,7 +2098,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2169,7 +2109,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 1,
       "league": 0
      }
@@ -2181,7 +2120,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -2193,7 +2131,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 0
      }
@@ -2220,7 +2157,8 @@
     35,
     59,
     18,
-    45
+    45,
+    80
    ],
    "status": "ok",
    "forecasts": [
@@ -2229,16 +2167,16 @@
      "player": "Jean-Philippe Mateta",
      "goals": 5,
      "previous_share": 0.2927,
-     "projected": 10.109,
+     "projected": 9.8078,
      "low": 5.0,
-     "high": 17.0
+     "high": 16.0
     },
     {
      "player_id": "Jørgen Strand Larsen",
      "player": "Jørgen Strand Larsen",
      "goals": 3,
      "previous_share": 0.0732,
-     "projected": 5.2006,
+     "projected": 5.0709,
      "low": 3.0,
      "high": 8.0
     },
@@ -2247,7 +2185,7 @@
      "player": "Yeremy Pino",
      "goals": 3,
      "previous_share": null,
-     "projected": 4.5829,
+     "projected": 4.4896,
      "low": 3.0,
      "high": 7.0
     },
@@ -2256,7 +2194,7 @@
      "player": "Tyrick Mitchell",
      "goals": 2,
      "previous_share": 0.0244,
-     "projected": 3.2612,
+     "projected": 3.1868,
      "low": 2.0,
      "high": 5.0
     },
@@ -2265,7 +2203,7 @@
      "player": "Darío Osorio",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.0553,
+     "projected": 2.993,
      "low": 2.0,
      "high": 5.0
     },
@@ -2274,25 +2212,16 @@
      "player": "Eddie Nketiah",
      "goals": 1,
      "previous_share": 0.0488,
-     "projected": 1.9394,
+     "projected": 1.8841,
      "low": 1.0,
-     "high": 4.0
+     "high": 3.0
     },
     {
      "player_id": "Adam Wharton",
      "player": "Adam Wharton",
      "goals": 1,
      "previous_share": 0.0244,
-     "projected": 1.7335,
-     "low": 1.0,
-     "high": 3.0
-    },
-    {
-     "player_id": "Ben Chilwell",
-     "player": "Ben Chilwell",
-     "goals": 1,
-     "previous_share": null,
-     "projected": 1.5276,
+     "projected": 1.6903,
      "low": 1.0,
      "high": 3.0
     },
@@ -2301,7 +2230,25 @@
      "player": "Anan Khalaili",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5276,
+     "projected": 1.4965,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Ben Chilwell",
+     "player": "Ben Chilwell",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.4965,
+     "low": 1.0,
+     "high": 3.0
+    },
+    {
+     "player_id": "Axel Disasi",
+     "player": "Axel Disasi",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.4965,
      "low": 1.0,
      "high": 3.0
     },
@@ -2310,7 +2257,7 @@
      "player": "Daichi Kamada",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5276,
+     "projected": 1.4965,
      "low": 1.0,
      "high": 3.0
     },
@@ -2319,17 +2266,17 @@
      "player": "Jefferson Lerma",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5276,
+     "projected": 1.4965,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 13.4996
+   "unassigned_remaining": 12.7037
   },
   "Everton": {
    "page": "2026–27 Everton F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Thierno Barry (footballer, born 2002)",
@@ -2478,16 +2425,16 @@
      "player": "Thierno Barry",
      "goals": 7,
      "previous_share": null,
-     "projected": 10.7829,
+     "projected": 10.5014,
      "low": 7.0,
-     "high": 16.0
+     "high": 15.0
     },
     {
      "player_id": "Kiernan Dewsbury-Hall",
      "player": "Kiernan Dewsbury-Hall",
      "goals": 4,
      "previous_share": null,
-     "projected": 6.1617,
+     "projected": 6.0008,
      "low": 4.0,
      "high": 9.0
     },
@@ -2496,7 +2443,7 @@
      "player": "Ainsley Maitland-Niles",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5404,
+     "projected": 1.5002,
      "low": 1.0,
      "high": 3.0
     },
@@ -2505,7 +2452,7 @@
      "player": "Harrison Armstrong",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5404,
+     "projected": 1.5002,
      "low": 1.0,
      "high": 3.0
     },
@@ -2514,7 +2461,7 @@
      "player": "James Tarkowski",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5404,
+     "projected": 1.5002,
      "low": 1.0,
      "high": 3.0
     },
@@ -2523,7 +2470,7 @@
      "player": "Jake O'Brien",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5404,
+     "projected": 1.5002,
      "low": 1.0,
      "high": 3.0
     },
@@ -2532,7 +2479,7 @@
      "player": "Tyler Dibling",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5404,
+     "projected": 1.5002,
      "low": 1.0,
      "high": 3.0
     },
@@ -2541,17 +2488,17 @@
      "player": "Tyrique George",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5404,
+     "projected": 1.5002,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 17.8337
+   "unassigned_remaining": 16.5065
   },
   "Fulham": {
    "page": "2026–27 Fulham F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Rodrigo Muniz (Brazilian footballer)",
@@ -2676,7 +2623,7 @@
      "player": "Rodrigo Muniz",
      "goals": 4,
      "previous_share": 0.0213,
-     "projected": 6.5131,
+     "projected": 6.3598,
      "low": 4.0,
      "high": 10.0
     },
@@ -2685,25 +2632,25 @@
      "player": "Josh King",
      "goals": 2,
      "previous_share": 0.0213,
-     "projected": 3.3551,
+     "projected": 3.2724,
      "low": 2.0,
-     "high": 6.0
+     "high": 5.0
     },
     {
      "player_id": "Alex Iwobi",
      "player": "Alex Iwobi",
      "goals": 1,
      "previous_share": 0.0851,
-     "projected": 2.3674,
+     "projected": 2.284,
      "low": 1.0,
-     "high": 5.0
+     "high": 4.0
     },
     {
      "player_id": "Ryan Sessegnon",
      "player": "Ryan Sessegnon",
      "goals": 1,
      "previous_share": 0.0638,
-     "projected": 2.1703,
+     "projected": 2.0989,
      "low": 1.0,
      "high": 4.0
     },
@@ -2712,7 +2659,7 @@
      "player": "Kenny Tete",
      "goals": 1,
      "previous_share": 0.0213,
-     "projected": 1.7761,
+     "projected": 1.7288,
      "low": 1.0,
      "high": 3.0
     },
@@ -2721,7 +2668,7 @@
      "player": "Hugo Larsson",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.579,
+     "projected": 1.5437,
      "low": 1.0,
      "high": 3.0
     },
@@ -2730,7 +2677,7 @@
      "player": "Gonzalo García",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.579,
+     "projected": 1.5437,
      "low": 1.0,
      "high": 3.0
     },
@@ -2739,7 +2686,7 @@
      "player": "César Palacios",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.579,
+     "projected": 1.5437,
      "low": 1.0,
      "high": 3.0
     },
@@ -2748,17 +2695,17 @@
      "player": "Oscar Bobb",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.579,
+     "projected": 1.5437,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 17.715
+   "unassigned_remaining": 16.6343
   },
   "Hull": {
    "page": "2026–27 Hull City A.F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Oli McBurnie",
@@ -2767,7 +2714,6 @@
      "penalties": 3,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 7
      }
     },
@@ -2778,7 +2724,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 4
      }
     },
@@ -2789,8 +2734,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
-      "league": 0
+      "league": 1
      }
     },
     {
@@ -2800,7 +2744,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 0
      }
     },
@@ -2811,7 +2754,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2822,7 +2764,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2833,7 +2774,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2844,7 +2784,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2855,7 +2794,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2866,7 +2804,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2877,7 +2814,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2888,7 +2824,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2899,7 +2834,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -2910,7 +2844,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     }
@@ -2936,7 +2869,8 @@
     29,
     67,
     21,
-    86
+    86,
+    60
    ],
    "status": "ok",
    "forecasts": [
@@ -2945,116 +2879,125 @@
      "player": "Oli McBurnie",
      "goals": 7,
      "previous_share": null,
-     "projected": 10.3903,
+     "projected": 10.1687,
      "low": 7.0,
-     "high": 15.0
+     "high": 14.0
     },
     {
      "player_id": "Mohamed Belloumi",
      "player": "Mohamed Belloumi",
      "goals": 4,
      "previous_share": null,
-     "projected": 5.9373,
+     "projected": 5.8107,
      "low": 4.0,
      "high": 9.0
     },
     {
-     "player_id": "Ilyas Ansah",
-     "player": "Ilyas Ansah",
+     "player_id": "John Egan (footballer, born 1992)",
+     "player": "John Egan",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Joe Gelhardt",
      "player": "Joe Gelhardt",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
+    },
+    {
+     "player_id": "Ilyas Ansah",
+     "player": "Ilyas Ansah",
+     "goals": 1,
+     "previous_share": null,
+     "projected": 1.4527,
+     "low": 1.0,
+     "high": 2.0
     },
     {
      "player_id": "Lucas Gourna-Douath",
      "player": "Lucas Gourna-Douath",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Liam Millar",
      "player": "Liam Millar",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Mohamed-Ali Cho",
      "player": "Mohamed-Ali Cho",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Nobel Mendy",
      "player": "Nobel Mendy",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Regan Slater",
      "player": "Regan Slater",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Semi Ajayi",
      "player": "Semi Ajayi",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Sorba Thomas",
      "player": "Sorba Thomas",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Tim Iroegbunam",
      "player": "Tim Iroegbunam",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4843,
+     "projected": 1.4527,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     }
    ],
-   "unassigned_remaining": 15.9829
+   "unassigned_remaining": 14.938
   },
   "Ipswich": {
    "page": "2026–27 Ipswich Town F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Emersonn",
@@ -3224,7 +3167,7 @@
      "player": "Emersonn",
      "goals": 3,
      "previous_share": null,
-     "projected": 4.4667,
+     "projected": 4.3708,
      "low": 3.0,
      "high": 7.0
     },
@@ -3233,7 +3176,7 @@
      "player": "Leif Davis",
      "goals": 3,
      "previous_share": null,
-     "projected": 4.4667,
+     "projected": 4.3708,
      "low": 3.0,
      "high": 7.0
     },
@@ -3242,7 +3185,7 @@
      "player": "Jack Clarke",
      "goals": 2,
      "previous_share": null,
-     "projected": 2.9778,
+     "projected": 2.9139,
      "low": 2.0,
      "high": 5.0
     },
@@ -3251,7 +3194,7 @@
      "player": "Zian Flemming",
      "goals": 2,
      "previous_share": null,
-     "projected": 2.9778,
+     "projected": 2.9139,
      "low": 2.0,
      "high": 5.0
     },
@@ -3260,7 +3203,7 @@
      "player": "Julio Enciso",
      "goals": 2,
      "previous_share": null,
-     "projected": 2.9778,
+     "projected": 2.9139,
      "low": 2.0,
      "high": 5.0
     },
@@ -3269,62 +3212,62 @@
      "player": "Abdoul Ouattara",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4889,
+     "projected": 1.4569,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Chuba Akpom",
      "player": "Chuba Akpom",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4889,
+     "projected": 1.4569,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Daizen Maeda",
      "player": "Daizen Maeda",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4889,
+     "projected": 1.4569,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Florentino Luís",
      "player": "Florentino Luís",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4889,
+     "projected": 1.4569,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Dara O'Shea",
      "player": "Dara O'Shea",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4889,
+     "projected": 1.4569,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     },
     {
      "player_id": "Florentino Luis",
      "player": "Florentino Luis",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4889,
+     "projected": 1.4569,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     }
    ],
-   "unassigned_remaining": 15.6451
+   "unassigned_remaining": 14.6219
   },
   "Leeds": {
    "page": "2026–27 Leeds United F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Dominic Calvert-Lewin",
@@ -3447,25 +3390,25 @@
      "player": "Dominic Calvert-Lewin",
      "goals": 10,
      "previous_share": 0.2857,
-     "projected": 17.2726,
+     "projected": 16.8711,
      "low": 11.0,
-     "high": 26.0
+     "high": 25.0
     },
     {
      "player_id": "Noah Okafor",
      "player": "Noah Okafor",
      "goals": 4,
      "previous_share": 0.1633,
-     "projected": 7.3002,
+     "projected": 7.118,
      "low": 4.0,
-     "high": 12.0
+     "high": 11.0
     },
     {
      "player_id": "Sean Longstaff",
      "player": "Sean Longstaff",
      "goals": 2,
      "previous_share": 0.0408,
-     "projected": 3.3241,
+     "projected": 3.251,
      "low": 2.0,
      "high": 5.0
     },
@@ -3474,7 +3417,7 @@
      "player": "Anton Stach",
      "goals": 1,
      "previous_share": 0.102,
-     "projected": 2.314,
+     "projected": 2.2414,
      "low": 1.0,
      "high": 4.0
     },
@@ -3483,7 +3426,7 @@
      "player": "Brenden Aaronson",
      "goals": 1,
      "previous_share": 0.0816,
-     "projected": 2.151,
+     "projected": 2.0874,
      "low": 1.0,
      "high": 4.0
     },
@@ -3492,7 +3435,7 @@
      "player": "James Justin",
      "goals": 1,
      "previous_share": 0.0408,
-     "projected": 1.825,
+     "projected": 1.7795,
      "low": 1.0,
      "high": 3.0
     },
@@ -3501,7 +3444,7 @@
      "player": "Jayden Bogle",
      "goals": 1,
      "previous_share": 0.0204,
-     "projected": 1.6621,
+     "projected": 1.6255,
      "low": 1.0,
      "high": 3.0
     },
@@ -3510,17 +3453,17 @@
      "player": "Daniel James",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.4991,
+     "projected": 1.4715,
      "low": 1.0,
-     "high": 3.0
+     "high": 2.0
     }
    ],
-   "unassigned_remaining": 10.6033
+   "unassigned_remaining": 10.018
   },
   "Liverpool": {
    "page": "2026–27 Liverpool F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Alexander Isak",
@@ -3529,7 +3472,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 3,
       "league": 7
      }
@@ -3541,9 +3483,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 1,
       "UEFA Champions League": 3,
-      "league": 1
+      "league": 2
      }
     },
     {
@@ -3553,7 +3494,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 3,
       "league": 3
      }
@@ -3565,7 +3505,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -3577,7 +3516,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 3
      }
@@ -3589,7 +3527,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 3
      }
@@ -3601,7 +3538,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 3,
       "league": 1
      }
@@ -3613,7 +3549,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 2,
       "league": 0
      }
@@ -3625,7 +3560,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -3637,7 +3571,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -3649,7 +3582,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -3661,7 +3593,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3673,7 +3604,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -3701,7 +3631,8 @@
     9,
     90,
     37,
-    83
+    83,
+    45
    ],
    "status": "ok",
    "forecasts": [
@@ -3710,16 +3641,16 @@
      "player": "Alexander Isak",
      "goals": 7,
      "previous_share": 0.0476,
-     "projected": 12.8113,
+     "projected": 12.4094,
      "low": 7.0,
-     "high": 20.0
+     "high": 19.0
     },
     {
      "player_id": "Cody Gakpo",
      "player": "Cody Gakpo",
      "goals": 3,
      "previous_share": 0.1111,
-     "projected": 6.5771,
+     "projected": 6.3297,
      "low": 3.0,
      "high": 11.0
     },
@@ -3728,16 +3659,16 @@
      "player": "Dominik Szoboszlai",
      "goals": 3,
      "previous_share": 0.0952,
-     "projected": 6.3869,
+     "projected": 6.1527,
      "low": 3.0,
-     "high": 11.0
+     "high": 10.0
     },
     {
      "player_id": "Florian Wirtz",
      "player": "Florian Wirtz",
      "goals": 3,
      "previous_share": 0.0794,
-     "projected": 6.1968,
+     "projected": 5.9757,
      "low": 3.0,
      "high": 10.0
     },
@@ -3746,25 +3677,25 @@
      "player": "Víctor Muñoz",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.2461,
+     "projected": 5.0907,
      "low": 3.0,
      "high": 8.0
     },
     {
      "player_id": "Alexis Mac Allister",
      "player": "Alexis Mac Allister",
-     "goals": 1,
+     "goals": 2,
      "previous_share": 0.0317,
-     "projected": 2.129,
-     "low": 1.0,
-     "high": 4.0
+     "projected": 3.7478,
+     "low": 2.0,
+     "high": 6.0
     },
     {
      "player_id": "Rio Ngumoha",
      "player": "Rio Ngumoha",
      "goals": 1,
      "previous_share": 0.0317,
-     "projected": 2.129,
+     "projected": 2.0509,
      "low": 1.0,
      "high": 4.0
     },
@@ -3773,17 +3704,17 @@
      "player": "Bradley Barcola",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7487,
+     "projected": 1.6969,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 19.9532
+   "unassigned_remaining": 18.5733
   },
   "Man City": {
    "page": "2026–27 Manchester City F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Erling Haaland",
@@ -3792,9 +3723,8 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Champions League": 6,
-      "league": 15
+      "league": 16
      }
     },
     {
@@ -3804,7 +3734,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "UEFA Champions League": 2,
       "league": 5
      }
@@ -3816,7 +3745,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 3,
       "league": 1
      }
@@ -3828,7 +3756,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 3
      }
@@ -3840,7 +3767,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 2
      }
@@ -3852,9 +3778,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Champions League": 0,
-      "league": 1
+      "league": 2
      }
     },
     {
@@ -3864,7 +3789,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3876,7 +3800,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 1
      }
@@ -3888,7 +3811,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3900,7 +3822,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 1,
       "league": 0
      }
@@ -3912,7 +3833,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -3924,7 +3844,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -3936,7 +3855,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 1
      }
@@ -3948,7 +3866,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3960,7 +3877,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3972,7 +3888,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3984,7 +3899,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -3996,7 +3910,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -4008,7 +3921,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Champions League": 0,
       "league": 0
      }
@@ -4045,17 +3957,19 @@
     52,
     62,
     42,
-    76
+    76,
+    17,
+    44
    ],
    "status": "ok",
    "forecasts": [
     {
      "player_id": "Erling Haaland",
      "player": "Erling Haaland",
-     "goals": 15,
+     "goals": 16,
      "previous_share": 0.3506,
-     "projected": 29.5071,
-     "low": 17.0,
+     "projected": 30.1192,
+     "low": 18.0,
      "high": 47.0
     },
     {
@@ -4063,7 +3977,7 @@
      "player": "Rayan Cherki",
      "goals": 5,
      "previous_share": 0.0519,
-     "projected": 9.1044,
+     "projected": 8.8098,
      "low": 5.0,
      "high": 14.0
     },
@@ -4072,7 +3986,7 @@
      "player": "Enzo Fernández",
      "goals": 3,
      "previous_share": null,
-     "projected": 5.1116,
+     "projected": 4.9601,
      "low": 3.0,
      "high": 8.0
     },
@@ -4081,25 +3995,25 @@
      "player": "Antoine Semenyo",
      "goals": 2,
      "previous_share": 0.0909,
-     "projected": 4.4316,
+     "projected": 4.257,
      "low": 2.0,
-     "high": 8.0
+     "high": 7.0
+    },
+    {
+     "player_id": "Jérémy Doku",
+     "player": "Jérémy Doku",
+     "goals": 2,
+     "previous_share": 0.0649,
+     "projected": 3.9855,
+     "low": 2.0,
+     "high": 7.0
     },
     {
      "player_id": "Phil Foden",
      "player": "Phil Foden",
      "goals": 1,
      "previous_share": 0.0909,
-     "projected": 2.7277,
-     "low": 1.0,
-     "high": 5.0
-    },
-    {
-     "player_id": "Jérémy Doku",
-     "player": "Jérémy Doku",
-     "goals": 1,
-     "previous_share": 0.0649,
-     "projected": 2.4352,
+     "projected": 2.6037,
      "low": 1.0,
      "high": 5.0
     },
@@ -4108,7 +4022,7 @@
      "player": "Joško Gvardiol",
      "goals": 1,
      "previous_share": 0.026,
-     "projected": 1.9964,
+     "projected": 1.9249,
      "low": 1.0,
      "high": 4.0
     },
@@ -4117,7 +4031,7 @@
      "player": "Marc Guéhi",
      "goals": 1,
      "previous_share": 0.013,
-     "projected": 1.8501,
+     "projected": 1.7891,
      "low": 1.0,
      "high": 3.0
     },
@@ -4126,7 +4040,7 @@
      "player": "Elliot Anderson",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7039,
+     "projected": 1.6534,
      "low": 1.0,
      "high": 3.0
     },
@@ -4135,25 +4049,25 @@
      "player": "Iliman Ndiaye",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.7039,
+     "projected": 1.6534,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 15.476
+   "unassigned_remaining": 14.3653
   },
   "Man United": {
    "page": "2026–27 Manchester United F.C. season",
-   "matches_checked": 16,
+   "matches_checked": 17,
    "matches_complete": 0,
    "all_competitions": [],
    "league_goal_minutes": [],
-   "status": "Wikipedia scorers add up for 0 of 16 league matches, so player forecasts are withheld until the page is complete."
+   "status": "Wikipedia scorers add up for 0 of 17 league matches, so player forecasts are withheld until the page is complete."
   },
   "Newcastle": {
    "page": "2026–27 Newcastle United F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Harvey Barnes",
@@ -4162,7 +4076,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "league": 8
      }
     },
@@ -4173,7 +4086,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -4184,7 +4096,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 3
      }
     },
@@ -4195,8 +4106,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
-      "league": 1
+      "league": 2
      }
     },
     {
@@ -4206,7 +4116,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4217,7 +4126,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -4228,7 +4136,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4239,7 +4146,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 0
      }
     },
@@ -4250,7 +4156,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4261,7 +4166,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4272,7 +4176,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4283,7 +4186,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4294,7 +4196,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4305,7 +4206,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     }
@@ -4334,7 +4234,8 @@
     34,
     51,
     47,
-    57
+    57,
+    41
    ],
    "status": "ok",
    "forecasts": [
@@ -4343,34 +4244,43 @@
      "player": "Harvey Barnes",
      "goals": 8,
      "previous_share": 0.1321,
-     "projected": 14.2874,
-     "low": 9.0,
-     "high": 22.0
+     "projected": 13.8921,
+     "low": 8.0,
+     "high": 21.0
     },
     {
      "player_id": "Matias Fernandez-Pardo",
      "player": "Matias Fernandez-Pardo",
      "goals": 3,
      "previous_share": null,
-     "projected": 4.8651,
+     "projected": 4.7478,
      "low": 3.0,
-     "high": 8.0
+     "high": 7.0
     },
     {
-     "player_id": "Anthony Elanga",
-     "player": "Anthony Elanga",
+     "player_id": "Jacob Murphy",
+     "player": "Jacob Murphy",
      "goals": 2,
-     "previous_share": null,
-     "projected": 3.2434,
+     "previous_share": 0.0566,
+     "projected": 3.6929,
      "low": 2.0,
-     "high": 5.0
+     "high": 6.0
     },
     {
      "player_id": "Joe Willock",
      "player": "Joe Willock",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.2434,
+     "projected": 3.1652,
+     "low": 2.0,
+     "high": 5.0
+    },
+    {
+     "player_id": "Anthony Elanga",
+     "player": "Anthony Elanga",
+     "goals": 2,
+     "previous_share": null,
+     "projected": 3.1652,
      "low": 2.0,
      "high": 5.0
     },
@@ -4379,7 +4289,7 @@
      "player": "William Osula",
      "goals": 1,
      "previous_share": 0.1321,
-     "projected": 2.9355,
+     "projected": 2.8138,
      "low": 1.0,
      "high": 6.0
     },
@@ -4388,16 +4298,7 @@
      "player": "Malick Thiaw",
      "goals": 1,
      "previous_share": 0.0755,
-     "projected": 2.3724,
-     "low": 1.0,
-     "high": 5.0
-    },
-    {
-     "player_id": "Jacob Murphy",
-     "player": "Jacob Murphy",
-     "goals": 1,
-     "previous_share": 0.0566,
-     "projected": 2.1847,
+     "projected": 2.2861,
      "low": 1.0,
      "high": 4.0
     },
@@ -4406,7 +4307,7 @@
      "player": "Joelinton",
      "goals": 1,
      "previous_share": 0.0377,
-     "projected": 1.9971,
+     "projected": 1.9344,
      "low": 1.0,
      "high": 4.0
     },
@@ -4415,7 +4316,7 @@
      "player": "Jacob Ramsey",
      "goals": 1,
      "previous_share": 0.0377,
-     "projected": 1.9971,
+     "projected": 1.9344,
      "low": 1.0,
      "high": 4.0
     },
@@ -4424,7 +4325,7 @@
      "player": "Sven Botman",
      "goals": 1,
      "previous_share": 0.0189,
-     "projected": 1.8094,
+     "projected": 1.7585,
      "low": 1.0,
      "high": 3.0
     },
@@ -4433,7 +4334,7 @@
      "player": "Lewis Hall",
      "goals": 1,
      "previous_share": 0.0189,
-     "projected": 1.8094,
+     "projected": 1.7585,
      "low": 1.0,
      "high": 3.0
     },
@@ -4442,7 +4343,7 @@
      "player": "Yoane Wissa",
      "goals": 1,
      "previous_share": 0.0189,
-     "projected": 1.8094,
+     "projected": 1.7585,
      "low": 1.0,
      "high": 3.0
     },
@@ -4451,17 +4352,17 @@
      "player": "Bazoumana Touré",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6217,
+     "projected": 1.5826,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 15.261
+   "unassigned_remaining": 14.3014
   },
   "Nott'm Forest": {
    "page": "2026–27 Nottingham Forest F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Liam Delap",
@@ -4553,7 +4454,7 @@
      "player": "Liam Delap",
      "goals": 5,
      "previous_share": null,
-     "projected": 7.9373,
+     "projected": 7.7685,
      "low": 5.0,
      "high": 12.0
     },
@@ -4562,16 +4463,16 @@
      "player": "Morgan Gibbs-White",
      "goals": 3,
      "previous_share": 0.3125,
-     "projected": 7.6996,
+     "projected": 7.4296,
      "low": 3.0,
-     "high": 14.0
+     "high": 13.0
     },
     {
      "player_id": "Dan Ndoye",
      "player": "Dan Ndoye",
      "goals": 4,
      "previous_share": 0.0208,
-     "projected": 6.5456,
+     "projected": 6.3994,
      "low": 4.0,
      "high": 10.0
     },
@@ -4580,16 +4481,16 @@
      "player": "Igor Jesus",
      "goals": 2,
      "previous_share": 0.125,
-     "projected": 4.3498,
+     "projected": 4.2148,
      "low": 2.0,
-     "high": 8.0
+     "high": 7.0
     },
     {
      "player_id": "Neco Williams",
      "player": "Neco Williams",
      "goals": 1,
      "previous_share": 0.0417,
-     "projected": 1.9791,
+     "projected": 1.9228,
      "low": 1.0,
      "high": 4.0
     },
@@ -4598,7 +4499,7 @@
      "player": "Jair Cunha",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5875,
+     "projected": 1.5537,
      "low": 1.0,
      "high": 3.0
     },
@@ -4607,17 +4508,17 @@
      "player": "Ryan Yates",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5875,
+     "projected": 1.5537,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 14.0989
+   "unassigned_remaining": 13.2889
   },
   "Sunderland": {
    "page": "2026–27 Sunderland A.F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "Enzo Le Fée",
@@ -4626,7 +4527,6 @@
      "penalties": 4,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 1,
       "league": 3
      }
@@ -4638,7 +4538,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 3
      }
@@ -4650,7 +4549,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 3
      }
@@ -4662,7 +4560,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Europa League": 2,
       "league": 0
      }
@@ -4674,7 +4571,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 2,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 0
      }
@@ -4686,9 +4582,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Europa League": 1,
-      "league": 0
+      "league": 1
      }
     },
     {
@@ -4698,9 +4593,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
       "UEFA Europa League": 0,
-      "league": 1
+      "league": 2
      }
     },
     {
@@ -4710,7 +4604,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -4722,7 +4615,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 1,
       "league": 0
      }
@@ -4734,7 +4626,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -4746,7 +4637,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 0
      }
@@ -4758,7 +4648,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -4770,7 +4659,6 @@
      "penalties": 1,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "UEFA Europa League": 0,
       "league": 1
      }
@@ -4790,7 +4678,9 @@
     4,
     61,
     54,
-    90
+    90,
+    41,
+    70
    ],
    "status": "ok",
    "forecasts": [
@@ -4799,16 +4689,16 @@
      "player": "Brian Brobbey",
      "goals": 3,
      "previous_share": 0.1667,
-     "projected": 5.8907,
+     "projected": 5.6892,
      "low": 3.0,
-     "high": 10.0
+     "high": 9.0
     },
     {
      "player_id": "Wilson Isidor",
      "player": "Wilson Isidor",
      "goals": 3,
      "previous_share": 0.1429,
-     "projected": 5.6964,
+     "projected": 5.5084,
      "low": 3.0,
      "high": 9.0
     },
@@ -4817,16 +4707,25 @@
      "player": "Enzo Le Fée",
      "goals": 3,
      "previous_share": 0.119,
-     "projected": 5.502,
+     "projected": 5.3276,
      "low": 3.0,
      "high": 9.0
+    },
+    {
+     "player_id": "Nilson Angulo",
+     "player": "Nilson Angulo",
+     "goals": 2,
+     "previous_share": null,
+     "projected": 2.9491,
+     "low": 2.0,
+     "high": 5.0
     },
     {
      "player_id": "Nordi Mukiele",
      "player": "Nordi Mukiele",
      "goals": 1,
      "previous_share": 0.0714,
-     "projected": 2.0931,
+     "projected": 2.0169,
      "low": 1.0,
      "high": 4.0
     },
@@ -4835,7 +4734,7 @@
      "player": "Trai Hume",
      "goals": 1,
      "previous_share": 0.0476,
-     "projected": 1.8988,
+     "projected": 1.8361,
      "low": 1.0,
      "high": 3.0
     },
@@ -4844,7 +4743,7 @@
      "player": "Kevin Danso",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5101,
+     "projected": 1.4746,
      "low": 1.0,
      "high": 3.0
     },
@@ -4853,26 +4752,26 @@
      "player": "Luke O'Nien",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5101,
+     "projected": 1.4746,
      "low": 1.0,
      "high": 3.0
     },
     {
-     "player_id": "Nilson Angulo",
-     "player": "Nilson Angulo",
+     "player_id": "Noah Sadiki",
+     "player": "Noah Sadiki",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.5101,
+     "projected": 1.4746,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 11.8542
+   "unassigned_remaining": 11.0278
   },
   "Tottenham": {
    "page": "2026–27 Tottenham Hotspur F.C. season",
-   "matches_checked": 16,
-   "matches_complete": 16,
+   "matches_checked": 17,
+   "matches_complete": 17,
    "all_competitions": [
     {
      "player_id": "James Maddison",
@@ -4881,8 +4780,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 1,
-      "league": 4
+      "league": 5
      }
     },
     {
@@ -4892,7 +4790,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -4903,7 +4800,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4914,7 +4810,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4925,7 +4820,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 2
      }
     },
@@ -4936,7 +4830,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4947,7 +4840,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 0
      }
     },
@@ -4958,7 +4850,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4969,7 +4860,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4980,7 +4870,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -4991,7 +4880,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 0
      }
     },
@@ -5002,7 +4890,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -5013,7 +4900,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
-      "Premier League": 0,
       "league": 1
      }
     },
@@ -5024,7 +4910,6 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "Premier League": 0,
       "league": 0
      }
     }
@@ -5045,34 +4930,35 @@
     70,
     60,
     37,
-    55
+    55,
+    12
    ],
    "status": "ok",
    "forecasts": [
     {
      "player_id": "James Maddison",
      "player": "James Maddison",
-     "goals": 4,
+     "goals": 5,
      "previous_share": null,
-     "projected": 6.5499,
-     "low": 4.0,
-     "high": 10.0
+     "projected": 7.9432,
+     "low": 5.0,
+     "high": 12.0
     },
     {
      "player_id": "Dominic Solanke",
      "player": "Dominic Solanke",
      "goals": 2,
      "previous_share": 0.0625,
-     "projected": 3.9124,
+     "projected": 3.7659,
      "low": 2.0,
-     "high": 7.0
+     "high": 6.0
     },
     {
      "player_id": "Jan Paul van Hecke",
      "player": "Jan Paul van Hecke",
      "goals": 2,
      "previous_share": null,
-     "projected": 3.275,
+     "projected": 3.1773,
      "low": 2.0,
      "high": 5.0
     },
@@ -5081,7 +4967,7 @@
      "player": "Mathys Tel",
      "goals": 1,
      "previous_share": 0.0833,
-     "projected": 2.4875,
+     "projected": 2.3735,
      "low": 1.0,
      "high": 5.0
     },
@@ -5090,7 +4976,7 @@
      "player": "Mohammed Kudus",
      "goals": 1,
      "previous_share": 0.0417,
-     "projected": 2.0625,
+     "projected": 1.9811,
      "low": 1.0,
      "high": 4.0
     },
@@ -5099,7 +4985,7 @@
      "player": "Archie Gray",
      "goals": 1,
      "previous_share": 0.0417,
-     "projected": 2.0625,
+     "projected": 1.9811,
      "low": 1.0,
      "high": 4.0
     },
@@ -5108,7 +4994,7 @@
      "player": "Ben Davies",
      "goals": 1,
      "previous_share": 0.0208,
-     "projected": 1.85,
+     "projected": 1.7849,
      "low": 1.0,
      "high": 3.0
     },
@@ -5117,7 +5003,7 @@
      "player": "Conor Gallagher",
      "goals": 1,
      "previous_share": 0.0208,
-     "projected": 1.85,
+     "projected": 1.7849,
      "low": 1.0,
      "high": 3.0
     },
@@ -5126,7 +5012,7 @@
      "player": "Lucas Bergvall",
      "goals": 1,
      "previous_share": 0.0208,
-     "projected": 1.85,
+     "projected": 1.7849,
      "low": 1.0,
      "high": 3.0
     },
@@ -5135,7 +5021,7 @@
      "player": "Luca Williams-Barnett",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6375,
+     "projected": 1.5886,
      "low": 1.0,
      "high": 3.0
     },
@@ -5144,12 +5030,12 @@
      "player": "Omar Marmoush",
      "goals": 1,
      "previous_share": null,
-     "projected": 1.6375,
+     "projected": 1.5886,
      "low": 1.0,
      "high": 3.0
     }
    ],
-   "unassigned_remaining": 18.062
+   "unassigned_remaining": 16.6781
   }
  }
 }
