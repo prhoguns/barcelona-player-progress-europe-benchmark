@@ -1,29 +1,29 @@
 {
  "league": "Premier League",
  "season": "2026/27",
- "as_of": "2026-12-30",
+ "as_of": "2026-12-31",
  "clubs": {
   "Arsenal": {
    "record": {
-    "played": 17,
-    "points": 38,
-    "wins": 11,
+    "played": 18,
+    "points": 41,
+    "wins": 12,
     "draws": 5,
     "losses": 1,
-    "goals_for": 29,
-    "goals_against": 15
+    "goals_for": 31,
+    "goals_against": 16
    },
    "projection": {
-    "points": 80.3274,
-    "points_low": 71,
-    "points_high": 88,
-    "goals_for": 69.2087,
-    "goals_for_low": 58,
+    "points": 81.463,
+    "points_low": 73,
+    "points_high": 89,
+    "goals_for": 69.7382,
+    "goals_for_low": 59,
     "goals_for_high": 81,
-    "goals_against": 34.4417,
-    "goals_against_low": 28,
+    "goals_against": 34.5908,
+    "goals_against_low": 29,
     "goals_against_high": 41,
-    "remaining": 21
+    "remaining": 20
    },
    "progression": [
     {
@@ -277,6 +277,20 @@
      "goals_against_low": 28,
      "goals_against_high": 41,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 81.463,
+     "points_low": 73,
+     "points_high": 89,
+     "goals_for": 69.7382,
+     "goals_for_low": 59,
+     "goals_for_high": 81,
+     "goals_against": 34.5908,
+     "goals_against_low": 29,
+     "goals_against_high": 41,
+     "remaining": 20
     }
    ],
    "played": [
@@ -432,269 +446,267 @@
      "goals_for": 1,
      "goals_against": 1,
      "result": "D"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.5552,
-     "draw": 0.2484,
-     "loss": 0.1963,
-     "xg_for": 1.6919,
-     "xg_against": 0.9059
-    },
+     "goals_for": 2,
+     "goals_against": 1,
+     "result": "W"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.7843,
-     "draw": 0.1452,
-     "loss": 0.0705,
-     "xg_for": 2.5751,
-     "xg_against": 0.6578
+     "win": 0.7928,
+     "draw": 0.1404,
+     "loss": 0.0669,
+     "xg_for": 2.622,
+     "xg_against": 0.6488
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.6134,
-     "draw": 0.2217,
-     "loss": 0.1649,
-     "xg_for": 1.9409,
-     "xg_against": 0.9015
+     "win": 0.6095,
+     "draw": 0.2223,
+     "loss": 0.1682,
+     "xg_for": 1.9393,
+     "xg_against": 0.9161
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.5974,
-     "draw": 0.232,
-     "loss": 0.1706,
-     "xg_for": 1.836,
-     "xg_against": 0.8725
+     "win": 0.6126,
+     "draw": 0.2257,
+     "loss": 0.1617,
+     "xg_for": 1.8914,
+     "xg_against": 0.8611
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.6146,
-     "draw": 0.2169,
-     "loss": 0.1685,
-     "xg_for": 2.004,
-     "xg_against": 0.9519
+     "win": 0.6169,
+     "draw": 0.2154,
+     "loss": 0.1677,
+     "xg_for": 2.0212,
+     "xg_against": 0.9574
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.3157,
-     "draw": 0.2596,
-     "loss": 0.4247,
-     "xg_for": 1.2742,
-     "xg_against": 1.5147
+     "win": 0.3161,
+     "draw": 0.2616,
+     "loss": 0.4223,
+     "xg_for": 1.2606,
+     "xg_against": 1.4936
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.5282,
-     "draw": 0.2428,
-     "loss": 0.229,
-     "xg_for": 1.7584,
-     "xg_against": 1.0822
+     "win": 0.5261,
+     "draw": 0.2409,
+     "loss": 0.233,
+     "xg_for": 1.7785,
+     "xg_against": 1.1113
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.661,
-     "draw": 0.2047,
-     "loss": 0.1342,
-     "xg_for": 2.0711,
-     "xg_against": 0.8179
+     "win": 0.6712,
+     "draw": 0.2003,
+     "loss": 0.1285,
+     "xg_for": 2.1087,
+     "xg_against": 0.8067
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.6894,
-     "draw": 0.1965,
-     "loss": 0.1141,
-     "xg_for": 2.1037,
-     "xg_against": 0.7286
+     "win": 0.6929,
+     "draw": 0.1947,
+     "loss": 0.1124,
+     "xg_for": 2.1193,
+     "xg_against": 0.7265
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.5035,
-     "draw": 0.2445,
-     "loss": 0.252,
-     "xg_for": 1.7363,
-     "xg_against": 1.1657
+     "win": 0.4977,
+     "draw": 0.246,
+     "loss": 0.2563,
+     "xg_for": 1.7173,
+     "xg_against": 1.1712
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.7095,
-     "draw": 0.1822,
-     "loss": 0.1084,
-     "xg_for": 2.2656,
-     "xg_against": 0.7694
+     "win": 0.7143,
+     "draw": 0.1802,
+     "loss": 0.1055,
+     "xg_for": 2.2789,
+     "xg_against": 0.7588
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.4679,
-     "draw": 0.2499,
-     "loss": 0.2822,
-     "xg_for": 1.6577,
-     "xg_against": 1.2391
+     "win": 0.457,
+     "draw": 0.2506,
+     "loss": 0.2924,
+     "xg_for": 1.6397,
+     "xg_against": 1.2685
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.7555,
-     "draw": 0.1643,
-     "loss": 0.0802,
-     "xg_for": 2.354,
-     "xg_against": 0.6375
+     "win": 0.7595,
+     "draw": 0.1624,
+     "loss": 0.0781,
+     "xg_for": 2.3658,
+     "xg_against": 0.6284
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.6644,
-     "draw": 0.202,
-     "loss": 0.1336,
-     "xg_for": 2.1027,
-     "xg_against": 0.8299
+     "win": 0.6685,
+     "draw": 0.1998,
+     "loss": 0.1317,
+     "xg_for": 2.1247,
+     "xg_against": 0.8306
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.6052,
-     "draw": 0.2206,
-     "loss": 0.1741,
-     "xg_for": 1.9688,
-     "xg_against": 0.9595
+     "win": 0.6197,
+     "draw": 0.2135,
+     "loss": 0.1668,
+     "xg_for": 2.0432,
+     "xg_against": 0.9649
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.5066,
-     "draw": 0.2543,
-     "loss": 0.2391,
-     "xg_for": 1.6373,
-     "xg_against": 1.0498
+     "win": 0.5003,
+     "draw": 0.2559,
+     "loss": 0.2438,
+     "xg_for": 1.6195,
+     "xg_against": 1.0579
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.651,
-     "draw": 0.2074,
-     "loss": 0.1416,
-     "xg_for": 2.0592,
-     "xg_against": 0.8492
+     "win": 0.6511,
+     "draw": 0.2076,
+     "loss": 0.1413,
+     "xg_for": 2.0561,
+     "xg_against": 0.8463
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.5817,
-     "draw": 0.2373,
-     "loss": 0.1809,
-     "xg_for": 1.7921,
-     "xg_against": 0.8948
+     "win": 0.5673,
+     "draw": 0.2401,
+     "loss": 0.1925,
+     "xg_for": 1.7726,
+     "xg_against": 0.9345
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.6663,
-     "draw": 0.2069,
-     "loss": 0.1267,
-     "xg_for": 2.0226,
-     "xg_against": 0.7573
+     "win": 0.6673,
+     "draw": 0.2056,
+     "loss": 0.1271,
+     "xg_for": 2.0392,
+     "xg_against": 0.7668
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.5365,
-     "draw": 0.2594,
-     "loss": 0.204,
-     "xg_for": 1.592,
-     "xg_against": 0.8821
+     "win": 0.535,
+     "draw": 0.2614,
+     "loss": 0.2036,
+     "xg_for": 1.5747,
+     "xg_against": 0.871
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.5558,
+     "win": 0.5568,
      "draw": 0.2414,
-     "loss": 0.2028,
-     "xg_for": 1.7651,
-     "xg_against": 0.9742
+     "loss": 0.2019,
+     "xg_for": 1.7654,
+     "xg_against": 0.9705
     }
    ],
    "rating": {
-    "gf": 1.8418,
-    "ga": 0.9051,
-    "sotf": 5.0602,
-    "sota": 2.9849
+    "gf": 1.8442,
+    "ga": 0.9065,
+    "sotf": 5.1043,
+    "sota": 2.9551
    }
   },
   "Aston Villa": {
    "record": {
-    "played": 17,
+    "played": 18,
     "points": 28,
     "wins": 7,
     "draws": 7,
-    "losses": 3,
-    "goals_for": 31,
-    "goals_against": 23
+    "losses": 4,
+    "goals_for": 33,
+    "goals_against": 28
    },
    "projection": {
-    "points": 59.7768,
-    "points_low": 50,
-    "points_high": 69,
-    "goals_for": 64.8271,
-    "goals_for_low": 55,
+    "points": 57.8393,
+    "points_low": 49,
+    "points_high": 67,
+    "goals_for": 65.4297,
+    "goals_for_low": 56,
     "goals_for_high": 75,
-    "goals_against": 52.4612,
-    "goals_against_low": 44,
-    "goals_against_high": 62,
-    "remaining": 21
+    "goals_against": 56.9614,
+    "goals_against_low": 49,
+    "goals_against_high": 66,
+    "remaining": 20
    },
    "progression": [
     {
@@ -948,6 +960,20 @@
      "goals_against_low": 44,
      "goals_against_high": 62,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 57.8393,
+     "points_low": 49,
+     "points_high": 67,
+     "goals_for": 65.4297,
+     "goals_for_low": 56,
+     "goals_for_high": 75,
+     "goals_against": 56.9614,
+     "goals_against_low": 49,
+     "goals_against_high": 66,
+     "remaining": 20
     }
    ],
    "played": [
@@ -1103,269 +1129,267 @@
      "goals_for": 2,
      "goals_against": 0,
      "result": "W"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.3717,
-     "draw": 0.2462,
-     "loss": 0.3821,
-     "xg_for": 1.5363,
-     "xg_against": 1.5604
-    },
+     "goals_for": 2,
+     "goals_against": 5,
+     "result": "L"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.3549,
-     "draw": 0.2534,
-     "loss": 0.3917,
-     "xg_for": 1.4305,
-     "xg_against": 1.5136
+     "win": 0.3398,
+     "draw": 0.2502,
+     "loss": 0.4099,
+     "xg_for": 1.4177,
+     "xg_against": 1.5771
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.3934,
-     "draw": 0.2684,
-     "loss": 0.3382,
-     "xg_for": 1.3909,
-     "xg_against": 1.2719
+     "win": 0.3846,
+     "draw": 0.2678,
+     "loss": 0.3476,
+     "xg_for": 1.3785,
+     "xg_against": 1.2985
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.4967,
-     "draw": 0.2314,
-     "loss": 0.272,
-     "xg_for": 1.8861,
-     "xg_against": 1.3517
+     "win": 0.4815,
+     "draw": 0.232,
+     "loss": 0.2865,
+     "xg_for": 1.8692,
+     "xg_against": 1.4043
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.4086,
-     "draw": 0.2609,
-     "loss": 0.3305,
-     "xg_for": 1.4782,
-     "xg_against": 1.3061
+     "win": 0.4036,
+     "draw": 0.2583,
+     "loss": 0.3381,
+     "xg_for": 1.4921,
+     "xg_against": 1.3468
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.6646,
-     "draw": 0.1932,
-     "loss": 0.1422,
-     "xg_for": 2.2498,
-     "xg_against": 0.9485
+     "win": 0.6688,
+     "draw": 0.1899,
+     "loss": 0.1414,
+     "xg_for": 2.2953,
+     "xg_against": 0.9673
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.4889,
-     "draw": 0.2518,
-     "loss": 0.2594,
-     "xg_for": 1.6541,
-     "xg_against": 1.1429
+     "win": 0.4867,
+     "draw": 0.2505,
+     "loss": 0.2628,
+     "xg_for": 1.6657,
+     "xg_against": 1.1648
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.5017,
-     "draw": 0.2406,
-     "loss": 0.2577,
-     "xg_for": 1.7786,
-     "xg_against": 1.2173
+     "win": 0.4865,
+     "draw": 0.2413,
+     "loss": 0.2722,
+     "xg_for": 1.7627,
+     "xg_against": 1.2684
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.434,
-     "draw": 0.2554,
-     "loss": 0.3105,
-     "xg_for": 1.5657,
-     "xg_against": 1.2901
+     "win": 0.4088,
+     "draw": 0.2527,
+     "loss": 0.3385,
+     "xg_for": 1.5518,
+     "xg_against": 1.3932
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.459,
-     "draw": 0.2359,
-     "loss": 0.3051,
-     "xg_for": 1.8008,
-     "xg_against": 1.4369
+     "win": 0.4379,
+     "draw": 0.235,
+     "loss": 0.3271,
+     "xg_for": 1.7847,
+     "xg_against": 1.5209
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.238,
-     "draw": 0.2275,
-     "loss": 0.5345,
-     "xg_for": 1.2356,
-     "xg_against": 1.9402
+     "win": 0.225,
+     "draw": 0.2181,
+     "loss": 0.5569,
+     "xg_for": 1.2522,
+     "xg_against": 2.06
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.5982,
-     "draw": 0.2195,
-     "loss": 0.1823,
-     "xg_for": 1.9945,
-     "xg_against": 1.0118
+     "win": 0.6069,
+     "draw": 0.214,
+     "loss": 0.1791,
+     "xg_for": 2.0587,
+     "xg_against": 1.0325
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.3834,
-     "draw": 0.2622,
-     "loss": 0.3545,
-     "xg_for": 1.4212,
-     "xg_against": 1.3576
+     "win": 0.3742,
+     "draw": 0.2581,
+     "loss": 0.3677,
+     "xg_for": 1.4357,
+     "xg_against": 1.4213
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.404,
-     "draw": 0.2528,
-     "loss": 0.3431,
-     "xg_for": 1.5422,
-     "xg_against": 1.4047
+     "win": 0.3963,
+     "draw": 0.2509,
+     "loss": 0.3529,
+     "xg_for": 1.5455,
+     "xg_against": 1.4469
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.1741,
-     "draw": 0.2206,
-     "loss": 0.6052,
-     "xg_for": 0.9595,
-     "xg_against": 1.9688
+     "win": 0.1668,
+     "draw": 0.2135,
+     "loss": 0.6197,
+     "xg_for": 0.9649,
+     "xg_against": 2.0432
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.6678,
-     "draw": 0.1906,
-     "loss": 0.1415,
-     "xg_for": 2.2842,
-     "xg_against": 0.9624
+     "win": 0.6655,
+     "draw": 0.1896,
+     "loss": 0.145,
+     "xg_for": 2.3126,
+     "xg_against": 0.9959
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.4215,
-     "draw": 0.2507,
-     "loss": 0.3278,
-     "xg_for": 1.592,
-     "xg_against": 1.3794
+     "win": 0.4189,
+     "draw": 0.249,
+     "loss": 0.3321,
+     "xg_for": 1.6045,
+     "xg_against": 1.4066
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.3197,
-     "draw": 0.2497,
-     "loss": 0.4307,
-     "xg_for": 1.3638,
-     "xg_against": 1.6161
+     "win": 0.3057,
+     "draw": 0.2442,
+     "loss": 0.4501,
+     "xg_for": 1.3654,
+     "xg_against": 1.6981
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.461,
-     "draw": 0.2405,
-     "loss": 0.2985,
-     "xg_for": 1.7508,
-     "xg_against": 1.3725
+     "win": 0.4537,
+     "draw": 0.2381,
+     "loss": 0.3082,
+     "xg_for": 1.7693,
+     "xg_against": 1.4273
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.181,
-     "draw": 0.2051,
-     "loss": 0.6139,
-     "xg_for": 1.1133,
-     "xg_against": 2.1839
+     "win": 0.1743,
+     "draw": 0.2011,
+     "loss": 0.6246,
+     "xg_for": 1.1035,
+     "xg_against": 2.2267
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.5049,
-     "draw": 0.2389,
-     "loss": 0.2562,
-     "xg_for": 1.799,
-     "xg_against": 1.2244
+     "win": 0.4967,
+     "draw": 0.2385,
+     "loss": 0.2648,
+     "xg_for": 1.7999,
+     "xg_against": 1.2618
     }
    ],
    "rating": {
-    "gf": 1.6113,
-    "ga": 1.364,
-    "sotf": 4.5265,
-    "sota": 4.4331
+    "gf": 1.6171,
+    "ga": 1.4186,
+    "sotf": 4.5636,
+    "sota": 4.5166
    }
   },
   "Bournemouth": {
    "record": {
-    "played": 17,
-    "points": 23,
-    "wins": 6,
+    "played": 18,
+    "points": 26,
+    "wins": 7,
     "draws": 5,
     "losses": 6,
-    "goals_for": 22,
+    "goals_for": 24,
     "goals_against": 23
    },
    "projection": {
-    "points": 51.6882,
-    "points_low": 43,
-    "points_high": 61,
-    "goals_for": 51.8206,
-    "goals_for_low": 43,
-    "goals_for_high": 61,
-    "goals_against": 53.1286,
-    "goals_against_low": 44,
-    "goals_against_high": 63,
-    "remaining": 21
+    "points": 53.7343,
+    "points_low": 45,
+    "points_high": 63,
+    "goals_for": 52.7231,
+    "goals_for_low": 44,
+    "goals_for_high": 62,
+    "goals_against": 51.3976,
+    "goals_against_low": 43,
+    "goals_against_high": 61,
+    "remaining": 20
    },
    "progression": [
     {
@@ -1619,6 +1643,20 @@
      "goals_against_low": 45,
      "goals_against_high": 63,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 53.7343,
+     "points_low": 45,
+     "points_high": 63,
+     "goals_for": 52.7231,
+     "goals_for_low": 44,
+     "goals_for_high": 62,
+     "goals_against": 51.3976,
+     "goals_against_low": 43,
+     "goals_against_high": 61,
+     "remaining": 20
     }
    ],
    "played": [
@@ -1774,269 +1812,267 @@
      "goals_for": 0,
      "goals_against": 1,
      "result": "L"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.3644,
-     "draw": 0.2597,
-     "loss": 0.3759,
-     "xg_for": 1.4009,
-     "xg_against": 1.4263
-    },
+     "goals_for": 2,
+     "goals_against": 0,
+     "result": "W"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.3917,
-     "draw": 0.2534,
-     "loss": 0.3549,
-     "xg_for": 1.5136,
-     "xg_against": 1.4305
+     "win": 0.4099,
+     "draw": 0.2502,
+     "loss": 0.3398,
+     "xg_for": 1.5771,
+     "xg_against": 1.4177
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.2244,
-     "draw": 0.2384,
-     "loss": 0.5372,
-     "xg_for": 1.0914,
-     "xg_against": 1.806
+     "win": 0.2302,
+     "draw": 0.2414,
+     "loss": 0.5284,
+     "xg_for": 1.096,
+     "xg_against": 1.773
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.6025,
-     "draw": 0.2201,
-     "loss": 0.1774,
-     "xg_for": 1.9797,
-     "xg_against": 0.9808
+     "win": 0.6184,
+     "draw": 0.215,
+     "loss": 0.1666,
+     "xg_for": 2.0238,
+     "xg_against": 0.9533
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.3302,
-     "draw": 0.2685,
-     "loss": 0.4013,
-     "xg_for": 1.2506,
-     "xg_against": 1.4039
+     "win": 0.3348,
+     "draw": 0.268,
+     "loss": 0.3972,
+     "xg_for": 1.2659,
+     "xg_against": 1.4008
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.493,
-     "draw": 0.2558,
-     "loss": 0.2512,
-     "xg_for": 1.6173,
-     "xg_against": 1.0862
+     "win": 0.502,
+     "draw": 0.2543,
+     "loss": 0.2437,
+     "xg_for": 1.6359,
+     "xg_against": 1.0675
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.377,
-     "draw": 0.266,
-     "loss": 0.357,
-     "xg_for": 1.3777,
-     "xg_against": 1.334
+     "win": 0.3667,
+     "draw": 0.2644,
+     "loss": 0.3689,
+     "xg_for": 1.3683,
+     "xg_against": 1.3731
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.2577,
-     "draw": 0.2406,
-     "loss": 0.5017,
-     "xg_for": 1.2173,
-     "xg_against": 1.7786
+     "win": 0.2722,
+     "draw": 0.2413,
+     "loss": 0.4865,
+     "xg_for": 1.2684,
+     "xg_against": 1.7627
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.5091,
-     "draw": 0.2441,
-     "loss": 0.2468,
-     "xg_for": 1.7418,
-     "xg_against": 1.1472
+     "win": 0.5207,
+     "draw": 0.2427,
+     "loss": 0.2366,
+     "xg_for": 1.759,
+     "xg_against": 1.1149
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.4582,
-     "draw": 0.2531,
-     "loss": 0.2887,
-     "xg_for": 1.6165,
-     "xg_against": 1.2374
+     "win": 0.4678,
+     "draw": 0.2517,
+     "loss": 0.2806,
+     "xg_for": 1.64,
+     "xg_against": 1.2203
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.4436,
-     "draw": 0.2549,
-     "loss": 0.3015,
-     "xg_for": 1.583,
-     "xg_against": 1.2661
+     "win": 0.4496,
+     "draw": 0.2552,
+     "loss": 0.2952,
+     "xg_for": 1.5871,
+     "xg_against": 1.2435
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.4007,
-     "draw": 0.2523,
-     "loss": 0.347,
-     "xg_for": 1.5406,
-     "xg_against": 1.4192
+     "win": 0.408,
+     "draw": 0.2517,
+     "loss": 0.3403,
+     "xg_for": 1.5601,
+     "xg_against": 1.4067
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.2705,
-     "draw": 0.2495,
-     "loss": 0.48,
-     "xg_for": 1.2001,
-     "xg_against": 1.6711
+     "win": 0.2711,
+     "draw": 0.2493,
+     "loss": 0.4797,
+     "xg_for": 1.2039,
+     "xg_against": 1.6735
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.2521,
-     "draw": 0.2375,
-     "loss": 0.5103,
-     "xg_for": 1.218,
-     "xg_against": 1.8163
+     "win": 0.2581,
+     "draw": 0.2417,
+     "loss": 0.5002,
+     "xg_for": 1.2098,
+     "xg_against": 1.765
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.3403,
-     "draw": 0.2762,
-     "loss": 0.3835,
-     "xg_for": 1.2239,
-     "xg_against": 1.3152
+     "win": 0.3451,
+     "draw": 0.2792,
+     "loss": 0.3757,
+     "xg_for": 1.2155,
+     "xg_against": 1.2797
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.2391,
-     "draw": 0.2543,
-     "loss": 0.5066,
-     "xg_for": 1.0498,
-     "xg_against": 1.6373
+     "win": 0.2438,
+     "draw": 0.2559,
+     "loss": 0.5003,
+     "xg_for": 1.0579,
+     "xg_against": 1.6195
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.3926,
-     "draw": 0.2656,
-     "loss": 0.3418,
-     "xg_for": 1.4115,
-     "xg_against": 1.3009
+     "win": 0.4127,
+     "draw": 0.2639,
+     "loss": 0.3234,
+     "xg_for": 1.4599,
+     "xg_against": 1.2652
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.434,
-     "draw": 0.2458,
-     "loss": 0.3201,
-     "xg_for": 1.6597,
-     "xg_against": 1.3977
+     "win": 0.4342,
+     "draw": 0.247,
+     "loss": 0.3188,
+     "xg_for": 1.6481,
+     "xg_against": 1.384
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.4298,
-     "draw": 0.2675,
-     "loss": 0.3027,
-     "xg_for": 1.4555,
-     "xg_against": 1.1818
+     "win": 0.4408,
+     "draw": 0.2676,
+     "loss": 0.2916,
+     "xg_for": 1.4687,
+     "xg_against": 1.1479
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.3979,
+     "win": 0.3927,
      "draw": 0.2472,
-     "loss": 0.3549,
-     "xg_for": 1.5846,
-     "xg_against": 1.4858
+     "loss": 0.3602,
+     "xg_for": 1.5736,
+     "xg_against": 1.499
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.1969,
-     "draw": 0.2201,
-     "loss": 0.583,
-     "xg_for": 1.0872,
-     "xg_against": 2.0062
+     "win": 0.1975,
+     "draw": 0.2183,
+     "loss": 0.5842,
+     "xg_for": 1.1041,
+     "xg_against": 2.0302
     }
    ],
    "rating": {
-    "gf": 1.3821,
-    "ga": 1.4181,
-    "sotf": 4.7378,
-    "sota": 4.3179
+    "gf": 1.3913,
+    "ga": 1.3968,
+    "sotf": 4.7567,
+    "sota": 4.2681
    }
   },
   "Brentford": {
    "record": {
-    "played": 17,
-    "points": 26,
-    "wins": 6,
+    "played": 18,
+    "points": 29,
+    "wins": 7,
     "draws": 8,
     "losses": 3,
-    "goals_for": 29,
-    "goals_against": 17
+    "goals_for": 32,
+    "goals_against": 18
    },
    "projection": {
-    "points": 57.6734,
-    "points_low": 49,
-    "points_high": 67,
-    "goals_for": 61.6279,
-    "goals_for_low": 52,
-    "goals_for_high": 72,
-    "goals_against": 45.5249,
+    "points": 59.3119,
+    "points_low": 50,
+    "points_high": 68,
+    "goals_for": 63.4462,
+    "goals_for_low": 54,
+    "goals_for_high": 73,
+    "goals_against": 45.2831,
     "goals_against_low": 37,
-    "goals_against_high": 55,
-    "remaining": 21
+    "goals_against_high": 54,
+    "remaining": 20
    },
    "progression": [
     {
@@ -2290,6 +2326,20 @@
      "goals_against_low": 37,
      "goals_against_high": 55,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 59.3119,
+     "points_low": 50,
+     "points_high": 68,
+     "goals_for": 63.4462,
+     "goals_for_low": 54,
+     "goals_for_high": 73,
+     "goals_against": 45.2831,
+     "goals_against_low": 37,
+     "goals_against_high": 54,
+     "remaining": 20
     }
    ],
    "played": [
@@ -2445,269 +2495,267 @@
      "goals_for": 0,
      "goals_against": 0,
      "result": "D"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.4978,
-     "draw": 0.2452,
-     "loss": 0.257,
-     "xg_for": 1.726,
-     "xg_against": 1.1797
-    },
+     "goals_for": 3,
+     "goals_against": 1,
+     "result": "W"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.549,
-     "draw": 0.2335,
-     "loss": 0.2175,
-     "xg_for": 1.8598,
-     "xg_against": 1.0937
+     "win": 0.5615,
+     "draw": 0.2302,
+     "loss": 0.2084,
+     "xg_for": 1.894,
+     "xg_against": 1.0738
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.1649,
-     "draw": 0.2217,
-     "loss": 0.6134,
-     "xg_for": 0.9015,
-     "xg_against": 1.9409
+     "win": 0.1682,
+     "draw": 0.2223,
+     "loss": 0.6095,
+     "xg_for": 0.9161,
+     "xg_against": 1.9393
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.3849,
-     "draw": 0.2592,
-     "loss": 0.3559,
-     "xg_for": 1.449,
-     "xg_against": 1.3848
+     "win": 0.3918,
+     "draw": 0.2586,
+     "loss": 0.3495,
+     "xg_for": 1.4672,
+     "xg_against": 1.3733
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.375,
-     "draw": 0.275,
-     "loss": 0.35,
-     "xg_for": 1.3069,
-     "xg_against": 1.2539
+     "win": 0.38,
+     "draw": 0.2761,
+     "loss": 0.3439,
+     "xg_for": 1.3087,
+     "xg_against": 1.2325
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.4746,
-     "draw": 0.2397,
-     "loss": 0.2857,
-     "xg_for": 1.7721,
-     "xg_against": 1.3326
+     "win": 0.4751,
+     "draw": 0.2395,
+     "loss": 0.2853,
+     "xg_for": 1.7745,
+     "xg_against": 1.3329
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.3651,
-     "draw": 0.2683,
-     "loss": 0.3666,
-     "xg_for": 1.3353,
-     "xg_against": 1.3385
+     "win": 0.3702,
+     "draw": 0.2661,
+     "loss": 0.3638,
+     "xg_for": 1.363,
+     "xg_against": 1.3491
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.4018,
-     "draw": 0.2575,
-     "loss": 0.3407,
-     "xg_for": 1.4958,
-     "xg_against": 1.3599
+     "win": 0.4138,
+     "draw": 0.2568,
+     "loss": 0.3294,
+     "xg_for": 1.5232,
+     "xg_against": 1.3351
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.6445,
-     "draw": 0.203,
-     "loss": 0.1526,
-     "xg_for": 2.1461,
-     "xg_against": 0.9488
+     "win": 0.655,
+     "draw": 0.1981,
+     "loss": 0.1469,
+     "xg_for": 2.1955,
+     "xg_against": 0.9452
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.2983,
-     "draw": 0.2463,
-     "loss": 0.4554,
-     "xg_for": 1.323,
-     "xg_against": 1.6823
+     "win": 0.3046,
+     "draw": 0.2455,
+     "loss": 0.4499,
+     "xg_for": 1.351,
+     "xg_against": 1.6845
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.6413,
-     "draw": 0.2055,
-     "loss": 0.1532,
-     "xg_for": 2.1138,
-     "xg_against": 0.9351
+     "win": 0.6582,
+     "draw": 0.1985,
+     "loss": 0.1433,
+     "xg_for": 2.1791,
+     "xg_against": 0.9181
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.4676,
-     "draw": 0.2608,
-     "loss": 0.2716,
-     "xg_for": 1.5541,
-     "xg_against": 1.1267
+     "win": 0.4795,
+     "draw": 0.2588,
+     "loss": 0.2618,
+     "xg_for": 1.5813,
+     "xg_against": 1.1055
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.48,
-     "draw": 0.2495,
-     "loss": 0.2705,
-     "xg_for": 1.6711,
-     "xg_against": 1.2001
+     "win": 0.4797,
+     "draw": 0.2493,
+     "loss": 0.2711,
+     "xg_for": 1.6735,
+     "xg_against": 1.2039
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.3397,
-     "draw": 0.2572,
-     "loss": 0.4031,
-     "xg_for": 1.3595,
-     "xg_against": 1.5009
+     "win": 0.3456,
+     "draw": 0.2573,
+     "loss": 0.3971,
+     "xg_for": 1.3744,
+     "xg_against": 1.4891
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.5588,
-     "draw": 0.2357,
-     "loss": 0.2055,
-     "xg_for": 1.8291,
-     "xg_against": 1.0229
+     "win": 0.5497,
+     "draw": 0.2358,
+     "loss": 0.2144,
+     "xg_for": 1.8317,
+     "xg_against": 1.0635
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.5318,
-     "draw": 0.2457,
-     "loss": 0.2225,
-     "xg_for": 1.7269,
-     "xg_against": 1.0356
+     "win": 0.5418,
+     "draw": 0.2423,
+     "loss": 0.2159,
+     "xg_for": 1.7613,
+     "xg_against": 1.0281
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.1711,
-     "draw": 0.2058,
-     "loss": 0.6231,
-     "xg_for": 1.046,
-     "xg_against": 2.1531
+     "win": 0.1759,
+     "draw": 0.2094,
+     "loss": 0.6147,
+     "xg_for": 1.0477,
+     "xg_against": 2.1135
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.4307,
-     "draw": 0.2497,
-     "loss": 0.3197,
-     "xg_for": 1.6161,
-     "xg_against": 1.3638
+     "win": 0.4501,
+     "draw": 0.2442,
+     "loss": 0.3057,
+     "xg_for": 1.6981,
+     "xg_against": 1.3654
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.2253,
-     "draw": 0.2294,
-     "loss": 0.5454,
-     "xg_for": 1.1609,
-     "xg_against": 1.9127
+     "win": 0.2256,
+     "draw": 0.226,
+     "loss": 0.5484,
+     "xg_for": 1.1888,
+     "xg_against": 1.9553
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.5752,
-     "draw": 0.2309,
-     "loss": 0.1939,
-     "xg_for": 1.8739,
-     "xg_against": 0.9975
+     "win": 0.5972,
+     "draw": 0.2226,
+     "loss": 0.1802,
+     "xg_for": 1.9544,
+     "xg_against": 0.98
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.294,
-     "draw": 0.24,
-     "loss": 0.466,
-     "xg_for": 1.3608,
-     "xg_against": 1.7613
+     "win": 0.2889,
+     "draw": 0.2376,
+     "loss": 0.4734,
+     "xg_for": 1.3627,
+     "xg_against": 1.795
     }
    ],
    "rating": {
-    "gf": 1.5284,
-    "ga": 1.3395,
-    "sotf": 4.0875,
-    "sota": 4.8343
+    "gf": 1.5505,
+    "ga": 1.3344,
+    "sotf": 4.1461,
+    "sota": 4.8368
    }
   },
   "Brighton": {
    "record": {
-    "played": 17,
-    "points": 33,
+    "played": 18,
+    "points": 34,
     "wins": 10,
-    "draws": 3,
+    "draws": 4,
     "losses": 4,
-    "goals_for": 36,
-    "goals_against": 11
+    "goals_for": 37,
+    "goals_against": 12
    },
    "projection": {
-    "points": 67.8432,
+    "points": 67.3029,
     "points_low": 58,
-    "points_high": 77,
-    "goals_for": 71.0938,
+    "points_high": 76,
+    "goals_for": 70.4974,
     "goals_for_low": 61,
     "goals_for_high": 81,
-    "goals_against": 36.9273,
+    "goals_against": 36.5791,
     "goals_against_low": 29,
-    "goals_against_high": 46,
-    "remaining": 21
+    "goals_against_high": 45,
+    "remaining": 20
    },
    "progression": [
     {
@@ -2961,6 +3009,20 @@
      "goals_against_low": 29,
      "goals_against_high": 46,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-29",
+     "points": 67.3233,
+     "points_low": 58,
+     "points_high": 76,
+     "goals_for": 70.4465,
+     "goals_for_low": 61,
+     "goals_for_high": 81,
+     "goals_against": 36.4979,
+     "goals_against_low": 29,
+     "goals_against_high": 45,
+     "remaining": 20
     }
    ],
    "played": [
@@ -3116,269 +3178,267 @@
      "goals_for": 4,
      "goals_against": 0,
      "result": "W"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-29",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.394,
-     "draw": 0.2589,
-     "loss": 0.3471,
-     "xg_for": 1.4692,
-     "xg_against": 1.365
-    },
+     "goals_for": 1,
+     "goals_against": 1,
+     "result": "D"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.5343,
-     "draw": 0.2294,
-     "loss": 0.2363,
-     "xg_for": 1.9151,
-     "xg_against": 1.2119
+     "win": 0.526,
+     "draw": 0.2323,
+     "loss": 0.2417,
+     "xg_for": 1.88,
+     "xg_against": 1.2134
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.5372,
-     "draw": 0.2384,
-     "loss": 0.2244,
-     "xg_for": 1.806,
-     "xg_against": 1.0914
+     "win": 0.5284,
+     "draw": 0.2414,
+     "loss": 0.2302,
+     "xg_for": 1.773,
+     "xg_against": 1.096
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.3559,
-     "draw": 0.2592,
-     "loss": 0.3849,
-     "xg_for": 1.3848,
-     "xg_against": 1.449
+     "win": 0.3495,
+     "draw": 0.2586,
+     "loss": 0.3918,
+     "xg_for": 1.3733,
+     "xg_against": 1.4672
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.3373,
-     "draw": 0.2508,
-     "loss": 0.4119,
-     "xg_for": 1.4055,
-     "xg_against": 1.5748
+     "win": 0.3361,
+     "draw": 0.2535,
+     "loss": 0.4104,
+     "xg_for": 1.38,
+     "xg_against": 1.5474
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.3516,
-     "draw": 0.2525,
-     "loss": 0.3959,
-     "xg_for": 1.4298,
-     "xg_against": 1.53
+     "win": 0.3513,
+     "draw": 0.2522,
+     "loss": 0.3965,
+     "xg_for": 1.4313,
+     "xg_against": 1.5335
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.6299,
-     "draw": 0.2133,
-     "loss": 0.1569,
-     "xg_for": 2.0252,
-     "xg_against": 0.9071
+     "win": 0.6429,
+     "draw": 0.2081,
+     "loss": 0.1491,
+     "xg_for": 2.0706,
+     "xg_against": 0.8921
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.383,
-     "draw": 0.2485,
-     "loss": 0.3684,
-     "xg_for": 1.5403,
-     "xg_against": 1.5069
+     "win": 0.3758,
+     "draw": 0.2498,
+     "loss": 0.3743,
+     "xg_for": 1.512,
+     "xg_against": 1.5087
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.5405,
-     "draw": 0.2365,
-     "loss": 0.223,
-     "xg_for": 1.8267,
-     "xg_against": 1.0978
+     "win": 0.5385,
+     "draw": 0.238,
+     "loss": 0.2235,
+     "xg_for": 1.8104,
+     "xg_against": 1.0902
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.5525,
-     "draw": 0.2352,
-     "loss": 0.2123,
-     "xg_for": 1.8373,
-     "xg_against": 1.0574
+     "win": 0.5613,
+     "draw": 0.2332,
+     "loss": 0.2055,
+     "xg_for": 1.8567,
+     "xg_against": 1.0392
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.587,
-     "draw": 0.2305,
-     "loss": 0.1825,
-     "xg_for": 1.8662,
-     "xg_against": 0.9418
+     "win": 0.5884,
+     "draw": 0.2304,
+     "loss": 0.1812,
+     "xg_for": 1.866,
+     "xg_against": 0.9359
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.4698,
-     "draw": 0.2571,
-     "loss": 0.2732,
-     "xg_for": 1.5898,
-     "xg_against": 1.1567
+     "win": 0.4518,
+     "draw": 0.2583,
+     "loss": 0.2898,
+     "xg_for": 1.5608,
+     "xg_against": 1.2038
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.6972,
-     "draw": 0.1824,
-     "loss": 0.1204,
-     "xg_for": 2.3193,
-     "xg_against": 0.8629
+     "win": 0.6989,
+     "draw": 0.1816,
+     "loss": 0.1195,
+     "xg_for": 2.326,
+     "xg_against": 0.8605
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.3431,
-     "draw": 0.2528,
-     "loss": 0.404,
-     "xg_for": 1.4047,
-     "xg_against": 1.5422
+     "win": 0.3529,
+     "draw": 0.2509,
+     "loss": 0.3963,
+     "xg_for": 1.4469,
+     "xg_against": 1.5455
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.4974,
-     "draw": 0.2361,
-     "loss": 0.2665,
-     "xg_for": 1.8285,
-     "xg_against": 1.2883
+     "win": 0.484,
+     "draw": 0.2383,
+     "loss": 0.2777,
+     "xg_for": 1.7951,
+     "xg_against": 1.3142
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.4277,
-     "draw": 0.2726,
-     "loss": 0.2997,
-     "xg_for": 1.4123,
-     "xg_against": 1.1403
+     "win": 0.425,
+     "draw": 0.2755,
+     "loss": 0.2995,
+     "xg_for": 1.3865,
+     "xg_against": 1.122
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.5614,
+     "win": 0.5596,
      "draw": 0.2385,
-     "loss": 0.2,
-     "xg_for": 1.7943,
-     "xg_against": 0.979
+     "loss": 0.2019,
+     "xg_for": 1.7955,
+     "xg_against": 0.9877
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.6629,
-     "draw": 0.2032,
-     "loss": 0.1338,
-     "xg_for": 2.0883,
-     "xg_against": 0.8241
+     "win": 0.6655,
+     "draw": 0.2031,
+     "loss": 0.1314,
+     "xg_for": 2.0831,
+     "xg_against": 0.8094
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.4583,
-     "draw": 0.2531,
-     "loss": 0.2885,
-     "xg_for": 1.6165,
-     "xg_against": 1.2367
+     "win": 0.4624,
+     "draw": 0.2538,
+     "loss": 0.2837,
+     "xg_for": 1.6138,
+     "xg_against": 1.2154
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.4096,
-     "draw": 0.252,
-     "loss": 0.3384,
-     "xg_for": 1.5599,
-     "xg_against": 1.399
+     "win": 0.4044,
+     "draw": 0.2504,
+     "loss": 0.3453,
+     "xg_for": 1.5659,
+     "xg_against": 1.4316
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.2028,
+     "win": 0.2019,
      "draw": 0.2414,
-     "loss": 0.5558,
-     "xg_for": 0.9742,
-     "xg_against": 1.7651
+     "loss": 0.5568,
+     "xg_for": 0.9705,
+     "xg_against": 1.7654
     }
    ],
    "rating": {
-    "gf": 1.6096,
-    "ga": 1.2076,
-    "sotf": 5.0212,
-    "sota": 3.8431
+    "gf": 1.6005,
+    "ga": 1.2044,
+    "sotf": 5.0209,
+    "sota": 3.8305
    }
   },
   "Chelsea": {
    "record": {
-    "played": 17,
-    "points": 26,
-    "wins": 8,
+    "played": 18,
+    "points": 29,
+    "wins": 9,
     "draws": 2,
     "losses": 7,
-    "goals_for": 33,
+    "goals_for": 37,
     "goals_against": 30
    },
    "projection": {
-    "points": 58.2715,
-    "points_low": 49,
-    "points_high": 68,
-    "goals_for": 68.5034,
-    "goals_for_low": 58,
-    "goals_for_high": 79,
-    "goals_against": 60.3025,
-    "goals_against_low": 52,
-    "goals_against_high": 70,
-    "remaining": 21
+    "points": 60.1955,
+    "points_low": 51,
+    "points_high": 69,
+    "goals_for": 71.478,
+    "goals_for_low": 62,
+    "goals_for_high": 82,
+    "goals_against": 58.7327,
+    "goals_against_low": 50,
+    "goals_against_high": 68,
+    "remaining": 20
    },
    "progression": [
     {
@@ -3632,6 +3692,20 @@
      "goals_against_low": 52,
      "goals_against_high": 70,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 60.1955,
+     "points_low": 51,
+     "points_high": 69,
+     "goals_for": 71.478,
+     "goals_for_low": 62,
+     "goals_for_high": 82,
+     "goals_against": 58.7327,
+     "goals_against_low": 50,
+     "goals_against_high": 68,
+     "remaining": 20
     }
    ],
    "played": [
@@ -3787,269 +3861,267 @@
      "goals_for": 3,
      "goals_against": 1,
      "result": "W"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.5211,
-     "draw": 0.2324,
-     "loss": 0.2466,
-     "xg_for": 1.8794,
-     "xg_against": 1.2347
-    },
+     "goals_for": 4,
+     "goals_against": 0,
+     "result": "W"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-03",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.4631,
-     "draw": 0.2348,
-     "loss": 0.3021,
-     "xg_for": 1.8185,
-     "xg_against": 1.4369
+     "win": 0.4776,
+     "draw": 0.2316,
+     "loss": 0.2907,
+     "xg_for": 1.8707,
+     "xg_against": 1.4242
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-06",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.4229,
-     "draw": 0.2448,
-     "loss": 0.3323,
-     "xg_for": 1.6535,
-     "xg_against": 1.4441
+     "win": 0.4416,
+     "draw": 0.2433,
+     "loss": 0.3151,
+     "xg_for": 1.6964,
+     "xg_against": 1.4035
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.6393,
-     "draw": 0.2044,
-     "loss": 0.1563,
-     "xg_for": 2.1361,
-     "xg_against": 0.9623
+     "win": 0.6563,
+     "draw": 0.1982,
+     "loss": 0.1455,
+     "xg_for": 2.1897,
+     "xg_against": 0.9347
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.4359,
-     "draw": 0.2494,
-     "loss": 0.3147,
-     "xg_for": 1.6262,
-     "xg_against": 1.3506
+     "win": 0.4311,
+     "draw": 0.2473,
+     "loss": 0.3217,
+     "xg_for": 1.6407,
+     "xg_against": 1.3902
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.5319,
-     "draw": 0.236,
-     "loss": 0.2321,
-     "xg_for": 1.8354,
-     "xg_against": 1.1431
+     "win": 0.5444,
+     "draw": 0.2314,
+     "loss": 0.2242,
+     "xg_for": 1.8874,
+     "xg_against": 1.1406
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.3441,
-     "draw": 0.2348,
-     "loss": 0.4211,
-     "xg_for": 1.5756,
-     "xg_against": 1.7596
+     "win": 0.3503,
+     "draw": 0.2353,
+     "loss": 0.4144,
+     "xg_for": 1.5894,
+     "xg_against": 1.7422
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.3134,
-     "draw": 0.2363,
-     "loss": 0.4503,
-     "xg_for": 1.4626,
-     "xg_against": 1.7865
+     "win": 0.3258,
+     "draw": 0.2362,
+     "loss": 0.438,
+     "xg_for": 1.5046,
+     "xg_against": 1.7708
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.6706,
-     "draw": 0.1873,
-     "loss": 0.1421,
-     "xg_for": 2.3368,
-     "xg_against": 0.993
+     "win": 0.6929,
+     "draw": 0.1781,
+     "loss": 0.1291,
+     "xg_for": 2.4268,
+     "xg_against": 0.9652
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.3051,
-     "draw": 0.2359,
-     "loss": 0.459,
-     "xg_for": 1.4369,
-     "xg_against": 1.8008
+     "win": 0.3271,
+     "draw": 0.235,
+     "loss": 0.4379,
+     "xg_for": 1.5209,
+     "xg_against": 1.7847
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.6738,
-     "draw": 0.1848,
-     "loss": 0.1414,
-     "xg_for": 2.3725,
-     "xg_against": 1.0076
+     "win": 0.6897,
+     "draw": 0.1779,
+     "loss": 0.1324,
+     "xg_for": 2.4451,
+     "xg_against": 0.9937
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.2822,
-     "draw": 0.2499,
-     "loss": 0.4679,
-     "xg_for": 1.2391,
-     "xg_against": 1.6577
+     "win": 0.2924,
+     "draw": 0.2506,
+     "loss": 0.457,
+     "xg_for": 1.2685,
+     "xg_against": 1.6397
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.4528,
-     "draw": 0.2476,
-     "loss": 0.2996,
-     "xg_for": 1.6661,
-     "xg_against": 1.3171
+     "win": 0.4809,
+     "draw": 0.2421,
+     "loss": 0.277,
+     "xg_for": 1.7506,
+     "xg_against": 1.281
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.5587,
-     "draw": 0.2291,
-     "loss": 0.2122,
-     "xg_for": 1.909,
-     "xg_against": 1.0998
+     "win": 0.5748,
+     "draw": 0.2241,
+     "loss": 0.2011,
+     "xg_for": 1.9616,
+     "xg_against": 1.0808
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.2665,
-     "draw": 0.2361,
-     "loss": 0.4974,
-     "xg_for": 1.2883,
-     "xg_against": 1.8285
+     "win": 0.2777,
+     "draw": 0.2383,
+     "loss": 0.484,
+     "xg_for": 1.3142,
+     "xg_against": 1.7951
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.299,
-     "draw": 0.2335,
-     "loss": 0.4675,
-     "xg_for": 1.4377,
-     "xg_against": 1.8389
+     "win": 0.3106,
+     "draw": 0.2365,
+     "loss": 0.4529,
+     "xg_for": 1.4507,
+     "xg_against": 1.7869
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.2356,
-     "draw": 0.2206,
-     "loss": 0.5438,
-     "xg_for": 1.2833,
-     "xg_against": 2.0312
+     "win": 0.2409,
+     "draw": 0.219,
+     "loss": 0.54,
+     "xg_for": 1.3239,
+     "xg_against": 2.0555
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.3573,
-     "draw": 0.246,
-     "loss": 0.3967,
-     "xg_for": 1.5028,
-     "xg_against": 1.5939
+     "win": 0.3693,
+     "draw": 0.2462,
+     "loss": 0.3844,
+     "xg_for": 1.5306,
+     "xg_against": 1.5654
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.5398,
-     "draw": 0.2392,
-     "loss": 0.221,
-     "xg_for": 1.7963,
-     "xg_against": 1.0709
+     "win": 0.5504,
+     "draw": 0.2375,
+     "loss": 0.2122,
+     "xg_for": 1.8122,
+     "xg_against": 1.0421
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.3549,
+     "win": 0.3602,
      "draw": 0.2472,
-     "loss": 0.3979,
-     "xg_for": 1.4858,
-     "xg_against": 1.5846
+     "loss": 0.3927,
+     "xg_for": 1.499,
+     "xg_against": 1.5736
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.466,
-     "draw": 0.24,
-     "loss": 0.294,
-     "xg_for": 1.7613,
-     "xg_against": 1.3608
+     "win": 0.4734,
+     "draw": 0.2376,
+     "loss": 0.2889,
+     "xg_for": 1.795,
+     "xg_against": 1.3627
     }
    ],
    "rating": {
-    "gf": 1.6521,
-    "ga": 1.4381,
-    "sotf": 5.0139,
-    "sota": 4.3568
+    "gf": 1.6873,
+    "ga": 1.4165,
+    "sotf": 5.1337,
+    "sota": 4.3064
    }
   },
   "Coventry": {
    "record": {
-    "played": 17,
+    "played": 18,
     "points": 16,
     "wins": 5,
     "draws": 1,
-    "losses": 11,
-    "goals_for": 18,
-    "goals_against": 37
+    "losses": 12,
+    "goals_for": 19,
+    "goals_against": 40
    },
    "projection": {
-    "points": 34.7318,
-    "points_low": 27,
-    "points_high": 44,
-    "goals_for": 40.9116,
+    "points": 33.5318,
+    "points_low": 26,
+    "points_high": 42,
+    "goals_for": 40.7453,
     "goals_for_low": 34,
-    "goals_for_high": 49,
-    "goals_against": 76.7422,
-    "goals_against_low": 66,
-    "goals_against_high": 88,
-    "remaining": 21
+    "goals_for_high": 48,
+    "goals_against": 78.4648,
+    "goals_against_low": 68,
+    "goals_against_high": 90,
+    "remaining": 20
    },
    "progression": [
     {
@@ -4303,6 +4375,20 @@
      "goals_against_low": 66,
      "goals_against_high": 88,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 33.5318,
+     "points_low": 26,
+     "points_high": 42,
+     "goals_for": 40.7453,
+     "goals_for_low": 34,
+     "goals_for_high": 48,
+     "goals_against": 78.4648,
+     "goals_against_low": 68,
+     "goals_against_high": 90,
+     "remaining": 20
     }
    ],
    "played": [
@@ -4458,269 +4544,267 @@
      "goals_for": 1,
      "goals_against": 3,
      "result": "L"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.257,
-     "draw": 0.2452,
-     "loss": 0.4978,
-     "xg_for": 1.1797,
-     "xg_against": 1.726
-    },
+     "goals_for": 1,
+     "goals_against": 3,
+     "result": "L"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.1001,
-     "draw": 0.1592,
-     "loss": 0.7408,
-     "xg_for": 0.8596,
-     "xg_against": 2.5764
+     "win": 0.0952,
+     "draw": 0.1523,
+     "loss": 0.7525,
+     "xg_for": 0.8669,
+     "xg_against": 2.6635
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-06",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.3027,
-     "draw": 0.2564,
-     "loss": 0.441,
-     "xg_for": 1.2588,
-     "xg_against": 1.5661
+     "win": 0.3094,
+     "draw": 0.2566,
+     "loss": 0.434,
+     "xg_for": 1.278,
+     "xg_against": 1.5551
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.3264,
-     "draw": 0.2741,
-     "loss": 0.3995,
-     "xg_for": 1.2032,
-     "xg_against": 1.3584
+     "win": 0.3235,
+     "draw": 0.2755,
+     "loss": 0.401,
+     "xg_for": 1.1866,
+     "xg_against": 1.3503
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.2838,
-     "draw": 0.2633,
-     "loss": 0.4529,
-     "xg_for": 1.1507,
-     "xg_against": 1.5177
+     "win": 0.2864,
+     "draw": 0.2643,
+     "loss": 0.4493,
+     "xg_for": 1.1531,
+     "xg_against": 1.506
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.3622,
-     "draw": 0.2649,
-     "loss": 0.3729,
-     "xg_for": 1.3543,
-     "xg_against": 1.3778
+     "win": 0.3436,
+     "draw": 0.2615,
+     "loss": 0.3949,
+     "xg_for": 1.3357,
+     "xg_against": 1.4488
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.2245,
-     "draw": 0.2361,
-     "loss": 0.5394,
-     "xg_for": 1.1075,
-     "xg_against": 1.8317
+     "win": 0.2271,
+     "draw": 0.2373,
+     "loss": 0.5356,
+     "xg_for": 1.1108,
+     "xg_against": 1.8187
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.185,
-     "draw": 0.2138,
-     "loss": 0.6012,
-     "xg_for": 1.0688,
-     "xg_against": 2.0721
+     "win": 0.1787,
+     "draw": 0.2077,
+     "loss": 0.6136,
+     "xg_for": 1.0778,
+     "xg_against": 2.1422
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.1526,
-     "draw": 0.203,
-     "loss": 0.6445,
-     "xg_for": 0.9488,
-     "xg_against": 2.1461
+     "win": 0.1469,
+     "draw": 0.1981,
+     "loss": 0.655,
+     "xg_for": 0.9452,
+     "xg_against": 2.1955
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.2887,
-     "draw": 0.2531,
-     "loss": 0.4582,
-     "xg_for": 1.2374,
-     "xg_against": 1.6165
+     "win": 0.2806,
+     "draw": 0.2517,
+     "loss": 0.4678,
+     "xg_for": 1.2203,
+     "xg_against": 1.64
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.1414,
-     "draw": 0.1848,
-     "loss": 0.6738,
-     "xg_for": 1.0076,
-     "xg_against": 2.3725
+     "win": 0.1324,
+     "draw": 0.1779,
+     "loss": 0.6897,
+     "xg_for": 0.9937,
+     "xg_against": 2.4451
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.1371,
-     "draw": 0.1863,
-     "loss": 0.6766,
-     "xg_for": 0.963,
-     "xg_against": 2.3325
+     "win": 0.1363,
+     "draw": 0.1872,
+     "loss": 0.6765,
+     "xg_for": 0.9499,
+     "xg_against": 2.3155
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.1204,
-     "draw": 0.1824,
-     "loss": 0.6972,
-     "xg_for": 0.8629,
-     "xg_against": 2.3193
+     "win": 0.1195,
+     "draw": 0.1816,
+     "loss": 0.6989,
+     "xg_for": 0.8605,
+     "xg_against": 2.326
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.1336,
-     "draw": 0.202,
-     "loss": 0.6644,
-     "xg_for": 0.8299,
-     "xg_against": 2.1027
+     "win": 0.1317,
+     "draw": 0.1998,
+     "loss": 0.6685,
+     "xg_for": 0.8306,
+     "xg_against": 2.1247
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.2502,
-     "draw": 0.2506,
-     "loss": 0.4992,
-     "xg_for": 1.1159,
-     "xg_against": 1.6706
+     "win": 0.2593,
+     "draw": 0.2512,
+     "loss": 0.4895,
+     "xg_for": 1.1462,
+     "xg_against": 1.6599
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.1415,
-     "draw": 0.1906,
-     "loss": 0.6678,
-     "xg_for": 0.9624,
-     "xg_against": 2.2842
+     "win": 0.145,
+     "draw": 0.1896,
+     "loss": 0.6655,
+     "xg_for": 0.9959,
+     "xg_against": 2.3126
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.2772,
-     "draw": 0.2383,
-     "loss": 0.4844,
-     "xg_for": 1.3122,
-     "xg_against": 1.795
+     "win": 0.2698,
+     "draw": 0.237,
+     "loss": 0.4932,
+     "xg_for": 1.294,
+     "xg_against": 1.8157
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.1465,
-     "draw": 0.193,
-     "loss": 0.6605,
-     "xg_for": 0.9796,
-     "xg_against": 2.2661
+     "win": 0.1447,
+     "draw": 0.1907,
+     "loss": 0.6646,
+     "xg_for": 0.9851,
+     "xg_against": 2.2946
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.2906,
-     "draw": 0.2521,
-     "loss": 0.4574,
-     "xg_for": 1.2516,
-     "xg_against": 1.626
+     "win": 0.2883,
+     "draw": 0.2518,
+     "loss": 0.4599,
+     "xg_for": 1.2461,
+     "xg_against": 1.6314
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.2197,
-     "draw": 0.2449,
-     "loss": 0.5354,
-     "xg_for": 1.0284,
-     "xg_against": 1.7345
+     "win": 0.2199,
+     "draw": 0.2443,
+     "loss": 0.5359,
+     "xg_for": 1.033,
+     "xg_against": 1.7413
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.3161,
-     "draw": 0.2661,
-     "loss": 0.4179,
-     "xg_for": 1.2294,
-     "xg_against": 1.45
+     "win": 0.3126,
+     "draw": 0.2637,
+     "loss": 0.4237,
+     "xg_for": 1.2358,
+     "xg_against": 1.478
     }
    ],
    "rating": {
-    "gf": 1.1062,
-    "ga": 1.8804,
-    "sotf": 3.6884,
-    "sota": 5.2095
+    "gf": 1.1046,
+    "ga": 1.8972,
+    "sotf": 3.708,
+    "sota": 5.2514
    }
   },
   "Crystal Palace": {
    "record": {
-    "played": 17,
+    "played": 18,
     "points": 13,
     "wins": 3,
     "draws": 4,
-    "losses": 10,
+    "losses": 11,
     "goals_for": 23,
-    "goals_against": 39
+    "goals_against": 41
    },
    "projection": {
-    "points": 38.0562,
-    "points_low": 29,
-    "points_high": 47,
-    "goals_for": 50.3087,
-    "goals_for_low": 42,
-    "goals_for_high": 59,
-    "goals_against": 72.7915,
+    "points": 36.3104,
+    "points_low": 28,
+    "points_high": 45,
+    "goals_for": 48.5323,
+    "goals_for_low": 41,
+    "goals_for_high": 57,
+    "goals_against": 73.6222,
     "goals_against_low": 64,
-    "goals_against_high": 83,
-    "remaining": 21
+    "goals_against_high": 84,
+    "remaining": 20
    },
    "progression": [
     {
@@ -4974,6 +5058,20 @@
      "goals_against_low": 64,
      "goals_against_high": 83,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 36.3104,
+     "points_low": 28,
+     "points_high": 45,
+     "goals_for": 48.5323,
+     "goals_for_low": 41,
+     "goals_for_high": 57,
+     "goals_against": 73.6222,
+     "goals_against_low": 64,
+     "goals_against_high": 84,
+     "remaining": 20
     }
    ],
    "played": [
@@ -5129,269 +5227,267 @@
      "goals_for": 1,
      "goals_against": 1,
      "result": "D"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.3759,
-     "draw": 0.2597,
-     "loss": 0.3644,
-     "xg_for": 1.4263,
-     "xg_against": 1.4009
-    },
+     "goals_for": 0,
+     "goals_against": 2,
+     "result": "L"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.2175,
-     "draw": 0.2335,
-     "loss": 0.549,
-     "xg_for": 1.0937,
-     "xg_against": 1.8598
+     "win": 0.2084,
+     "draw": 0.2302,
+     "loss": 0.5615,
+     "xg_for": 1.0738,
+     "xg_against": 1.894
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-06",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.3323,
-     "draw": 0.2448,
-     "loss": 0.4229,
-     "xg_for": 1.4441,
-     "xg_against": 1.6535
+     "win": 0.3151,
+     "draw": 0.2433,
+     "loss": 0.4416,
+     "xg_for": 1.4035,
+     "xg_against": 1.6964
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.1519,
-     "draw": 0.1966,
-     "loss": 0.6515,
-     "xg_for": 0.9908,
-     "xg_against": 2.2327
+     "win": 0.1444,
+     "draw": 0.1904,
+     "loss": 0.6652,
+     "xg_for": 0.9847,
+     "xg_against": 2.2977
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.3784,
-     "draw": 0.2583,
-     "loss": 0.3633,
-     "xg_for": 1.4427,
-     "xg_against": 1.4091
+     "win": 0.3719,
+     "draw": 0.2599,
+     "loss": 0.3682,
+     "xg_for": 1.4155,
+     "xg_against": 1.4073
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.3312,
-     "draw": 0.2638,
-     "loss": 0.405,
-     "xg_for": 1.2864,
-     "xg_against": 1.4477
+     "win": 0.3382,
+     "draw": 0.2642,
+     "loss": 0.3976,
+     "xg_for": 1.3021,
+     "xg_against": 1.4319
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.5394,
-     "draw": 0.2361,
-     "loss": 0.2245,
-     "xg_for": 1.8317,
-     "xg_against": 1.1075
+     "win": 0.5356,
+     "draw": 0.2373,
+     "loss": 0.2271,
+     "xg_for": 1.8187,
+     "xg_against": 1.1108
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.3407,
-     "draw": 0.2575,
-     "loss": 0.4018,
-     "xg_for": 1.3599,
-     "xg_against": 1.4958
+     "win": 0.3294,
+     "draw": 0.2568,
+     "loss": 0.4138,
+     "xg_for": 1.3351,
+     "xg_against": 1.5232
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.2468,
-     "draw": 0.2441,
-     "loss": 0.5091,
-     "xg_for": 1.1472,
-     "xg_against": 1.7418
+     "win": 0.2366,
+     "draw": 0.2427,
+     "loss": 0.5207,
+     "xg_for": 1.1149,
+     "xg_against": 1.759
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.5076,
-     "draw": 0.2531,
-     "loss": 0.2393,
-     "xg_for": 1.6493,
-     "xg_against": 1.0578
+     "win": 0.5057,
+     "draw": 0.2551,
+     "loss": 0.2392,
+     "xg_for": 1.6287,
+     "xg_against": 1.0448
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.1084,
-     "draw": 0.1822,
-     "loss": 0.7095,
-     "xg_for": 0.7694,
-     "xg_against": 2.2656
+     "win": 0.1055,
+     "draw": 0.1802,
+     "loss": 0.7143,
+     "xg_for": 0.7588,
+     "xg_against": 2.2789
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.4286,
-     "draw": 0.265,
-     "loss": 0.3064,
-     "xg_for": 1.4739,
-     "xg_against": 1.2089
+     "win": 0.4249,
+     "draw": 0.2662,
+     "loss": 0.3089,
+     "xg_for": 1.459,
+     "xg_against": 1.2081
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.3911,
-     "draw": 0.2604,
-     "loss": 0.3486,
-     "xg_for": 1.451,
-     "xg_against": 1.3572
+     "win": 0.3945,
+     "draw": 0.2611,
+     "loss": 0.3444,
+     "xg_for": 1.4517,
+     "xg_against": 1.3415
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.4128,
-     "draw": 0.2731,
-     "loss": 0.3141,
-     "xg_for": 1.3869,
-     "xg_against": 1.1772
+     "win": 0.4051,
+     "draw": 0.2768,
+     "loss": 0.3181,
+     "xg_for": 1.3479,
+     "xg_against": 1.1648
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.1099,
-     "draw": 0.1666,
-     "loss": 0.7235,
-     "xg_for": 0.8928,
-     "xg_against": 2.5132
+     "win": 0.1082,
+     "draw": 0.1677,
+     "loss": 0.7241,
+     "xg_for": 0.8678,
+     "xg_against": 2.4836
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.2346,
-     "draw": 0.2279,
-     "loss": 0.5375,
-     "xg_for": 1.2165,
-     "xg_against": 1.9341
+     "win": 0.2252,
+     "draw": 0.2266,
+     "loss": 0.5482,
+     "xg_for": 1.1822,
+     "xg_against": 1.9474
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.3278,
-     "draw": 0.2507,
-     "loss": 0.4215,
-     "xg_for": 1.3794,
-     "xg_against": 1.592
+     "win": 0.3321,
+     "draw": 0.249,
+     "loss": 0.4189,
+     "xg_for": 1.4066,
+     "xg_against": 1.6045
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.2735,
-     "draw": 0.2598,
-     "loss": 0.4667,
-     "xg_for": 1.1397,
-     "xg_against": 1.5624
+     "win": 0.267,
+     "draw": 0.258,
+     "loss": 0.475,
+     "xg_for": 1.1291,
+     "xg_against": 1.5853
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.2885,
-     "draw": 0.2531,
-     "loss": 0.4583,
-     "xg_for": 1.2367,
-     "xg_against": 1.6165
+     "win": 0.2837,
+     "draw": 0.2538,
+     "loss": 0.4624,
+     "xg_for": 1.2154,
+     "xg_against": 1.6138
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.2114,
-     "draw": 0.2246,
-     "loss": 0.564,
-     "xg_for": 1.1292,
-     "xg_against": 1.9638
+     "win": 0.2072,
+     "draw": 0.2231,
+     "loss": 0.5698,
+     "xg_for": 1.1191,
+     "xg_against": 1.9795
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.4541,
-     "draw": 0.2586,
-     "loss": 0.2873,
-     "xg_for": 1.5611,
-     "xg_against": 1.194
+     "win": 0.4307,
+     "draw": 0.2603,
+     "loss": 0.309,
+     "xg_for": 1.5174,
+     "xg_against": 1.2498
     }
    ],
    "rating": {
-    "gf": 1.2805,
-    "ga": 1.5993,
-    "sotf": 4.0181,
-    "sota": 4.7759
+    "gf": 1.2613,
+    "ga": 1.6053,
+    "sotf": 3.9729,
+    "sota": 4.7943
    }
   },
   "Everton": {
    "record": {
-    "played": 17,
-    "points": 18,
+    "played": 18,
+    "points": 19,
     "wins": 4,
-    "draws": 6,
+    "draws": 7,
     "losses": 7,
     "goals_for": 18,
     "goals_against": 25
    },
    "projection": {
-    "points": 43.7539,
+    "points": 43.8125,
     "points_low": 35,
     "points_high": 53,
-    "goals_for": 43.0098,
-    "goals_for_low": 35,
-    "goals_for_high": 51,
-    "goals_against": 54.6296,
-    "goals_against_low": 46,
-    "goals_against_high": 64,
-    "remaining": 21
+    "goals_for": 41.7043,
+    "goals_for_low": 34,
+    "goals_for_high": 50,
+    "goals_against": 52.6216,
+    "goals_against_low": 44,
+    "goals_against_high": 62,
+    "remaining": 20
    },
    "progression": [
     {
@@ -5645,6 +5741,20 @@
      "goals_against_low": 46,
      "goals_against_high": 64,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-29",
+     "points": 43.8077,
+     "points_low": 35,
+     "points_high": 52,
+     "goals_for": 41.6427,
+     "goals_for_low": 34,
+     "goals_for_high": 49,
+     "goals_against": 52.532,
+     "goals_against_low": 44,
+     "goals_against_high": 61,
+     "remaining": 20
     }
    ],
    "played": [
@@ -5800,269 +5910,267 @@
      "goals_for": 0,
      "goals_against": 2,
      "result": "L"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-29",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.2142,
-     "draw": 0.2418,
-     "loss": 0.544,
-     "xg_for": 1.0235,
-     "xg_against": 1.766
-    },
+     "goals_for": 0,
+     "goals_against": 0,
+     "result": "D"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-01",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.326,
-     "draw": 0.2812,
-     "loss": 0.3929,
-     "xg_for": 1.1577,
-     "xg_against": 1.2971
+     "win": 0.3102,
+     "draw": 0.2797,
+     "loss": 0.4101,
+     "xg_for": 1.1266,
+     "xg_against": 1.3351
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.3382,
-     "draw": 0.2684,
-     "loss": 0.3934,
-     "xg_for": 1.2719,
-     "xg_against": 1.3909
+     "win": 0.3476,
+     "draw": 0.2678,
+     "loss": 0.3846,
+     "xg_for": 1.2985,
+     "xg_against": 1.3785
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.3995,
-     "draw": 0.2741,
-     "loss": 0.3264,
-     "xg_for": 1.3584,
-     "xg_against": 1.2032
+     "win": 0.401,
+     "draw": 0.2755,
+     "loss": 0.3235,
+     "xg_for": 1.3503,
+     "xg_against": 1.1866
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.35,
-     "draw": 0.275,
-     "loss": 0.375,
-     "xg_for": 1.2539,
-     "xg_against": 1.3069
+     "win": 0.3439,
+     "draw": 0.2761,
+     "loss": 0.38,
+     "xg_for": 1.2325,
+     "xg_against": 1.3087
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.1664,
-     "draw": 0.2211,
-     "loss": 0.6125,
-     "xg_for": 0.9136,
-     "xg_against": 1.9507
+     "win": 0.1628,
+     "draw": 0.2185,
+     "loss": 0.6186,
+     "xg_for": 0.9091,
+     "xg_against": 1.9741
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.3463,
-     "draw": 0.2679,
-     "loss": 0.3858,
-     "xg_for": 1.2946,
-     "xg_against": 1.3799
+     "win": 0.346,
+     "draw": 0.2693,
+     "loss": 0.3847,
+     "xg_for": 1.2845,
+     "xg_against": 1.3678
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.4573,
-     "draw": 0.2734,
-     "loss": 0.2692,
-     "xg_for": 1.4395,
-     "xg_against": 1.0432
+     "win": 0.4399,
+     "draw": 0.2761,
+     "loss": 0.284,
+     "xg_for": 1.4007,
+     "xg_against": 1.0738
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.3743,
-     "draw": 0.2875,
-     "loss": 0.3382,
-     "xg_for": 1.2231,
-     "xg_against": 1.1491
+     "win": 0.3775,
+     "draw": 0.2907,
+     "loss": 0.3318,
+     "xg_for": 1.2093,
+     "xg_against": 1.1162
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.4088,
-     "draw": 0.2835,
-     "loss": 0.3077,
-     "xg_for": 1.3067,
-     "xg_against": 1.0979
+     "win": 0.4064,
+     "draw": 0.2846,
+     "loss": 0.3091,
+     "xg_for": 1.296,
+     "xg_against": 1.0954
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.1239,
-     "draw": 0.1922,
-     "loss": 0.6839,
-     "xg_for": 0.8232,
-     "xg_against": 2.1958
+     "win": 0.1252,
+     "draw": 0.1974,
+     "loss": 0.6774,
+     "xg_for": 0.8011,
+     "xg_against": 2.1338
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.2486,
-     "draw": 0.2489,
-     "loss": 0.5025,
-     "xg_for": 1.1217,
-     "xg_against": 1.6898
+     "win": 0.2438,
+     "draw": 0.2506,
+     "loss": 0.5056,
+     "xg_for": 1.0914,
+     "xg_against": 1.6732
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.386,
-     "draw": 0.2747,
-     "loss": 0.3393,
-     "xg_for": 1.3303,
-     "xg_against": 1.2311
+     "win": 0.3844,
+     "draw": 0.2776,
+     "loss": 0.338,
+     "xg_for": 1.3067,
+     "xg_against": 1.2091
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.3141,
-     "draw": 0.2731,
-     "loss": 0.4128,
-     "xg_for": 1.1772,
-     "xg_against": 1.3869
+     "win": 0.3181,
+     "draw": 0.2768,
+     "loss": 0.4051,
+     "xg_for": 1.1648,
+     "xg_against": 1.3479
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.3835,
-     "draw": 0.2762,
-     "loss": 0.3403,
-     "xg_for": 1.3152,
-     "xg_against": 1.2239
+     "win": 0.3757,
+     "draw": 0.2792,
+     "loss": 0.3451,
+     "xg_for": 1.2797,
+     "xg_against": 1.2155
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.2997,
-     "draw": 0.2726,
-     "loss": 0.4277,
-     "xg_for": 1.1403,
-     "xg_against": 1.4123
+     "win": 0.2995,
+     "draw": 0.2755,
+     "loss": 0.425,
+     "xg_for": 1.122,
+     "xg_against": 1.3865
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.3052,
-     "draw": 0.2832,
-     "loss": 0.4117,
-     "xg_for": 1.093,
-     "xg_against": 1.3132
+     "win": 0.3068,
+     "draw": 0.2856,
+     "loss": 0.4076,
+     "xg_for": 1.0833,
+     "xg_against": 1.2906
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.4729,
-     "draw": 0.2706,
-     "loss": 0.2565,
-     "xg_for": 1.4748,
-     "xg_against": 1.0173
+     "win": 0.4848,
+     "draw": 0.2692,
+     "loss": 0.246,
+     "xg_for": 1.4946,
+     "xg_against": 0.9894
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.221,
-     "draw": 0.2392,
-     "loss": 0.5398,
-     "xg_for": 1.0709,
-     "xg_against": 1.7963
+     "win": 0.2122,
+     "draw": 0.2375,
+     "loss": 0.5504,
+     "xg_for": 1.0421,
+     "xg_against": 1.8122
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.204,
-     "draw": 0.2594,
-     "loss": 0.5365,
-     "xg_for": 0.8821,
-     "xg_against": 1.592
+     "win": 0.2036,
+     "draw": 0.2614,
+     "loss": 0.535,
+     "xg_for": 0.871,
+     "xg_against": 1.5747
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.3978,
-     "draw": 0.2765,
-     "loss": 0.3257,
-     "xg_for": 1.338,
-     "xg_against": 1.1858
+     "win": 0.4057,
+     "draw": 0.278,
+     "loss": 0.3163,
+     "xg_for": 1.3402,
+     "xg_against": 1.1525
     }
    ],
    "rating": {
-    "gf": 1.1661,
-    "ga": 1.3723,
-    "sotf": 4.0509,
-    "sota": 4.4745
+    "gf": 1.1486,
+    "ga": 1.3517,
+    "sotf": 4.0351,
+    "sota": 4.4224
    }
   },
   "Fulham": {
    "record": {
-    "played": 17,
+    "played": 18,
     "points": 13,
     "wins": 2,
     "draws": 7,
-    "losses": 8,
-    "goals_for": 15,
-    "goals_against": 27
+    "losses": 9,
+    "goals_for": 16,
+    "goals_against": 29
    },
    "projection": {
-    "points": 37.9939,
+    "points": 36.991,
     "points_low": 29,
-    "points_high": 47,
-    "goals_for": 40.5529,
+    "points_high": 46,
+    "goals_for": 40.6022,
     "goals_for_low": 33,
     "goals_for_high": 49,
-    "goals_against": 58.5265,
-    "goals_against_low": 49,
-    "goals_against_high": 68,
-    "remaining": 21
+    "goals_against": 59.0775,
+    "goals_against_low": 50,
+    "goals_against_high": 69,
+    "remaining": 20
    },
    "progression": [
     {
@@ -6316,6 +6424,20 @@
      "goals_against_low": 49,
      "goals_against_high": 68,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 36.991,
+     "points_low": 29,
+     "points_high": 46,
+     "goals_for": 40.6022,
+     "goals_for_low": 33,
+     "goals_for_high": 49,
+     "goals_against": 59.0775,
+     "goals_against_low": 50,
+     "goals_against_high": 69,
+     "remaining": 20
     }
    ],
    "played": [
@@ -6471,269 +6593,267 @@
      "goals_for": 0,
      "goals_against": 4,
      "result": "L"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.1963,
-     "draw": 0.2484,
-     "loss": 0.5552,
-     "xg_for": 0.9059,
-     "xg_against": 1.6919
-    },
+     "goals_for": 1,
+     "goals_against": 2,
+     "result": "L"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.2768,
-     "draw": 0.2713,
-     "loss": 0.4519,
-     "xg_for": 1.0792,
-     "xg_against": 1.4507
+     "win": 0.2732,
+     "draw": 0.2691,
+     "loss": 0.4577,
+     "xg_for": 1.081,
+     "xg_against": 1.4743
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-06",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.3793,
-     "draw": 0.2681,
-     "loss": 0.3526,
-     "xg_for": 1.3661,
-     "xg_against": 1.3084
+     "win": 0.3764,
+     "draw": 0.2688,
+     "loss": 0.3548,
+     "xg_for": 1.3553,
+     "xg_against": 1.3088
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.2169,
-     "draw": 0.2367,
-     "loss": 0.5465,
-     "xg_for": 1.0693,
-     "xg_against": 1.8234
+     "win": 0.215,
+     "draw": 0.235,
+     "loss": 0.55,
+     "xg_for": 1.0715,
+     "xg_against": 1.8409
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.3305,
-     "draw": 0.2609,
-     "loss": 0.4086,
-     "xg_for": 1.3061,
-     "xg_against": 1.4782
+     "win": 0.3381,
+     "draw": 0.2583,
+     "loss": 0.4036,
+     "xg_for": 1.3468,
+     "xg_against": 1.4921
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.2512,
-     "draw": 0.2558,
-     "loss": 0.493,
-     "xg_for": 1.0862,
-     "xg_against": 1.6173
+     "win": 0.2437,
+     "draw": 0.2543,
+     "loss": 0.502,
+     "xg_for": 1.0675,
+     "xg_against": 1.6359
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.2056,
-     "draw": 0.2314,
-     "loss": 0.563,
-     "xg_for": 1.0511,
-     "xg_against": 1.8768
+     "win": 0.2041,
+     "draw": 0.233,
+     "loss": 0.5629,
+     "xg_for": 1.0331,
+     "xg_against": 1.8576
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.403,
-     "draw": 0.2772,
-     "loss": 0.3198,
-     "xg_for": 1.3419,
-     "xg_against": 1.1667
+     "win": 0.3995,
+     "draw": 0.276,
+     "loss": 0.3245,
+     "xg_for": 1.3441,
+     "xg_against": 1.1857
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.1141,
-     "draw": 0.1965,
-     "loss": 0.6894,
-     "xg_for": 0.7286,
-     "xg_against": 2.1037
+     "win": 0.1124,
+     "draw": 0.1947,
+     "loss": 0.6929,
+     "xg_for": 0.7265,
+     "xg_against": 2.1193
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.4523,
-     "draw": 0.268,
-     "loss": 0.2798,
-     "xg_for": 1.4782,
-     "xg_against": 1.1087
+     "win": 0.4335,
+     "draw": 0.2684,
+     "loss": 0.2982,
+     "xg_for": 1.4528,
+     "xg_against": 1.1623
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.1825,
-     "draw": 0.2305,
-     "loss": 0.587,
-     "xg_for": 0.9418,
-     "xg_against": 1.8662
+     "win": 0.1812,
+     "draw": 0.2304,
+     "loss": 0.5884,
+     "xg_for": 0.9359,
+     "xg_against": 1.866
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.3064,
-     "draw": 0.265,
-     "loss": 0.4286,
-     "xg_for": 1.2089,
-     "xg_against": 1.4739
+     "win": 0.3089,
+     "draw": 0.2662,
+     "loss": 0.4249,
+     "xg_for": 1.2081,
+     "xg_against": 1.459
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.263,
-     "draw": 0.2503,
-     "loss": 0.4867,
-     "xg_for": 1.1666,
-     "xg_against": 1.6673
+     "win": 0.2564,
+     "draw": 0.2459,
+     "loss": 0.4977,
+     "xg_for": 1.1723,
+     "xg_against": 1.7186
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.2122,
-     "draw": 0.2291,
-     "loss": 0.5587,
-     "xg_for": 1.0998,
-     "xg_against": 1.909
+     "win": 0.2011,
+     "draw": 0.2241,
+     "loss": 0.5748,
+     "xg_for": 1.0808,
+     "xg_against": 1.9616
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.5039,
-     "draw": 0.2624,
-     "loss": 0.2337,
-     "xg_for": 1.5617,
-     "xg_against": 0.9822
+     "win": 0.5059,
+     "draw": 0.2627,
+     "loss": 0.2314,
+     "xg_for": 1.5594,
+     "xg_against": 0.9717
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.2225,
-     "draw": 0.2457,
-     "loss": 0.5318,
-     "xg_for": 1.0356,
-     "xg_against": 1.7269
+     "win": 0.2159,
+     "draw": 0.2423,
+     "loss": 0.5418,
+     "xg_for": 1.0281,
+     "xg_against": 1.7613
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.4117,
-     "draw": 0.2832,
-     "loss": 0.3052,
-     "xg_for": 1.3132,
-     "xg_against": 1.093
+     "win": 0.4076,
+     "draw": 0.2856,
+     "loss": 0.3068,
+     "xg_for": 1.2906,
+     "xg_against": 1.0833
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.5327,
-     "draw": 0.2474,
-     "loss": 0.2199,
-     "xg_for": 1.7084,
-     "xg_against": 1.0135
+     "win": 0.5399,
+     "draw": 0.2454,
+     "loss": 0.2147,
+     "xg_for": 1.7283,
+     "xg_against": 1.0033
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.3331,
-     "draw": 0.2744,
-     "loss": 0.3925,
-     "xg_for": 1.2181,
-     "xg_against": 1.3442
+     "win": 0.3432,
+     "draw": 0.2737,
+     "loss": 0.3831,
+     "xg_for": 1.2467,
+     "xg_against": 1.3316
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.5354,
-     "draw": 0.2449,
-     "loss": 0.2197,
-     "xg_for": 1.7345,
-     "xg_against": 1.0284
+     "win": 0.5359,
+     "draw": 0.2443,
+     "loss": 0.2199,
+     "xg_for": 1.7413,
+     "xg_against": 1.033
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.2399,
-     "draw": 0.2394,
-     "loss": 0.5207,
-     "xg_for": 1.1519,
-     "xg_against": 1.7959
+     "win": 0.233,
+     "draw": 0.2381,
+     "loss": 0.5289,
+     "xg_for": 1.1319,
+     "xg_against": 1.8111
     }
    ],
    "rating": {
-    "gf": 1.1998,
-    "ga": 1.4718,
-    "sotf": 4.0888,
-    "sota": 4.3875
+    "gf": 1.1968,
+    "ga": 1.4798,
+    "sotf": 4.0425,
+    "sota": 4.4417
    }
   },
   "Hull": {
    "record": {
-    "played": 17,
+    "played": 18,
     "points": 25,
     "wins": 6,
     "draws": 7,
-    "losses": 4,
+    "losses": 5,
     "goals_for": 23,
-    "goals_against": 17
+    "goals_against": 22
    },
    "projection": {
-    "points": 48.3629,
-    "points_low": 40,
-    "points_high": 57,
-    "goals_for": 47.8967,
-    "goals_for_low": 40,
-    "goals_for_high": 56,
-    "goals_against": 50.5259,
-    "goals_against_low": 41,
-    "goals_against_high": 61,
-    "remaining": 21
+    "points": 46.0999,
+    "points_low": 38,
+    "points_high": 55,
+    "goals_for": 46.1473,
+    "goals_for_low": 39,
+    "goals_for_high": 54,
+    "goals_against": 55.3083,
+    "goals_against_low": 46,
+    "goals_against_high": 65,
+    "remaining": 20
    },
    "progression": [
     {
@@ -6987,6 +7107,20 @@
      "goals_against_low": 41,
      "goals_against_high": 61,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-29",
+     "points": 46.0906,
+     "points_low": 38,
+     "points_high": 55,
+     "goals_for": 46.0904,
+     "goals_for_low": 39,
+     "goals_for_high": 54,
+     "goals_against": 55.2099,
+     "goals_against_low": 46,
+     "goals_against_high": 66,
+     "remaining": 20
     }
    ],
    "played": [
@@ -7142,269 +7276,267 @@
      "goals_for": 1,
      "goals_against": 1,
      "result": "D"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-29",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.4168,
-     "draw": 0.2691,
-     "loss": 0.3141,
-     "xg_for": 1.4238,
-     "xg_against": 1.2031
-    },
+     "goals_for": 0,
+     "goals_against": 5,
+     "result": "L"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.3346,
-     "draw": 0.2762,
-     "loss": 0.3892,
-     "xg_for": 1.2098,
-     "xg_against": 1.3252
+     "win": 0.3278,
+     "draw": 0.2758,
+     "loss": 0.3964,
+     "xg_for": 1.1955,
+     "xg_against": 1.3406
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.2463,
-     "draw": 0.2605,
-     "loss": 0.4933,
-     "xg_for": 1.0395,
-     "xg_against": 1.5742
+     "win": 0.2346,
+     "draw": 0.2545,
+     "loss": 0.5109,
+     "xg_for": 1.0305,
+     "xg_against": 1.6359
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.1706,
-     "draw": 0.232,
-     "loss": 0.5974,
-     "xg_for": 0.8725,
-     "xg_against": 1.836
+     "win": 0.1617,
+     "draw": 0.2257,
+     "loss": 0.6126,
+     "xg_for": 0.8611,
+     "xg_against": 1.8914
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.3562,
-     "draw": 0.2672,
-     "loss": 0.3766,
-     "xg_for": 1.3234,
-     "xg_against": 1.3675
+     "win": 0.3533,
+     "draw": 0.2661,
+     "loss": 0.3806,
+     "xg_for": 1.325,
+     "xg_against": 1.3843
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.405,
-     "draw": 0.2638,
-     "loss": 0.3312,
-     "xg_for": 1.4477,
-     "xg_against": 1.2864
+     "win": 0.3976,
+     "draw": 0.2642,
+     "loss": 0.3382,
+     "xg_for": 1.4319,
+     "xg_against": 1.3021
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.1569,
-     "draw": 0.2133,
-     "loss": 0.6299,
-     "xg_for": 0.9071,
-     "xg_against": 2.0252
+     "win": 0.1491,
+     "draw": 0.2081,
+     "loss": 0.6429,
+     "xg_for": 0.8921,
+     "xg_against": 2.0706
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.469,
-     "draw": 0.2667,
-     "loss": 0.2643,
-     "xg_for": 1.5042,
-     "xg_against": 1.0658
+     "win": 0.4615,
+     "draw": 0.268,
+     "loss": 0.2704,
+     "xg_for": 1.4865,
+     "xg_against": 1.0782
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.1339,
-     "draw": 0.1911,
-     "loss": 0.675,
-     "xg_for": 0.9037,
-     "xg_against": 2.2497
+     "win": 0.1223,
+     "draw": 0.1796,
+     "loss": 0.6981,
+     "xg_for": 0.8987,
+     "xg_against": 2.3711
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.1774,
-     "draw": 0.2155,
-     "loss": 0.607,
-     "xg_for": 1.0124,
-     "xg_against": 2.0367
+     "win": 0.1689,
+     "draw": 0.2124,
+     "loss": 0.6187,
+     "xg_for": 0.9848,
+     "xg_against": 2.0612
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.2861,
-     "draw": 0.2653,
-     "loss": 0.4485,
-     "xg_for": 1.1451,
-     "xg_against": 1.4959
+     "win": 0.2602,
+     "draw": 0.2567,
+     "loss": 0.4831,
+     "xg_for": 1.1138,
+     "xg_against": 1.6036
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.1823,
-     "draw": 0.2195,
-     "loss": 0.5982,
-     "xg_for": 1.0118,
-     "xg_against": 1.9945
+     "win": 0.1791,
+     "draw": 0.214,
+     "loss": 0.6069,
+     "xg_for": 1.0325,
+     "xg_against": 2.0587
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.2996,
-     "draw": 0.2476,
-     "loss": 0.4528,
-     "xg_for": 1.3171,
-     "xg_against": 1.6661
+     "win": 0.277,
+     "draw": 0.2421,
+     "loss": 0.4809,
+     "xg_for": 1.281,
+     "xg_against": 1.7506
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.2091,
-     "draw": 0.2257,
-     "loss": 0.5653,
-     "xg_for": 1.1095,
-     "xg_against": 1.9488
+     "win": 0.1947,
+     "draw": 0.2197,
+     "loss": 0.5856,
+     "xg_for": 1.079,
+     "xg_against": 2.0096
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.4992,
-     "draw": 0.2506,
-     "loss": 0.2502,
-     "xg_for": 1.6706,
-     "xg_against": 1.1159
+     "win": 0.4895,
+     "draw": 0.2512,
+     "loss": 0.2593,
+     "xg_for": 1.6599,
+     "xg_against": 1.1462
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.2224,
-     "draw": 0.2421,
-     "loss": 0.5355,
-     "xg_for": 1.0582,
-     "xg_against": 1.7653
+     "win": 0.2123,
+     "draw": 0.2381,
+     "loss": 0.5496,
+     "xg_for": 1.039,
+     "xg_against": 1.8057
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.3418,
-     "draw": 0.2656,
-     "loss": 0.3926,
-     "xg_for": 1.3009,
-     "xg_against": 1.4115
+     "win": 0.3234,
+     "draw": 0.2639,
+     "loss": 0.4127,
+     "xg_for": 1.2652,
+     "xg_against": 1.4599
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.2565,
-     "draw": 0.2706,
-     "loss": 0.4729,
-     "xg_for": 1.0173,
-     "xg_against": 1.4748
+     "win": 0.246,
+     "draw": 0.2692,
+     "loss": 0.4848,
+     "xg_for": 0.9894,
+     "xg_against": 1.4946
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.3925,
-     "draw": 0.2744,
-     "loss": 0.3331,
-     "xg_for": 1.3442,
-     "xg_against": 1.2181
+     "win": 0.3831,
+     "draw": 0.2737,
+     "loss": 0.3432,
+     "xg_for": 1.3316,
+     "xg_against": 1.2467
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.1939,
-     "draw": 0.2309,
-     "loss": 0.5752,
-     "xg_for": 0.9975,
-     "xg_against": 1.8739
+     "win": 0.1802,
+     "draw": 0.2226,
+     "loss": 0.5972,
+     "xg_for": 0.98,
+     "xg_against": 1.9544
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.3036,
-     "draw": 0.2539,
-     "loss": 0.4425,
-     "xg_for": 1.2805,
-     "xg_against": 1.5914
+     "win": 0.2922,
+     "draw": 0.2504,
+     "loss": 0.4575,
+     "xg_for": 1.2699,
+     "xg_against": 1.6429
     }
    ],
    "rating": {
-    "gf": 1.1717,
-    "ga": 1.6095,
-    "sotf": 3.6742,
-    "sota": 5.3014
+    "gf": 1.1541,
+    "ga": 1.6604,
+    "sotf": 3.6491,
+    "sota": 5.3119
    }
   },
   "Ipswich": {
    "record": {
-    "played": 17,
+    "played": 18,
     "points": 13,
     "wins": 3,
     "draws": 4,
-    "losses": 10,
+    "losses": 11,
     "goals_for": 18,
-    "goals_against": 35
+    "goals_against": 39
    },
    "projection": {
-    "points": 32.1148,
-    "points_low": 24,
-    "points_high": 41,
-    "goals_for": 40.8467,
-    "goals_for_low": 33,
-    "goals_for_high": 49,
-    "goals_against": 74.1869,
-    "goals_against_low": 63,
-    "goals_against_high": 86,
-    "remaining": 21
+    "points": 30.6266,
+    "points_low": 23,
+    "points_high": 39,
+    "goals_for": 39.3069,
+    "goals_for_low": 32,
+    "goals_for_high": 47,
+    "goals_against": 77.0323,
+    "goals_against_low": 67,
+    "goals_against_high": 88,
+    "remaining": 20
    },
    "progression": [
     {
@@ -7658,6 +7790,20 @@
      "goals_against_low": 63,
      "goals_against_high": 86,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 30.6266,
+     "points_low": 23,
+     "points_high": 39,
+     "goals_for": 39.3069,
+     "goals_for_low": 32,
+     "goals_for_high": 47,
+     "goals_against": 77.0323,
+     "goals_against_low": 67,
+     "goals_against_high": 88,
+     "remaining": 20
     }
    ],
    "played": [
@@ -7813,269 +7959,267 @@
      "goals_for": 0,
      "goals_against": 0,
      "result": "D"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.2466,
-     "draw": 0.2324,
-     "loss": 0.5211,
-     "xg_for": 1.2347,
-     "xg_against": 1.8794
-    },
+     "goals_for": 0,
+     "goals_against": 4,
+     "result": "L"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.0705,
-     "draw": 0.1452,
-     "loss": 0.7843,
-     "xg_for": 0.6578,
-     "xg_against": 2.5751
+     "win": 0.0669,
+     "draw": 0.1404,
+     "loss": 0.7928,
+     "xg_for": 0.6488,
+     "xg_against": 2.622
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-06",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.441,
-     "draw": 0.2564,
-     "loss": 0.3027,
-     "xg_for": 1.5661,
-     "xg_against": 1.2588
+     "win": 0.434,
+     "draw": 0.2566,
+     "loss": 0.3094,
+     "xg_for": 1.5551,
+     "xg_against": 1.278
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.1774,
-     "draw": 0.2201,
-     "loss": 0.6025,
-     "xg_for": 0.9808,
-     "xg_against": 1.9797
+     "win": 0.1666,
+     "draw": 0.215,
+     "loss": 0.6184,
+     "xg_for": 0.9533,
+     "xg_against": 2.0238
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.3766,
-     "draw": 0.2672,
-     "loss": 0.3562,
-     "xg_for": 1.3675,
-     "xg_against": 1.3234
+     "win": 0.3806,
+     "draw": 0.2661,
+     "loss": 0.3533,
+     "xg_for": 1.3843,
+     "xg_against": 1.325
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.1422,
-     "draw": 0.1932,
-     "loss": 0.6646,
-     "xg_for": 0.9485,
-     "xg_against": 2.2498
+     "win": 0.1414,
+     "draw": 0.1899,
+     "loss": 0.6688,
+     "xg_for": 0.9673,
+     "xg_against": 2.2953
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.2903,
-     "draw": 0.2544,
-     "loss": 0.4554,
-     "xg_for": 1.2335,
-     "xg_against": 1.6015
+     "win": 0.2816,
+     "draw": 0.2535,
+     "loss": 0.4649,
+     "xg_for": 1.2103,
+     "xg_against": 1.6192
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.1342,
-     "draw": 0.2047,
-     "loss": 0.661,
-     "xg_for": 0.8179,
-     "xg_against": 2.0711
+     "win": 0.1285,
+     "draw": 0.2003,
+     "loss": 0.6712,
+     "xg_for": 0.8067,
+     "xg_against": 2.1087
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.1421,
-     "draw": 0.1873,
-     "loss": 0.6706,
-     "xg_for": 0.993,
-     "xg_against": 2.3368
+     "win": 0.1291,
+     "draw": 0.1781,
+     "loss": 0.6929,
+     "xg_for": 0.9652,
+     "xg_against": 2.4268
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.2123,
-     "draw": 0.2352,
-     "loss": 0.5525,
-     "xg_for": 1.0574,
-     "xg_against": 1.8373
+     "win": 0.2055,
+     "draw": 0.2332,
+     "loss": 0.5613,
+     "xg_for": 1.0392,
+     "xg_against": 1.8567
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.1532,
-     "draw": 0.2055,
-     "loss": 0.6413,
-     "xg_for": 0.9351,
-     "xg_against": 2.1138
+     "win": 0.1433,
+     "draw": 0.1985,
+     "loss": 0.6582,
+     "xg_for": 0.9181,
+     "xg_against": 2.1791
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.1009,
-     "draw": 0.1617,
-     "loss": 0.7374,
-     "xg_for": 0.8471,
-     "xg_against": 2.5377
+     "win": 0.0929,
+     "draw": 0.1524,
+     "loss": 0.7548,
+     "xg_for": 0.842,
+     "xg_against": 2.6436
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.3486,
-     "draw": 0.2604,
-     "loss": 0.3911,
-     "xg_for": 1.3572,
-     "xg_against": 1.451
+     "win": 0.3444,
+     "draw": 0.2611,
+     "loss": 0.3945,
+     "xg_for": 1.3415,
+     "xg_against": 1.4517
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.2835,
-     "draw": 0.2658,
-     "loss": 0.4508,
-     "xg_for": 1.1341,
-     "xg_against": 1.4948
+     "win": 0.2799,
+     "draw": 0.2662,
+     "loss": 0.454,
+     "xg_for": 1.12,
+     "xg_against": 1.4947
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.2771,
-     "draw": 0.2406,
-     "loss": 0.4823,
-     "xg_for": 1.2932,
-     "xg_against": 1.768
+     "win": 0.2633,
+     "draw": 0.2384,
+     "loss": 0.4983,
+     "xg_for": 1.2569,
+     "xg_against": 1.802
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.1472,
-     "draw": 0.1956,
-     "loss": 0.6573,
-     "xg_for": 0.9655,
-     "xg_against": 2.232
+     "win": 0.1412,
+     "draw": 0.191,
+     "loss": 0.6678,
+     "xg_for": 0.9569,
+     "xg_against": 2.2774
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.3612,
-     "draw": 0.2672,
-     "loss": 0.3716,
-     "xg_for": 1.3347,
-     "xg_against": 1.3571
+     "win": 0.3358,
+     "draw": 0.264,
+     "loss": 0.4002,
+     "xg_for": 1.2974,
+     "xg_against": 1.4379
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.2199,
-     "draw": 0.2474,
-     "loss": 0.5327,
-     "xg_for": 1.0135,
-     "xg_against": 1.7084
+     "win": 0.2147,
+     "draw": 0.2454,
+     "loss": 0.5399,
+     "xg_for": 1.0033,
+     "xg_against": 1.7283
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.1378,
-     "draw": 0.1888,
-     "loss": 0.6733,
-     "xg_for": 0.949,
-     "xg_against": 2.2974
+     "win": 0.133,
+     "draw": 0.1875,
+     "loss": 0.6796,
+     "xg_for": 0.9226,
+     "xg_against": 2.2981
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.2014,
-     "draw": 0.2404,
-     "loss": 0.5582,
-     "xg_for": 0.9744,
-     "xg_against": 1.7758
+     "win": 0.1931,
+     "draw": 0.2353,
+     "loss": 0.5716,
+     "xg_for": 0.9654,
+     "xg_against": 1.8239
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.3257,
-     "draw": 0.2765,
-     "loss": 0.3978,
-     "xg_for": 1.1858,
-     "xg_against": 1.338
+     "win": 0.3163,
+     "draw": 0.278,
+     "loss": 0.4057,
+     "xg_for": 1.1525,
+     "xg_against": 1.3402
     }
    ],
    "rating": {
-    "gf": 1.0941,
-    "ga": 1.8478,
-    "sotf": 3.574,
-    "sota": 5.2437
+    "gf": 1.0777,
+    "ga": 1.8801,
+    "sotf": 3.5354,
+    "sota": 5.36
    }
   },
   "Leeds": {
    "record": {
-    "played": 17,
-    "points": 27,
-    "wins": 7,
+    "played": 18,
+    "points": 30,
+    "wins": 8,
     "draws": 6,
     "losses": 4,
-    "goals_for": 22,
+    "goals_for": 27,
     "goals_against": 14
    },
    "projection": {
-    "points": 51.3599,
-    "points_low": 43,
-    "points_high": 61,
-    "goals_for": 47.4636,
-    "goals_for_low": 40,
-    "goals_for_high": 56,
-    "goals_against": 46.2614,
-    "goals_against_low": 37,
-    "goals_against_high": 57,
-    "remaining": 21
+    "points": 54.1763,
+    "points_low": 46,
+    "points_high": 63,
+    "goals_for": 52.3617,
+    "goals_for_low": 44,
+    "goals_for_high": 61,
+    "goals_against": 44.4232,
+    "goals_against_low": 36,
+    "goals_against_high": 54,
+    "remaining": 20
    },
    "progression": [
     {
@@ -8329,6 +8473,20 @@
      "goals_against_low": 37,
      "goals_against_high": 56,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-29",
+     "points": 54.1767,
+     "points_low": 45,
+     "points_high": 63,
+     "goals_for": 52.2971,
+     "goals_for_low": 44,
+     "goals_for_high": 61,
+     "goals_against": 44.3311,
+     "goals_against_low": 36,
+     "goals_against_high": 54,
+     "remaining": 20
     }
    ],
    "played": [
@@ -8484,269 +8642,267 @@
      "goals_for": 0,
      "goals_against": 2,
      "result": "L"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-29",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.3141,
-     "draw": 0.2691,
-     "loss": 0.4168,
-     "xg_for": 1.2031,
-     "xg_against": 1.4238
-    },
+     "goals_for": 5,
+     "goals_against": 0,
+     "result": "W"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-01",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.3929,
-     "draw": 0.2812,
-     "loss": 0.326,
-     "xg_for": 1.2971,
-     "xg_against": 1.1577
+     "win": 0.4101,
+     "draw": 0.2797,
+     "loss": 0.3102,
+     "xg_for": 1.3351,
+     "xg_against": 1.1266
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-06",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.1887,
-     "draw": 0.2208,
-     "loss": 0.5905,
-     "xg_for": 1.0382,
-     "xg_against": 1.9879
+     "win": 0.2023,
+     "draw": 0.2266,
+     "loss": 0.5711,
+     "xg_for": 1.0688,
+     "xg_against": 1.9318
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.2349,
-     "draw": 0.246,
-     "loss": 0.5191,
-     "xg_for": 1.0852,
-     "xg_against": 1.723
+     "win": 0.2497,
+     "draw": 0.2486,
+     "loss": 0.5017,
+     "xg_for": 1.1276,
+     "xg_against": 1.6924
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.3147,
-     "draw": 0.2494,
-     "loss": 0.4359,
-     "xg_for": 1.3506,
-     "xg_against": 1.6262
+     "win": 0.3217,
+     "draw": 0.2473,
+     "loss": 0.4311,
+     "xg_for": 1.3902,
+     "xg_against": 1.6407
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.3729,
-     "draw": 0.2649,
-     "loss": 0.3622,
-     "xg_for": 1.3778,
-     "xg_against": 1.3543
+     "win": 0.3949,
+     "draw": 0.2615,
+     "loss": 0.3436,
+     "xg_for": 1.4488,
+     "xg_against": 1.3357
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.357,
-     "draw": 0.266,
-     "loss": 0.377,
-     "xg_for": 1.334,
-     "xg_against": 1.3777
+     "win": 0.3689,
+     "draw": 0.2644,
+     "loss": 0.3667,
+     "xg_for": 1.3731,
+     "xg_against": 1.3683
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.2692,
-     "draw": 0.2734,
-     "loss": 0.4573,
-     "xg_for": 1.0432,
-     "xg_against": 1.4395
+     "win": 0.284,
+     "draw": 0.2761,
+     "loss": 0.4399,
+     "xg_for": 1.0738,
+     "xg_against": 1.4007
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.3105,
-     "draw": 0.2554,
-     "loss": 0.434,
-     "xg_for": 1.2901,
-     "xg_against": 1.5657
+     "win": 0.3385,
+     "draw": 0.2527,
+     "loss": 0.4088,
+     "xg_for": 1.3932,
+     "xg_against": 1.5518
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.2798,
-     "draw": 0.268,
-     "loss": 0.4523,
-     "xg_for": 1.1087,
-     "xg_against": 1.4782
+     "win": 0.2982,
+     "draw": 0.2684,
+     "loss": 0.4335,
+     "xg_for": 1.1623,
+     "xg_against": 1.4528
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.4485,
-     "draw": 0.2653,
-     "loss": 0.2861,
-     "xg_for": 1.4959,
-     "xg_against": 1.1451
+     "win": 0.4831,
+     "draw": 0.2567,
+     "loss": 0.2602,
+     "xg_for": 1.6036,
+     "xg_against": 1.1138
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.2732,
-     "draw": 0.2571,
-     "loss": 0.4698,
-     "xg_for": 1.1567,
-     "xg_against": 1.5898
+     "win": 0.2898,
+     "draw": 0.2583,
+     "loss": 0.4518,
+     "xg_for": 1.2038,
+     "xg_against": 1.5608
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.1996,
-     "draw": 0.2264,
-     "loss": 0.574,
-     "xg_for": 1.0561,
-     "xg_against": 1.9313
+     "win": 0.2134,
+     "draw": 0.2287,
+     "loss": 0.5579,
+     "xg_for": 1.1084,
+     "xg_against": 1.9144
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.3837,
-     "draw": 0.2748,
-     "loss": 0.3415,
-     "xg_for": 1.3254,
-     "xg_against": 1.2358
+     "win": 0.4016,
+     "draw": 0.2703,
+     "loss": 0.3282,
+     "xg_for": 1.3905,
+     "xg_against": 1.2331
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.2055,
-     "draw": 0.2357,
-     "loss": 0.5588,
-     "xg_for": 1.0229,
-     "xg_against": 1.8291
+     "win": 0.2144,
+     "draw": 0.2358,
+     "loss": 0.5497,
+     "xg_for": 1.0635,
+     "xg_against": 1.8317
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.2444,
-     "draw": 0.242,
-     "loss": 0.5136,
-     "xg_for": 1.1522,
-     "xg_against": 1.766
+     "win": 0.2553,
+     "draw": 0.2399,
+     "loss": 0.5048,
+     "xg_for": 1.2127,
+     "xg_against": 1.7872
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.3716,
-     "draw": 0.2672,
-     "loss": 0.3612,
-     "xg_for": 1.3571,
-     "xg_against": 1.3347
+     "win": 0.4002,
+     "draw": 0.264,
+     "loss": 0.3358,
+     "xg_for": 1.4379,
+     "xg_against": 1.2974
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.1809,
-     "draw": 0.2373,
-     "loss": 0.5817,
-     "xg_for": 0.8948,
-     "xg_against": 1.7921
+     "win": 0.1925,
+     "draw": 0.2401,
+     "loss": 0.5673,
+     "xg_for": 0.9345,
+     "xg_against": 1.7726
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.2216,
-     "draw": 0.2301,
-     "loss": 0.5483,
-     "xg_for": 1.1378,
-     "xg_against": 1.9021
+     "win": 0.2316,
+     "draw": 0.2319,
+     "loss": 0.5365,
+     "xg_for": 1.171,
+     "xg_against": 1.8835
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.485,
-     "draw": 0.2635,
-     "loss": 0.2515,
-     "xg_for": 1.5425,
-     "xg_against": 1.0403
+     "win": 0.51,
+     "draw": 0.2569,
+     "loss": 0.233,
+     "xg_for": 1.6132,
+     "xg_against": 1.0105
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.2873,
-     "draw": 0.2586,
-     "loss": 0.4541,
-     "xg_for": 1.194,
-     "xg_against": 1.5611
+     "win": 0.309,
+     "draw": 0.2603,
+     "loss": 0.4307,
+     "xg_for": 1.2498,
+     "xg_against": 1.5174
     }
    ],
    "rating": {
-    "gf": 1.1975,
-    "ga": 1.5685,
-    "sotf": 3.8189,
-    "sota": 4.8522
+    "gf": 1.2545,
+    "ga": 1.545,
+    "sotf": 3.8516,
+    "sota": 4.8094
    }
   },
   "Liverpool": {
    "record": {
-    "played": 17,
-    "points": 30,
-    "wins": 8,
+    "played": 18,
+    "points": 33,
+    "wins": 9,
     "draws": 6,
     "losses": 3,
-    "goals_for": 24,
-    "goals_against": 17
+    "goals_for": 29,
+    "goals_against": 19
    },
    "projection": {
-    "points": 67.2469,
-    "points_low": 58,
-    "points_high": 76,
-    "goals_for": 63.0272,
-    "goals_for_low": 53,
-    "goals_for_high": 75,
-    "goals_against": 42.7947,
-    "goals_against_low": 35,
-    "goals_against_high": 51,
-    "remaining": 21
+    "points": 69.2597,
+    "points_low": 60,
+    "points_high": 78,
+    "goals_for": 67.5215,
+    "goals_for_low": 57,
+    "goals_for_high": 79,
+    "goals_against": 43.4949,
+    "goals_against_low": 36,
+    "goals_against_high": 52,
+    "remaining": 20
    },
    "progression": [
     {
@@ -9000,6 +9156,20 @@
      "goals_against_low": 35,
      "goals_against_high": 51,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 69.2597,
+     "points_low": 60,
+     "points_high": 78,
+     "goals_for": 67.5215,
+     "goals_for_low": 57,
+     "goals_for_high": 79,
+     "goals_against": 43.4949,
+     "goals_against_low": 36,
+     "goals_against_high": 52,
+     "remaining": 20
     }
    ],
    "played": [
@@ -9155,269 +9325,267 @@
      "goals_for": 1,
      "goals_against": 1,
      "result": "D"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.3821,
-     "draw": 0.2462,
-     "loss": 0.3717,
-     "xg_for": 1.5604,
-     "xg_against": 1.5363
-    },
+     "goals_for": 5,
+     "goals_against": 2,
+     "result": "W"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.7408,
-     "draw": 0.1592,
-     "loss": 0.1001,
-     "xg_for": 2.5764,
-     "xg_against": 0.8596
+     "win": 0.7525,
+     "draw": 0.1523,
+     "loss": 0.0952,
+     "xg_for": 2.6635,
+     "xg_against": 0.8669
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.5677,
-     "draw": 0.2321,
-     "loss": 0.2002,
-     "xg_for": 1.8657,
-     "xg_against": 1.0208
+     "win": 0.5812,
+     "draw": 0.2269,
+     "loss": 0.192,
+     "xg_for": 1.9184,
+     "xg_against": 1.0139
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.6515,
-     "draw": 0.1966,
-     "loss": 0.1519,
-     "xg_for": 2.2327,
-     "xg_against": 0.9908
+     "win": 0.6652,
+     "draw": 0.1904,
+     "loss": 0.1444,
+     "xg_for": 2.2977,
+     "xg_against": 0.9847
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.4249,
-     "draw": 0.2397,
-     "loss": 0.3355,
-     "xg_for": 1.7111,
-     "xg_against": 1.5011
+     "win": 0.4258,
+     "draw": 0.238,
+     "loss": 0.3362,
+     "xg_for": 1.7314,
+     "xg_against": 1.5198
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.6125,
-     "draw": 0.2211,
-     "loss": 0.1664,
-     "xg_for": 1.9507,
-     "xg_against": 0.9136
+     "win": 0.6186,
+     "draw": 0.2185,
+     "loss": 0.1628,
+     "xg_for": 1.9741,
+     "xg_against": 0.9091
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.229,
-     "draw": 0.2428,
-     "loss": 0.5282,
-     "xg_for": 1.0822,
-     "xg_against": 1.7584
+     "win": 0.233,
+     "draw": 0.2409,
+     "loss": 0.5261,
+     "xg_for": 1.1113,
+     "xg_against": 1.7785
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.6012,
-     "draw": 0.2138,
-     "loss": 0.185,
-     "xg_for": 2.0721,
-     "xg_against": 1.0688
+     "win": 0.6136,
+     "draw": 0.2077,
+     "loss": 0.1787,
+     "xg_for": 2.1422,
+     "xg_against": 1.0778
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.675,
-     "draw": 0.1911,
-     "loss": 0.1339,
-     "xg_for": 2.2497,
-     "xg_against": 0.9037
+     "win": 0.6981,
+     "draw": 0.1796,
+     "loss": 0.1223,
+     "xg_for": 2.3711,
+     "xg_against": 0.8987
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.4354,
-     "draw": 0.2487,
-     "loss": 0.3158,
-     "xg_for": 1.632,
-     "xg_against": 1.3598
+     "win": 0.4427,
+     "draw": 0.2462,
+     "loss": 0.3111,
+     "xg_for": 1.6673,
+     "xg_against": 1.3656
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.5345,
-     "draw": 0.2275,
-     "loss": 0.238,
-     "xg_for": 1.9402,
-     "xg_against": 1.2356
+     "win": 0.5569,
+     "draw": 0.2181,
+     "loss": 0.225,
+     "xg_for": 2.06,
+     "xg_against": 1.2522
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.7374,
-     "draw": 0.1617,
-     "loss": 0.1009,
-     "xg_for": 2.5377,
-     "xg_against": 0.8471
+     "win": 0.7548,
+     "draw": 0.1524,
+     "loss": 0.0929,
+     "xg_for": 2.6436,
+     "xg_against": 0.842
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.4867,
-     "draw": 0.2503,
-     "loss": 0.263,
-     "xg_for": 1.6673,
-     "xg_against": 1.1666
+     "win": 0.4977,
+     "draw": 0.2459,
+     "loss": 0.2564,
+     "xg_for": 1.7186,
+     "xg_against": 1.1723
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.5444,
-     "draw": 0.2247,
-     "loss": 0.231,
-     "xg_for": 1.9749,
-     "xg_against": 1.2258
+     "win": 0.5543,
+     "draw": 0.2198,
+     "loss": 0.226,
+     "xg_for": 2.0378,
+     "xg_against": 1.2424
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.4604,
-     "draw": 0.2548,
-     "loss": 0.2848,
-     "xg_for": 1.6031,
-     "xg_against": 1.2126
+     "win": 0.4673,
+     "draw": 0.2502,
+     "loss": 0.2824,
+     "xg_for": 1.6536,
+     "xg_against": 1.2372
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.5136,
-     "draw": 0.242,
-     "loss": 0.2444,
-     "xg_for": 1.766,
-     "xg_against": 1.1522
+     "win": 0.5048,
+     "draw": 0.2399,
+     "loss": 0.2553,
+     "xg_for": 1.7872,
+     "xg_against": 1.2127
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.5438,
-     "draw": 0.2206,
-     "loss": 0.2356,
-     "xg_for": 2.0312,
-     "xg_against": 1.2833
+     "win": 0.54,
+     "draw": 0.219,
+     "loss": 0.2409,
+     "xg_for": 2.0555,
+     "xg_against": 1.3239
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.241,
-     "draw": 0.2268,
-     "loss": 0.5323,
-     "xg_for": 1.2557,
-     "xg_against": 1.9506
+     "win": 0.2461,
+     "draw": 0.2278,
+     "loss": 0.5261,
+     "xg_for": 1.271,
+     "xg_against": 1.9382
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.5454,
-     "draw": 0.2294,
-     "loss": 0.2253,
-     "xg_for": 1.9127,
-     "xg_against": 1.1609
+     "win": 0.5484,
+     "draw": 0.226,
+     "loss": 0.2256,
+     "xg_for": 1.9553,
+     "xg_against": 1.1888
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.3384,
-     "draw": 0.252,
-     "loss": 0.4096,
-     "xg_for": 1.399,
-     "xg_against": 1.5599
+     "win": 0.3453,
+     "draw": 0.2504,
+     "loss": 0.4044,
+     "xg_for": 1.4316,
+     "xg_against": 1.5659
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.583,
-     "draw": 0.2201,
-     "loss": 0.1969,
-     "xg_for": 2.0062,
-     "xg_against": 1.0872
+     "win": 0.5842,
+     "draw": 0.2183,
+     "loss": 0.1975,
+     "xg_for": 2.0302,
+     "xg_against": 1.1041
     }
    ],
    "rating": {
-    "gf": 1.7893,
-    "ga": 1.2014,
-    "sotf": 5.4246,
-    "sota": 3.9708
+    "gf": 1.8374,
+    "ga": 1.2134,
+    "sotf": 5.4932,
+    "sota": 4.0162
    }
   },
   "Man City": {
    "record": {
-    "played": 17,
-    "points": 34,
+    "played": 18,
+    "points": 35,
     "wins": 10,
-    "draws": 4,
+    "draws": 5,
     "losses": 3,
     "goals_for": 34,
     "goals_against": 22
    },
    "projection": {
-    "points": 75.7563,
+    "points": 74.7351,
     "points_low": 66,
-    "points_high": 85,
-    "goals_for": 77.1214,
-    "goals_for_low": 66,
-    "goals_for_high": 89,
-    "goals_against": 44.7046,
-    "goals_against_low": 38,
-    "goals_against_high": 53,
-    "remaining": 21
+    "points_high": 83,
+    "goals_for": 74.8215,
+    "goals_for_low": 64,
+    "goals_for_high": 87,
+    "goals_against": 43.4655,
+    "goals_against_low": 36,
+    "goals_against_high": 51,
+    "remaining": 20
    },
    "progression": [
     {
@@ -9671,6 +9839,20 @@
      "goals_against_low": 38,
      "goals_against_high": 52,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-29",
+     "points": 74.7301,
+     "points_low": 66,
+     "points_high": 83,
+     "goals_for": 74.7112,
+     "goals_for_low": 64,
+     "goals_for_high": 86,
+     "goals_against": 43.3977,
+     "goals_against_low": 37,
+     "goals_against_high": 51,
+     "remaining": 20
     }
    ],
    "played": [
@@ -9826,269 +10008,267 @@
      "goals_for": 2,
      "goals_against": 1,
      "result": "W"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-29",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.544,
-     "draw": 0.2418,
-     "loss": 0.2142,
-     "xg_for": 1.766,
-     "xg_against": 1.0235
-    },
+     "goals_for": 0,
+     "goals_against": 0,
+     "result": "D"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-03",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.6626,
-     "draw": 0.1917,
-     "loss": 0.1458,
-     "xg_for": 2.2842,
-     "xg_against": 0.9853
+     "win": 0.6584,
+     "draw": 0.1949,
+     "loss": 0.1468,
+     "xg_for": 2.2408,
+     "xg_against": 0.9679
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-06",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.5905,
-     "draw": 0.2208,
-     "loss": 0.1887,
-     "xg_for": 1.9879,
-     "xg_against": 1.0382
+     "win": 0.5711,
+     "draw": 0.2266,
+     "loss": 0.2023,
+     "xg_for": 1.9318,
+     "xg_against": 1.0688
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.6797,
-     "draw": 0.1904,
-     "loss": 0.1299,
-     "xg_for": 2.2437,
-     "xg_against": 0.8787
+     "win": 0.6761,
+     "draw": 0.1924,
+     "loss": 0.1315,
+     "xg_for": 2.2223,
+     "xg_against": 0.8769
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.4119,
-     "draw": 0.2508,
-     "loss": 0.3373,
-     "xg_for": 1.5748,
-     "xg_against": 1.4055
+     "win": 0.4104,
+     "draw": 0.2535,
+     "loss": 0.3361,
+     "xg_for": 1.5474,
+     "xg_against": 1.38
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.4247,
-     "draw": 0.2596,
-     "loss": 0.3157,
-     "xg_for": 1.5147,
-     "xg_against": 1.2742
+     "win": 0.4223,
+     "draw": 0.2616,
+     "loss": 0.3161,
+     "xg_for": 1.4936,
+     "xg_against": 1.2606
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.563,
-     "draw": 0.2314,
-     "loss": 0.2056,
-     "xg_for": 1.8768,
-     "xg_against": 1.0511
+     "win": 0.5629,
+     "draw": 0.233,
+     "loss": 0.2041,
+     "xg_for": 1.8576,
+     "xg_against": 1.0331
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.5135,
-     "draw": 0.2358,
-     "loss": 0.2507,
-     "xg_for": 1.8371,
-     "xg_against": 1.2251
+     "win": 0.5104,
+     "draw": 0.2387,
+     "loss": 0.2509,
+     "xg_for": 1.8022,
+     "xg_against": 1.2035
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.6236,
-     "draw": 0.2015,
-     "loss": 0.1749,
-     "xg_for": 2.223,
-     "xg_against": 1.1045
+     "win": 0.6218,
+     "draw": 0.203,
+     "loss": 0.1753,
+     "xg_for": 2.2027,
+     "xg_against": 1.0949
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.607,
-     "draw": 0.2155,
-     "loss": 0.1774,
-     "xg_for": 2.0367,
-     "xg_against": 1.0124
+     "win": 0.6187,
+     "draw": 0.2124,
+     "loss": 0.1689,
+     "xg_for": 2.0612,
+     "xg_against": 0.9848
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.6839,
-     "draw": 0.1922,
-     "loss": 0.1239,
-     "xg_for": 2.1958,
-     "xg_against": 0.8232
+     "win": 0.6774,
+     "draw": 0.1974,
+     "loss": 0.1252,
+     "xg_for": 2.1338,
+     "xg_against": 0.8011
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.6766,
-     "draw": 0.1863,
-     "loss": 0.1371,
-     "xg_for": 2.3325,
-     "xg_against": 0.963
+     "win": 0.6765,
+     "draw": 0.1872,
+     "loss": 0.1363,
+     "xg_for": 2.3155,
+     "xg_against": 0.9499
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.6599,
-     "draw": 0.1863,
-     "loss": 0.1537,
-     "xg_for": 2.3948,
-     "xg_against": 1.0878
+     "win": 0.6498,
+     "draw": 0.1916,
+     "loss": 0.1586,
+     "xg_for": 2.327,
+     "xg_against": 1.0772
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.5103,
-     "draw": 0.2375,
-     "loss": 0.2521,
-     "xg_for": 1.8163,
-     "xg_against": 1.218
+     "win": 0.5002,
+     "draw": 0.2417,
+     "loss": 0.2581,
+     "xg_for": 1.765,
+     "xg_against": 1.2098
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.7235,
-     "draw": 0.1666,
-     "loss": 0.1099,
-     "xg_for": 2.5132,
-     "xg_against": 0.8928
+     "win": 0.7241,
+     "draw": 0.1677,
+     "loss": 0.1082,
+     "xg_for": 2.4836,
+     "xg_against": 0.8678
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.4675,
-     "draw": 0.2335,
-     "loss": 0.299,
-     "xg_for": 1.8389,
-     "xg_against": 1.4377
+     "win": 0.4529,
+     "draw": 0.2365,
+     "loss": 0.3106,
+     "xg_for": 1.7869,
+     "xg_against": 1.4507
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.6231,
-     "draw": 0.2058,
-     "loss": 0.1711,
-     "xg_for": 2.1531,
-     "xg_against": 1.046
+     "win": 0.6147,
+     "draw": 0.2094,
+     "loss": 0.1759,
+     "xg_for": 2.1135,
+     "xg_against": 1.0477
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.5323,
-     "draw": 0.2268,
-     "loss": 0.241,
-     "xg_for": 1.9506,
-     "xg_against": 1.2557
+     "win": 0.5261,
+     "draw": 0.2278,
+     "loss": 0.2461,
+     "xg_for": 1.9382,
+     "xg_against": 1.271
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.6733,
-     "draw": 0.1888,
-     "loss": 0.1378,
-     "xg_for": 2.2974,
-     "xg_against": 0.949
+     "win": 0.6796,
+     "draw": 0.1875,
+     "loss": 0.133,
+     "xg_for": 2.2981,
+     "xg_against": 0.9226
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.6139,
-     "draw": 0.2051,
-     "loss": 0.181,
-     "xg_for": 2.1839,
-     "xg_against": 1.1133
+     "win": 0.6246,
+     "draw": 0.2011,
+     "loss": 0.1743,
+     "xg_for": 2.2267,
+     "xg_against": 1.1035
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.6422,
-     "draw": 0.2063,
-     "loss": 0.1516,
-     "xg_for": 2.1001,
-     "xg_against": 0.9197
+     "win": 0.6431,
+     "draw": 0.2078,
+     "loss": 0.149,
+     "xg_for": 2.0736,
+     "xg_against": 0.8935
     }
    ],
    "rating": {
-    "gf": 2.0357,
-    "ga": 1.0697,
-    "sotf": 5.5951,
-    "sota": 3.4311
+    "gf": 2.0051,
+    "ga": 1.0537,
+    "sotf": 5.5262,
+    "sota": 3.4247
    }
   },
   "Man United": {
    "record": {
-    "played": 17,
-    "points": 14,
-    "wins": 3,
+    "played": 18,
+    "points": 17,
+    "wins": 4,
     "draws": 5,
     "losses": 9,
-    "goals_for": 23,
+    "goals_for": 25,
     "goals_against": 35
    },
    "projection": {
-    "points": 44.2777,
-    "points_low": 35,
-    "points_high": 53,
-    "goals_for": 56.2877,
+    "points": 45.5822,
+    "points_low": 37,
+    "points_high": 55,
+    "goals_for": 56.464,
     "goals_for_low": 47,
     "goals_for_high": 66,
-    "goals_against": 66.4579,
-    "goals_against_low": 58,
-    "goals_against_high": 76,
-    "remaining": 21
+    "goals_against": 65.089,
+    "goals_against_low": 56,
+    "goals_against_high": 74,
+    "remaining": 20
    },
    "progression": [
     {
@@ -10342,6 +10522,20 @@
      "goals_against_low": 58,
      "goals_against_high": 76,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 45.5822,
+     "points_low": 37,
+     "points_high": 55,
+     "goals_for": 56.464,
+     "goals_for_low": 47,
+     "goals_for_high": 66,
+     "goals_against": 65.089,
+     "goals_against_low": 56,
+     "goals_against_high": 74,
+     "remaining": 20
     }
    ],
    "played": [
@@ -10497,269 +10691,267 @@
      "goals_for": 2,
      "goals_against": 0,
      "result": "W"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.6024,
-     "draw": 0.218,
-     "loss": 0.1797,
-     "xg_for": 2.0095,
-     "xg_against": 1.0079
-    },
+     "goals_for": 2,
+     "goals_against": 0,
+     "result": "W"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.2363,
-     "draw": 0.2294,
-     "loss": 0.5343,
-     "xg_for": 1.2119,
-     "xg_against": 1.9151
+     "win": 0.2417,
+     "draw": 0.2323,
+     "loss": 0.526,
+     "xg_for": 1.2134,
+     "xg_against": 1.88
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-07",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.424,
-     "draw": 0.2396,
-     "loss": 0.3364,
-     "xg_for": 1.7107,
-     "xg_against": 1.505
+     "win": 0.4306,
+     "draw": 0.2391,
+     "loss": 0.3304,
+     "xg_for": 1.7272,
+     "xg_against": 1.4916
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.272,
-     "draw": 0.2314,
-     "loss": 0.4967,
-     "xg_for": 1.3517,
-     "xg_against": 1.8861
+     "win": 0.2865,
+     "draw": 0.232,
+     "loss": 0.4815,
+     "xg_for": 1.4043,
+     "xg_against": 1.8692
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.3355,
-     "draw": 0.2397,
-     "loss": 0.4249,
-     "xg_for": 1.5011,
-     "xg_against": 1.7111
+     "win": 0.3362,
+     "draw": 0.238,
+     "loss": 0.4258,
+     "xg_for": 1.5198,
+     "xg_against": 1.7314
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Brentford",
      "venue": "Away",
-     "win": 0.2857,
-     "draw": 0.2397,
-     "loss": 0.4746,
-     "xg_for": 1.3326,
-     "xg_against": 1.7721
+     "win": 0.2853,
+     "draw": 0.2395,
+     "loss": 0.4751,
+     "xg_for": 1.3329,
+     "xg_against": 1.7745
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.4211,
-     "draw": 0.2348,
-     "loss": 0.3441,
-     "xg_for": 1.7596,
-     "xg_against": 1.5756
+     "win": 0.4144,
+     "draw": 0.2353,
+     "loss": 0.3503,
+     "xg_for": 1.7422,
+     "xg_against": 1.5894
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.3684,
-     "draw": 0.2485,
-     "loss": 0.383,
-     "xg_for": 1.5069,
-     "xg_against": 1.5403
+     "win": 0.3743,
+     "draw": 0.2498,
+     "loss": 0.3758,
+     "xg_for": 1.5087,
+     "xg_against": 1.512
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.3493,
-     "draw": 0.2567,
-     "loss": 0.3941,
-     "xg_for": 1.3887,
-     "xg_against": 1.4887
+     "win": 0.3531,
+     "draw": 0.2563,
+     "loss": 0.3906,
+     "xg_for": 1.4015,
+     "xg_against": 1.4853
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Arsenal",
      "venue": "Home",
-     "win": 0.252,
-     "draw": 0.2445,
-     "loss": 0.5035,
-     "xg_for": 1.1657,
-     "xg_against": 1.7363
+     "win": 0.2563,
+     "draw": 0.246,
+     "loss": 0.4977,
+     "xg_for": 1.1712,
+     "xg_against": 1.7173
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.4546,
+     "win": 0.465,
      "draw": 0.2528,
-     "loss": 0.2926,
-     "xg_for": 1.6162,
-     "xg_against": 1.2532
+     "loss": 0.2821,
+     "xg_for": 1.626,
+     "xg_against": 1.2172
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.5025,
-     "draw": 0.2489,
-     "loss": 0.2486,
-     "xg_for": 1.6898,
-     "xg_against": 1.1217
+     "win": 0.5056,
+     "draw": 0.2506,
+     "loss": 0.2438,
+     "xg_for": 1.6732,
+     "xg_against": 1.0914
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.1537,
-     "draw": 0.1863,
-     "loss": 0.6599,
-     "xg_for": 1.0878,
-     "xg_against": 2.3948
+     "win": 0.1586,
+     "draw": 0.1916,
+     "loss": 0.6498,
+     "xg_for": 1.0772,
+     "xg_against": 2.327
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.5653,
-     "draw": 0.2257,
-     "loss": 0.2091,
-     "xg_for": 1.9488,
-     "xg_against": 1.1095
+     "win": 0.5856,
+     "draw": 0.2197,
+     "loss": 0.1947,
+     "xg_for": 2.0096,
+     "xg_against": 1.079
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.4823,
-     "draw": 0.2406,
-     "loss": 0.2771,
-     "xg_for": 1.768,
-     "xg_against": 1.2932
+     "win": 0.4983,
+     "draw": 0.2384,
+     "loss": 0.2633,
+     "xg_for": 1.802,
+     "xg_against": 1.2569
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.5375,
-     "draw": 0.2279,
-     "loss": 0.2346,
-     "xg_for": 1.9341,
-     "xg_against": 1.2165
+     "win": 0.5482,
+     "draw": 0.2266,
+     "loss": 0.2252,
+     "xg_for": 1.9474,
+     "xg_against": 1.1822
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.4844,
-     "draw": 0.2383,
-     "loss": 0.2772,
-     "xg_for": 1.795,
-     "xg_against": 1.3122
+     "win": 0.4932,
+     "draw": 0.237,
+     "loss": 0.2698,
+     "xg_for": 1.8157,
+     "xg_against": 1.294
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.3201,
-     "draw": 0.2458,
-     "loss": 0.434,
-     "xg_for": 1.3977,
-     "xg_against": 1.6597
+     "win": 0.3188,
+     "draw": 0.247,
+     "loss": 0.4342,
+     "xg_for": 1.384,
+     "xg_against": 1.6481
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.5483,
-     "draw": 0.2301,
-     "loss": 0.2216,
-     "xg_for": 1.9021,
-     "xg_against": 1.1378
+     "win": 0.5365,
+     "draw": 0.2319,
+     "loss": 0.2316,
+     "xg_for": 1.8835,
+     "xg_against": 1.171
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.3222,
-     "draw": 0.2448,
-     "loss": 0.433,
-     "xg_for": 1.4138,
-     "xg_against": 1.6694
+     "win": 0.3274,
+     "draw": 0.2466,
+     "loss": 0.426,
+     "xg_for": 1.4132,
+     "xg_against": 1.6395
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.5207,
-     "draw": 0.2394,
-     "loss": 0.2399,
-     "xg_for": 1.7959,
-     "xg_against": 1.1519
+     "win": 0.5289,
+     "draw": 0.2381,
+     "loss": 0.233,
+     "xg_for": 1.8111,
+     "xg_against": 1.1319
     }
    ],
    "rating": {
-    "gf": 1.5258,
-    "ga": 1.516,
-    "sotf": 5.3078,
-    "sota": 4.4007
+    "gf": 1.5329,
+    "ga": 1.4932,
+    "sotf": 5.2882,
+    "sota": 4.3346
    }
   },
   "Newcastle": {
    "record": {
-    "played": 17,
-    "points": 25,
+    "played": 18,
+    "points": 26,
     "wins": 7,
-    "draws": 4,
+    "draws": 5,
     "losses": 6,
-    "goals_for": 26,
-    "goals_against": 23
+    "goals_for": 28,
+    "goals_against": 25
    },
    "projection": {
-    "points": 56.5318,
+    "points": 55.6692,
     "points_low": 47,
-    "points_high": 66,
-    "goals_for": 59.7914,
-    "goals_for_low": 50,
+    "points_high": 64,
+    "goals_for": 60.2142,
+    "goals_for_low": 51,
     "goals_for_high": 70,
-    "goals_against": 52.9158,
-    "goals_against_low": 44,
-    "goals_against_high": 62,
-    "remaining": 21
+    "goals_against": 54.0776,
+    "goals_against_low": 46,
+    "goals_against_high": 63,
+    "remaining": 20
    },
    "progression": [
     {
@@ -11013,6 +11205,20 @@
      "goals_against_low": 44,
      "goals_against_high": 62,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 55.6692,
+     "points_low": 47,
+     "points_high": 64,
+     "goals_for": 60.2142,
+     "goals_for_low": 51,
+     "goals_for_high": 70,
+     "goals_against": 54.0776,
+     "goals_against_low": 46,
+     "goals_against_high": 63,
+     "remaining": 20
     }
    ],
    "played": [
@@ -11168,269 +11374,267 @@
      "goals_for": 1,
      "goals_against": 2,
      "result": "L"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.5201,
-     "draw": 0.2432,
-     "loss": 0.2367,
-     "xg_for": 1.7531,
-     "xg_against": 1.1114
-    },
+     "goals_for": 2,
+     "goals_against": 2,
+     "result": "D"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-03",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.3021,
-     "draw": 0.2348,
-     "loss": 0.4631,
-     "xg_for": 1.4369,
-     "xg_against": 1.8185
+     "win": 0.2907,
+     "draw": 0.2316,
+     "loss": 0.4776,
+     "xg_for": 1.4242,
+     "xg_against": 1.8707
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-07",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.3364,
-     "draw": 0.2396,
-     "loss": 0.424,
-     "xg_for": 1.505,
-     "xg_against": 1.7107
+     "win": 0.3304,
+     "draw": 0.2391,
+     "loss": 0.4306,
+     "xg_for": 1.4916,
+     "xg_against": 1.7272
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.5465,
-     "draw": 0.2367,
-     "loss": 0.2169,
-     "xg_for": 1.8234,
-     "xg_against": 1.0693
+     "win": 0.55,
+     "draw": 0.235,
+     "loss": 0.215,
+     "xg_for": 1.8409,
+     "xg_against": 1.0715
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.1685,
-     "draw": 0.2169,
-     "loss": 0.6146,
-     "xg_for": 0.9519,
-     "xg_against": 2.004
+     "win": 0.1677,
+     "draw": 0.2154,
+     "loss": 0.6169,
+     "xg_for": 0.9574,
+     "xg_against": 2.0212
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.3959,
-     "draw": 0.2525,
-     "loss": 0.3516,
-     "xg_for": 1.53,
-     "xg_against": 1.4298
+     "win": 0.3965,
+     "draw": 0.2522,
+     "loss": 0.3513,
+     "xg_for": 1.5335,
+     "xg_against": 1.4313
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.3858,
-     "draw": 0.2679,
-     "loss": 0.3463,
-     "xg_for": 1.3799,
-     "xg_against": 1.2946
+     "win": 0.3847,
+     "draw": 0.2693,
+     "loss": 0.346,
+     "xg_for": 1.3678,
+     "xg_against": 1.2845
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.4503,
-     "draw": 0.2363,
-     "loss": 0.3134,
-     "xg_for": 1.7865,
-     "xg_against": 1.4626
+     "win": 0.438,
+     "draw": 0.2362,
+     "loss": 0.3258,
+     "xg_for": 1.7708,
+     "xg_against": 1.5046
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.1749,
-     "draw": 0.2015,
-     "loss": 0.6236,
-     "xg_for": 1.1045,
-     "xg_against": 2.223
+     "win": 0.1753,
+     "draw": 0.203,
+     "loss": 0.6218,
+     "xg_for": 1.0949,
+     "xg_against": 2.2027
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.4554,
-     "draw": 0.2463,
-     "loss": 0.2983,
-     "xg_for": 1.6823,
-     "xg_against": 1.323
+     "win": 0.4499,
+     "draw": 0.2455,
+     "loss": 0.3046,
+     "xg_for": 1.6845,
+     "xg_against": 1.351
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.3756,
-     "draw": 0.2616,
-     "loss": 0.3628,
-     "xg_for": 1.41,
-     "xg_against": 1.3819
+     "win": 0.3744,
+     "draw": 0.2595,
+     "loss": 0.3661,
+     "xg_for": 1.4246,
+     "xg_against": 1.406
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.347,
-     "draw": 0.2523,
-     "loss": 0.4007,
-     "xg_for": 1.4192,
-     "xg_against": 1.5406
+     "win": 0.3403,
+     "draw": 0.2517,
+     "loss": 0.408,
+     "xg_for": 1.4067,
+     "xg_against": 1.5601
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.574,
-     "draw": 0.2264,
-     "loss": 0.1996,
-     "xg_for": 1.9313,
-     "xg_against": 1.0561
+     "win": 0.5579,
+     "draw": 0.2287,
+     "loss": 0.2134,
+     "xg_for": 1.9144,
+     "xg_against": 1.1084
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Liverpool",
      "venue": "Away",
-     "win": 0.231,
-     "draw": 0.2247,
-     "loss": 0.5444,
-     "xg_for": 1.2258,
-     "xg_against": 1.9749
+     "win": 0.226,
+     "draw": 0.2198,
+     "loss": 0.5543,
+     "xg_for": 1.2424,
+     "xg_against": 2.0378
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Tottenham",
      "venue": "Home",
-     "win": 0.4966,
-     "draw": 0.2398,
-     "loss": 0.2635,
-     "xg_for": 1.7848,
-     "xg_against": 1.2463
+     "win": 0.4965,
+     "draw": 0.2397,
+     "loss": 0.2638,
+     "xg_for": 1.786,
+     "xg_against": 1.2482
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.6573,
-     "draw": 0.1956,
-     "loss": 0.1472,
-     "xg_for": 2.232,
-     "xg_against": 0.9655
+     "win": 0.6678,
+     "draw": 0.191,
+     "loss": 0.1412,
+     "xg_for": 2.2774,
+     "xg_against": 0.9569
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Sunderland",
      "venue": "Away",
-     "win": 0.481,
-     "draw": 0.2526,
-     "loss": 0.2664,
-     "xg_for": 1.641,
-     "xg_against": 1.1633
+     "win": 0.4864,
+     "draw": 0.2518,
+     "loss": 0.2618,
+     "xg_for": 1.6527,
+     "xg_against": 1.1522
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.6605,
-     "draw": 0.193,
-     "loss": 0.1465,
-     "xg_for": 2.2661,
-     "xg_against": 0.9796
+     "win": 0.6646,
+     "draw": 0.1907,
+     "loss": 0.1447,
+     "xg_for": 2.2946,
+     "xg_against": 0.9851
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.2985,
-     "draw": 0.2405,
-     "loss": 0.461,
-     "xg_for": 1.3725,
-     "xg_against": 1.7508
+     "win": 0.3082,
+     "draw": 0.2381,
+     "loss": 0.4537,
+     "xg_for": 1.4273,
+     "xg_against": 1.7693
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.564,
-     "draw": 0.2246,
-     "loss": 0.2114,
-     "xg_for": 1.9638,
-     "xg_against": 1.1292
+     "win": 0.5698,
+     "draw": 0.2231,
+     "loss": 0.2072,
+     "xg_for": 1.9795,
+     "xg_against": 1.1191
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.4425,
-     "draw": 0.2539,
-     "loss": 0.3036,
-     "xg_for": 1.5914,
-     "xg_against": 1.2805
+     "win": 0.4575,
+     "draw": 0.2504,
+     "loss": 0.2922,
+     "xg_for": 1.6429,
+     "xg_against": 1.2699
     }
    ],
    "rating": {
-    "gf": 1.5953,
-    "ga": 1.3912,
-    "sotf": 4.5506,
-    "sota": 4.5458
+    "gf": 1.6014,
+    "ga": 1.4004,
+    "sotf": 4.5874,
+    "sota": 4.6276
    }
   },
   "Nott'm Forest": {
    "record": {
-    "played": 17,
-    "points": 18,
+    "played": 18,
+    "points": 19,
     "wins": 4,
-    "draws": 6,
+    "draws": 7,
     "losses": 7,
-    "goals_for": 17,
-    "goals_against": 23
+    "goals_for": 19,
+    "goals_against": 25
    },
    "projection": {
-    "points": 45.0834,
-    "points_low": 36,
+    "points": 45.2464,
+    "points_low": 37,
     "points_high": 54,
-    "goals_for": 44.1315,
-    "goals_for_low": 36,
-    "goals_for_high": 53,
-    "goals_against": 53.0026,
-    "goals_against_low": 44,
+    "goals_for": 45.3793,
+    "goals_for_low": 37,
+    "goals_for_high": 54,
+    "goals_against": 53.4618,
+    "goals_against_low": 45,
     "goals_against_high": 63,
-    "remaining": 21
+    "remaining": 20
    },
    "progression": [
     {
@@ -11684,6 +11888,20 @@
      "goals_against_low": 44,
      "goals_against_high": 63,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 45.2464,
+     "points_low": 37,
+     "points_high": 54,
+     "goals_for": 45.3793,
+     "goals_for_low": 37,
+     "goals_for_high": 54,
+     "goals_against": 53.4618,
+     "goals_against_low": 45,
+     "goals_against_high": 63,
+     "remaining": 20
     }
    ],
    "played": [
@@ -11839,269 +12057,267 @@
      "goals_for": 0,
      "goals_against": 2,
      "result": "L"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.2367,
-     "draw": 0.2432,
-     "loss": 0.5201,
-     "xg_for": 1.1114,
-     "xg_against": 1.7531
-    },
+     "goals_for": 2,
+     "goals_against": 2,
+     "result": "D"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Fulham",
      "venue": "Home",
-     "win": 0.4519,
-     "draw": 0.2713,
-     "loss": 0.2768,
-     "xg_for": 1.4507,
-     "xg_against": 1.0792
+     "win": 0.4577,
+     "draw": 0.2691,
+     "loss": 0.2732,
+     "xg_for": 1.4743,
+     "xg_against": 1.081
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.4933,
-     "draw": 0.2605,
-     "loss": 0.2463,
-     "xg_for": 1.5742,
-     "xg_against": 1.0395
+     "win": 0.5109,
+     "draw": 0.2545,
+     "loss": 0.2346,
+     "xg_for": 1.6359,
+     "xg_against": 1.0305
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.1299,
-     "draw": 0.1904,
-     "loss": 0.6797,
-     "xg_for": 0.8787,
-     "xg_against": 2.2437
+     "win": 0.1315,
+     "draw": 0.1924,
+     "loss": 0.6761,
+     "xg_for": 0.8769,
+     "xg_against": 2.2223
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.4013,
-     "draw": 0.2685,
-     "loss": 0.3302,
-     "xg_for": 1.4039,
-     "xg_against": 1.2506
+     "win": 0.3972,
+     "draw": 0.268,
+     "loss": 0.3348,
+     "xg_for": 1.4008,
+     "xg_against": 1.2659
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.2321,
-     "draw": 0.236,
-     "loss": 0.5319,
-     "xg_for": 1.1431,
-     "xg_against": 1.8354
+     "win": 0.2242,
+     "draw": 0.2314,
+     "loss": 0.5444,
+     "xg_for": 1.1406,
+     "xg_against": 1.8874
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.3666,
-     "draw": 0.2683,
-     "loss": 0.3651,
-     "xg_for": 1.3385,
-     "xg_against": 1.3353
+     "win": 0.3638,
+     "draw": 0.2661,
+     "loss": 0.3702,
+     "xg_for": 1.3491,
+     "xg_against": 1.363
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.3198,
-     "draw": 0.2772,
-     "loss": 0.403,
-     "xg_for": 1.1667,
-     "xg_against": 1.3419
+     "win": 0.3245,
+     "draw": 0.276,
+     "loss": 0.3995,
+     "xg_for": 1.1857,
+     "xg_against": 1.3441
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.3941,
-     "draw": 0.2567,
-     "loss": 0.3493,
-     "xg_for": 1.4887,
-     "xg_against": 1.3887
+     "win": 0.3906,
+     "draw": 0.2563,
+     "loss": 0.3531,
+     "xg_for": 1.4853,
+     "xg_against": 1.4015
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.3077,
-     "draw": 0.2835,
-     "loss": 0.4088,
-     "xg_for": 1.0979,
-     "xg_against": 1.3067
+     "win": 0.3091,
+     "draw": 0.2846,
+     "loss": 0.4064,
+     "xg_for": 1.0954,
+     "xg_against": 1.296
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.3628,
-     "draw": 0.2616,
-     "loss": 0.3756,
-     "xg_for": 1.3819,
-     "xg_against": 1.41
+     "win": 0.3661,
+     "draw": 0.2595,
+     "loss": 0.3744,
+     "xg_for": 1.406,
+     "xg_against": 1.4246
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.2738,
-     "draw": 0.2596,
-     "loss": 0.4666,
-     "xg_for": 1.142,
-     "xg_against": 1.5641
+     "win": 0.2756,
+     "draw": 0.2593,
+     "loss": 0.4652,
+     "xg_for": 1.1504,
+     "xg_against": 1.5658
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.3545,
-     "draw": 0.2622,
-     "loss": 0.3834,
-     "xg_for": 1.3576,
-     "xg_against": 1.4212
+     "win": 0.3677,
+     "draw": 0.2581,
+     "loss": 0.3742,
+     "xg_for": 1.4213,
+     "xg_against": 1.4357
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.3415,
-     "draw": 0.2748,
-     "loss": 0.3837,
-     "xg_for": 1.2358,
-     "xg_against": 1.3254
+     "win": 0.3282,
+     "draw": 0.2703,
+     "loss": 0.4016,
+     "xg_for": 1.2331,
+     "xg_against": 1.3905
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.2848,
-     "draw": 0.2548,
-     "loss": 0.4604,
-     "xg_for": 1.2126,
-     "xg_against": 1.6031
+     "win": 0.2824,
+     "draw": 0.2502,
+     "loss": 0.4673,
+     "xg_for": 1.2372,
+     "xg_against": 1.6536
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.5288,
-     "draw": 0.2561,
-     "loss": 0.2151,
-     "xg_for": 1.6233,
-     "xg_against": 0.9443
+     "win": 0.5367,
+     "draw": 0.2537,
+     "loss": 0.2097,
+     "xg_for": 1.6457,
+     "xg_against": 0.9349
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.2,
+     "win": 0.2019,
      "draw": 0.2385,
-     "loss": 0.5614,
-     "xg_for": 0.979,
-     "xg_against": 1.7943
+     "loss": 0.5596,
+     "xg_for": 0.9877,
+     "xg_against": 1.7955
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Crystal Palace",
      "venue": "Home",
-     "win": 0.4667,
-     "draw": 0.2598,
-     "loss": 0.2735,
-     "xg_for": 1.5624,
-     "xg_against": 1.1397
+     "win": 0.475,
+     "draw": 0.258,
+     "loss": 0.267,
+     "xg_for": 1.5853,
+     "xg_against": 1.1291
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.1267,
-     "draw": 0.2069,
-     "loss": 0.6663,
-     "xg_for": 0.7573,
-     "xg_against": 2.0226
+     "win": 0.1271,
+     "draw": 0.2056,
+     "loss": 0.6673,
+     "xg_for": 0.7668,
+     "xg_against": 2.0392
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.5582,
-     "draw": 0.2404,
-     "loss": 0.2014,
-     "xg_for": 1.7758,
-     "xg_against": 0.9744
+     "win": 0.5716,
+     "draw": 0.2353,
+     "loss": 0.1931,
+     "xg_for": 1.8239,
+     "xg_against": 0.9654
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.4179,
-     "draw": 0.2661,
-     "loss": 0.3161,
-     "xg_for": 1.45,
-     "xg_against": 1.2294
+     "win": 0.4237,
+     "draw": 0.2637,
+     "loss": 0.3126,
+     "xg_for": 1.478,
+     "xg_against": 1.2358
     }
    ],
    "rating": {
-    "gf": 1.2587,
-    "ga": 1.4081,
-    "sotf": 3.9992,
-    "sota": 4.2527
+    "gf": 1.2698,
+    "ga": 1.4169,
+    "sotf": 4.0892,
+    "sota": 4.2939
    }
   },
   "Sunderland": {
    "record": {
-    "played": 17,
+    "played": 18,
     "points": 17,
     "wins": 4,
     "draws": 5,
-    "losses": 8,
+    "losses": 9,
     "goals_for": 16,
-    "goals_against": 25
+    "goals_against": 27
    },
    "projection": {
-    "points": 38.1101,
-    "points_low": 30,
-    "points_high": 47,
-    "goals_for": 38.7788,
-    "goals_for_low": 32,
-    "goals_for_high": 46,
-    "goals_against": 59.8934,
-    "goals_against_low": 50,
-    "goals_against_high": 71,
-    "remaining": 21
+    "points": 37.0895,
+    "points_low": 29,
+    "points_high": 46,
+    "goals_for": 37.5079,
+    "goals_for_low": 30,
+    "goals_for_high": 45,
+    "goals_against": 60.0533,
+    "goals_against_low": 51,
+    "goals_against_high": 70,
+    "remaining": 20
    },
    "progression": [
     {
@@ -12355,6 +12571,20 @@
      "goals_against_low": 50,
      "goals_against_high": 71,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-30",
+     "points": 37.0895,
+     "points_low": 29,
+     "points_high": 46,
+     "goals_for": 37.5079,
+     "goals_for_low": 30,
+     "goals_for_high": 45,
+     "goals_against": 60.0533,
+     "goals_against_low": 51,
+     "goals_against_high": 70,
+     "remaining": 20
     }
    ],
    "played": [
@@ -12510,269 +12740,267 @@
      "goals_for": 2,
      "goals_against": 0,
      "result": "W"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-30",
      "opponent": "Man United",
      "venue": "Away",
-     "win": 0.1797,
-     "draw": 0.218,
-     "loss": 0.6024,
-     "xg_for": 1.0079,
-     "xg_against": 2.0095
-    },
+     "goals_for": 0,
+     "goals_against": 2,
+     "result": "L"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-02",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.3892,
-     "draw": 0.2762,
-     "loss": 0.3346,
-     "xg_for": 1.3252,
-     "xg_against": 1.2098
+     "win": 0.3964,
+     "draw": 0.2758,
+     "loss": 0.3278,
+     "xg_for": 1.3406,
+     "xg_against": 1.1955
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-05",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.2002,
-     "draw": 0.2321,
-     "loss": 0.5677,
-     "xg_for": 1.0208,
-     "xg_against": 1.8657
+     "win": 0.192,
+     "draw": 0.2269,
+     "loss": 0.5812,
+     "xg_for": 1.0139,
+     "xg_against": 1.9184
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Chelsea",
      "venue": "Away",
-     "win": 0.1563,
-     "draw": 0.2044,
-     "loss": 0.6393,
-     "xg_for": 0.9623,
-     "xg_against": 2.1361
+     "win": 0.1455,
+     "draw": 0.1982,
+     "loss": 0.6563,
+     "xg_for": 0.9347,
+     "xg_against": 2.1897
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Coventry",
      "venue": "Home",
-     "win": 0.4529,
-     "draw": 0.2633,
-     "loss": 0.2838,
-     "xg_for": 1.5177,
-     "xg_against": 1.1507
+     "win": 0.4493,
+     "draw": 0.2643,
+     "loss": 0.2864,
+     "xg_for": 1.506,
+     "xg_against": 1.1531
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Tottenham",
      "venue": "Away",
-     "win": 0.1926,
-     "draw": 0.2356,
-     "loss": 0.5718,
-     "xg_for": 0.9614,
-     "xg_against": 1.8203
+     "win": 0.1888,
+     "draw": 0.2357,
+     "loss": 0.5755,
+     "xg_for": 0.9427,
+     "xg_against": 1.8166
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Aston Villa",
      "venue": "Home",
-     "win": 0.2594,
-     "draw": 0.2518,
-     "loss": 0.4889,
-     "xg_for": 1.1429,
-     "xg_against": 1.6541
+     "win": 0.2628,
+     "draw": 0.2505,
+     "loss": 0.4867,
+     "xg_for": 1.1648,
+     "xg_against": 1.6657
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Hull",
      "venue": "Away",
-     "win": 0.2643,
-     "draw": 0.2667,
-     "loss": 0.469,
-     "xg_for": 1.0658,
-     "xg_against": 1.5042
+     "win": 0.2704,
+     "draw": 0.268,
+     "loss": 0.4615,
+     "xg_for": 1.0782,
+     "xg_against": 1.4865
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Everton",
      "venue": "Home",
-     "win": 0.3382,
-     "draw": 0.2875,
-     "loss": 0.3743,
-     "xg_for": 1.1491,
-     "xg_against": 1.2231
+     "win": 0.3318,
+     "draw": 0.2907,
+     "loss": 0.3775,
+     "xg_for": 1.1162,
+     "xg_against": 1.2093
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.2393,
-     "draw": 0.2531,
-     "loss": 0.5076,
-     "xg_for": 1.0578,
-     "xg_against": 1.6493
+     "win": 0.2392,
+     "draw": 0.2551,
+     "loss": 0.5057,
+     "xg_for": 1.0448,
+     "xg_against": 1.6287
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.2926,
+     "win": 0.2821,
      "draw": 0.2528,
-     "loss": 0.4546,
-     "xg_for": 1.2532,
-     "xg_against": 1.6162
+     "loss": 0.465,
+     "xg_for": 1.2172,
+     "xg_against": 1.626
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.2716,
-     "draw": 0.2608,
-     "loss": 0.4676,
-     "xg_for": 1.1267,
-     "xg_against": 1.5541
+     "win": 0.2618,
+     "draw": 0.2588,
+     "loss": 0.4795,
+     "xg_for": 1.1055,
+     "xg_against": 1.5813
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.0802,
-     "draw": 0.1643,
-     "loss": 0.7555,
-     "xg_for": 0.6375,
-     "xg_against": 2.354
+     "win": 0.0781,
+     "draw": 0.1624,
+     "loss": 0.7595,
+     "xg_for": 0.6284,
+     "xg_against": 2.3658
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Ipswich",
      "venue": "Home",
-     "win": 0.4508,
-     "draw": 0.2658,
-     "loss": 0.2835,
-     "xg_for": 1.4948,
-     "xg_against": 1.1341
+     "win": 0.454,
+     "draw": 0.2662,
+     "loss": 0.2799,
+     "xg_for": 1.4947,
+     "xg_against": 1.12
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.2337,
-     "draw": 0.2624,
-     "loss": 0.5039,
-     "xg_for": 0.9822,
-     "xg_against": 1.5617
+     "win": 0.2314,
+     "draw": 0.2627,
+     "loss": 0.5059,
+     "xg_for": 0.9717,
+     "xg_against": 1.5594
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Nott'm Forest",
      "venue": "Away",
-     "win": 0.2151,
-     "draw": 0.2561,
-     "loss": 0.5288,
-     "xg_for": 0.9443,
-     "xg_against": 1.6233
+     "win": 0.2097,
+     "draw": 0.2537,
+     "loss": 0.5367,
+     "xg_for": 0.9349,
+     "xg_against": 1.6457
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Newcastle",
      "venue": "Home",
-     "win": 0.2664,
-     "draw": 0.2526,
-     "loss": 0.481,
-     "xg_for": 1.1633,
-     "xg_against": 1.641
+     "win": 0.2618,
+     "draw": 0.2518,
+     "loss": 0.4864,
+     "xg_for": 1.1522,
+     "xg_against": 1.6527
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.1338,
-     "draw": 0.2032,
-     "loss": 0.6629,
-     "xg_for": 0.8241,
-     "xg_against": 2.0883
+     "win": 0.1314,
+     "draw": 0.2031,
+     "loss": 0.6655,
+     "xg_for": 0.8094,
+     "xg_against": 2.0831
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Bournemouth",
      "venue": "Home",
-     "win": 0.3027,
-     "draw": 0.2675,
-     "loss": 0.4298,
-     "xg_for": 1.1818,
-     "xg_against": 1.4555
+     "win": 0.2916,
+     "draw": 0.2676,
+     "loss": 0.4408,
+     "xg_for": 1.1479,
+     "xg_against": 1.4687
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Leeds",
      "venue": "Away",
-     "win": 0.2515,
-     "draw": 0.2635,
-     "loss": 0.485,
-     "xg_for": 1.0403,
-     "xg_against": 1.5425
+     "win": 0.233,
+     "draw": 0.2569,
+     "loss": 0.51,
+     "xg_for": 1.0105,
+     "xg_against": 1.6132
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.1516,
-     "draw": 0.2063,
-     "loss": 0.6422,
-     "xg_for": 0.9197,
-     "xg_against": 2.1001
+     "win": 0.149,
+     "draw": 0.2078,
+     "loss": 0.6431,
+     "xg_for": 0.8935,
+     "xg_against": 2.0736
     }
    ],
    "rating": {
-    "gf": 1.0618,
-    "ga": 1.6698,
-    "sotf": 3.4607,
-    "sota": 4.9162
+    "gf": 1.0459,
+    "ga": 1.6747,
+    "sotf": 3.4088,
+    "sota": 4.9025
    }
   },
   "Tottenham": {
    "record": {
-    "played": 17,
-    "points": 23,
+    "played": 18,
+    "points": 24,
     "wins": 6,
-    "draws": 5,
+    "draws": 6,
     "losses": 6,
-    "goals_for": 18,
-    "goals_against": 17
+    "goals_for": 19,
+    "goals_against": 18
    },
    "projection": {
-    "points": 50.7685,
+    "points": 50.4503,
     "points_low": 42,
-    "points_high": 60,
-    "goals_for": 47.432,
+    "points_high": 59,
+    "goals_for": 46.9773,
     "goals_for_low": 39,
-    "goals_for_high": 57,
-    "goals_against": 48.4223,
-    "goals_against_low": 40,
-    "goals_against_high": 58,
-    "remaining": 21
+    "goals_for_high": 56,
+    "goals_against": 47.8617,
+    "goals_against_low": 39,
+    "goals_against_high": 57,
+    "remaining": 20
    },
    "progression": [
     {
@@ -13026,6 +13254,20 @@
      "goals_against_low": 40,
      "goals_against_high": 58,
      "remaining": 21
+    },
+    {
+     "matches_played": 18,
+     "as_of": "2026-12-29",
+     "points": 50.4566,
+     "points_low": 42,
+     "points_high": 59,
+     "goals_for": 46.9165,
+     "goals_for_low": 39,
+     "goals_for_high": 56,
+     "goals_against": 47.7773,
+     "goals_against_low": 39,
+     "goals_against_high": 57,
+     "remaining": 20
     }
    ],
    "played": [
@@ -13181,470 +13423,468 @@
      "goals_for": 1,
      "goals_against": 0,
      "result": "W"
-    }
-   ],
-   "fixtures": [
+    },
     {
      "round": "Matchday 18",
      "date": "2026-12-29",
      "opponent": "Brighton",
      "venue": "Home",
-     "win": 0.3471,
-     "draw": 0.2589,
-     "loss": 0.394,
-     "xg_for": 1.365,
-     "xg_against": 1.4692
-    },
+     "goals_for": 1,
+     "goals_against": 1,
+     "result": "D"
+    }
+   ],
+   "fixtures": [
     {
      "round": "Matchday 19",
      "date": "2027-01-03",
      "opponent": "Man City",
      "venue": "Away",
-     "win": 0.1458,
-     "draw": 0.1917,
-     "loss": 0.6626,
-     "xg_for": 0.9853,
-     "xg_against": 2.2842
+     "win": 0.1468,
+     "draw": 0.1949,
+     "loss": 0.6584,
+     "xg_for": 0.9679,
+     "xg_against": 2.2408
     },
     {
      "round": "Matchday 20",
      "date": "2027-01-06",
      "opponent": "Fulham",
      "venue": "Away",
-     "win": 0.3526,
-     "draw": 0.2681,
-     "loss": 0.3793,
-     "xg_for": 1.3084,
-     "xg_against": 1.3661
+     "win": 0.3548,
+     "draw": 0.2688,
+     "loss": 0.3764,
+     "xg_for": 1.3088,
+     "xg_against": 1.3553
     },
     {
      "round": "Matchday 21",
      "date": "2027-01-16",
      "opponent": "Leeds",
      "venue": "Home",
-     "win": 0.5191,
-     "draw": 0.246,
-     "loss": 0.2349,
-     "xg_for": 1.723,
-     "xg_against": 1.0852
+     "win": 0.5017,
+     "draw": 0.2486,
+     "loss": 0.2497,
+     "xg_for": 1.6924,
+     "xg_against": 1.1276
     },
     {
      "round": "Matchday 22",
      "date": "2027-01-23",
      "opponent": "Crystal Palace",
      "venue": "Away",
-     "win": 0.3633,
-     "draw": 0.2583,
-     "loss": 0.3784,
-     "xg_for": 1.4091,
-     "xg_against": 1.4427
+     "win": 0.3682,
+     "draw": 0.2599,
+     "loss": 0.3719,
+     "xg_for": 1.4073,
+     "xg_against": 1.4155
     },
     {
      "round": "Matchday 23",
      "date": "2027-01-30",
      "opponent": "Sunderland",
      "venue": "Home",
-     "win": 0.5718,
-     "draw": 0.2356,
-     "loss": 0.1926,
-     "xg_for": 1.8203,
-     "xg_against": 0.9614
+     "win": 0.5755,
+     "draw": 0.2357,
+     "loss": 0.1888,
+     "xg_for": 1.8166,
+     "xg_against": 0.9427
     },
     {
      "round": "Matchday 24",
      "date": "2027-02-06",
      "opponent": "Ipswich",
      "venue": "Away",
-     "win": 0.4554,
-     "draw": 0.2544,
-     "loss": 0.2903,
-     "xg_for": 1.6015,
-     "xg_against": 1.2335
+     "win": 0.4649,
+     "draw": 0.2535,
+     "loss": 0.2816,
+     "xg_for": 1.6192,
+     "xg_against": 1.2103
     },
     {
      "round": "Matchday 25",
      "date": "2027-02-10",
      "opponent": "Man City",
      "venue": "Home",
-     "win": 0.2507,
-     "draw": 0.2358,
-     "loss": 0.5135,
-     "xg_for": 1.2251,
-     "xg_against": 1.8371
+     "win": 0.2509,
+     "draw": 0.2387,
+     "loss": 0.5104,
+     "xg_for": 1.2035,
+     "xg_against": 1.8022
     },
     {
      "round": "Matchday 26",
      "date": "2027-02-20",
      "opponent": "Brighton",
      "venue": "Away",
-     "win": 0.223,
-     "draw": 0.2365,
-     "loss": 0.5405,
-     "xg_for": 1.0978,
-     "xg_against": 1.8267
+     "win": 0.2235,
+     "draw": 0.238,
+     "loss": 0.5385,
+     "xg_for": 1.0902,
+     "xg_against": 1.8104
     },
     {
      "round": "Matchday 27",
      "date": "2027-02-27",
      "opponent": "Liverpool",
      "venue": "Home",
-     "win": 0.3158,
-     "draw": 0.2487,
-     "loss": 0.4354,
-     "xg_for": 1.3598,
-     "xg_against": 1.632
+     "win": 0.3111,
+     "draw": 0.2462,
+     "loss": 0.4427,
+     "xg_for": 1.3656,
+     "xg_against": 1.6673
     },
     {
      "round": "Matchday 28",
      "date": "2027-03-03",
      "opponent": "Bournemouth",
      "venue": "Away",
-     "win": 0.3015,
-     "draw": 0.2549,
-     "loss": 0.4436,
-     "xg_for": 1.2661,
-     "xg_against": 1.583
+     "win": 0.2952,
+     "draw": 0.2552,
+     "loss": 0.4496,
+     "xg_for": 1.2435,
+     "xg_against": 1.5871
     },
     {
      "round": "Matchday 29",
      "date": "2027-03-13",
      "opponent": "Nott'm Forest",
      "venue": "Home",
-     "win": 0.4666,
-     "draw": 0.2596,
-     "loss": 0.2738,
-     "xg_for": 1.5641,
-     "xg_against": 1.142
+     "win": 0.4652,
+     "draw": 0.2593,
+     "loss": 0.2756,
+     "xg_for": 1.5658,
+     "xg_against": 1.1504
     },
     {
      "round": "Matchday 30",
      "date": "2027-03-20",
      "opponent": "Everton",
      "venue": "Away",
-     "win": 0.3393,
-     "draw": 0.2747,
-     "loss": 0.386,
-     "xg_for": 1.2311,
-     "xg_against": 1.3303
+     "win": 0.338,
+     "draw": 0.2776,
+     "loss": 0.3844,
+     "xg_for": 1.2091,
+     "xg_against": 1.3067
     },
     {
      "round": "Matchday 31",
      "date": "2027-04-10",
      "opponent": "Brentford",
      "venue": "Home",
-     "win": 0.4031,
-     "draw": 0.2572,
-     "loss": 0.3397,
-     "xg_for": 1.5009,
-     "xg_against": 1.3595
+     "win": 0.3971,
+     "draw": 0.2573,
+     "loss": 0.3456,
+     "xg_for": 1.4891,
+     "xg_against": 1.3744
     },
     {
      "round": "Matchday 32",
      "date": "2027-04-17",
      "opponent": "Newcastle",
      "venue": "Away",
-     "win": 0.2635,
-     "draw": 0.2398,
-     "loss": 0.4966,
-     "xg_for": 1.2463,
-     "xg_against": 1.7848
+     "win": 0.2638,
+     "draw": 0.2397,
+     "loss": 0.4965,
+     "xg_for": 1.2482,
+     "xg_against": 1.786
     },
     {
      "round": "Matchday 33",
      "date": "2027-04-24",
      "opponent": "Hull",
      "venue": "Home",
-     "win": 0.5355,
-     "draw": 0.2421,
-     "loss": 0.2224,
-     "xg_for": 1.7653,
-     "xg_against": 1.0582
+     "win": 0.5496,
+     "draw": 0.2381,
+     "loss": 0.2123,
+     "xg_for": 1.8057,
+     "xg_against": 1.039
     },
     {
      "round": "Matchday 34",
      "date": "2027-05-01",
      "opponent": "Arsenal",
      "venue": "Away",
-     "win": 0.1416,
-     "draw": 0.2074,
-     "loss": 0.651,
-     "xg_for": 0.8492,
-     "xg_against": 2.0592
+     "win": 0.1413,
+     "draw": 0.2076,
+     "loss": 0.6511,
+     "xg_for": 0.8463,
+     "xg_against": 2.0561
     },
     {
      "round": "Matchday 35",
      "date": "2027-05-08",
      "opponent": "Chelsea",
      "venue": "Home",
-     "win": 0.3967,
-     "draw": 0.246,
-     "loss": 0.3573,
-     "xg_for": 1.5939,
-     "xg_against": 1.5028
+     "win": 0.3844,
+     "draw": 0.2462,
+     "loss": 0.3693,
+     "xg_for": 1.5654,
+     "xg_against": 1.5306
     },
     {
      "round": "Matchday 36",
      "date": "2027-05-15",
      "opponent": "Coventry",
      "venue": "Away",
-     "win": 0.4574,
-     "draw": 0.2521,
-     "loss": 0.2906,
-     "xg_for": 1.626,
-     "xg_against": 1.2516
+     "win": 0.4599,
+     "draw": 0.2518,
+     "loss": 0.2883,
+     "xg_for": 1.6314,
+     "xg_against": 1.2461
     },
     {
      "round": "Matchday 37",
      "date": "2027-05-23",
      "opponent": "Man United",
      "venue": "Home",
-     "win": 0.433,
-     "draw": 0.2448,
-     "loss": 0.3222,
-     "xg_for": 1.6694,
-     "xg_against": 1.4138
+     "win": 0.426,
+     "draw": 0.2466,
+     "loss": 0.3274,
+     "xg_for": 1.6395,
+     "xg_against": 1.4132
     },
     {
      "round": "Matchday 38",
      "date": "2027-05-30",
      "opponent": "Aston Villa",
      "venue": "Away",
-     "win": 0.2562,
-     "draw": 0.2389,
-     "loss": 0.5049,
-     "xg_for": 1.2244,
-     "xg_against": 1.799
+     "win": 0.2648,
+     "draw": 0.2385,
+     "loss": 0.4967,
+     "xg_for": 1.2618,
+     "xg_against": 1.7999
     }
    ],
    "rating": {
-    "gf": 1.3999,
-    "ga": 1.4376,
-    "sotf": 4.5754,
-    "sota": 4.1933
+    "gf": 1.3939,
+    "ga": 1.4311,
+    "sotf": 4.5517,
+    "sota": 4.2054
    }
   }
  },
  "table": [
   {
    "club": "Arsenal",
-   "played": 17,
-   "points": 38,
-   "goal_difference": 14,
-   "projected_points": 80.3274,
-   "points_low": 71,
-   "points_high": 88,
-   "projected_goals_for": 69.2087,
-   "projected_goals_against": 34.4417
+   "played": 18,
+   "points": 41,
+   "goal_difference": 15,
+   "projected_points": 81.463,
+   "points_low": 73,
+   "points_high": 89,
+   "projected_goals_for": 69.7382,
+   "projected_goals_against": 34.5908
   },
   {
    "club": "Man City",
-   "played": 17,
-   "points": 34,
+   "played": 18,
+   "points": 35,
    "goal_difference": 12,
-   "projected_points": 75.7563,
+   "projected_points": 74.7351,
    "points_low": 66,
-   "points_high": 85,
-   "projected_goals_for": 77.1214,
-   "projected_goals_against": 44.7046
-  },
-  {
-   "club": "Brighton",
-   "played": 17,
-   "points": 33,
-   "goal_difference": 25,
-   "projected_points": 67.8432,
-   "points_low": 58,
-   "points_high": 77,
-   "projected_goals_for": 71.0938,
-   "projected_goals_against": 36.9273
+   "points_high": 83,
+   "projected_goals_for": 74.8215,
+   "projected_goals_against": 43.4655
   },
   {
    "club": "Liverpool",
-   "played": 17,
-   "points": 30,
-   "goal_difference": 7,
-   "projected_points": 67.2469,
-   "points_low": 58,
-   "points_high": 76,
-   "projected_goals_for": 63.0272,
-   "projected_goals_against": 42.7947
+   "played": 18,
+   "points": 33,
+   "goal_difference": 10,
+   "projected_points": 69.2597,
+   "points_low": 60,
+   "points_high": 78,
+   "projected_goals_for": 67.5215,
+   "projected_goals_against": 43.4949
   },
   {
-   "club": "Aston Villa",
-   "played": 17,
-   "points": 28,
-   "goal_difference": 8,
-   "projected_points": 59.7768,
-   "points_low": 50,
-   "points_high": 69,
-   "projected_goals_for": 64.8271,
-   "projected_goals_against": 52.4612
+   "club": "Brighton",
+   "played": 18,
+   "points": 34,
+   "goal_difference": 25,
+   "projected_points": 67.3029,
+   "points_low": 58,
+   "points_high": 76,
+   "projected_goals_for": 70.4974,
+   "projected_goals_against": 36.5791
   },
   {
    "club": "Chelsea",
-   "played": 17,
-   "points": 26,
-   "goal_difference": 3,
-   "projected_points": 58.2715,
-   "points_low": 49,
-   "points_high": 68,
-   "projected_goals_for": 68.5034,
-   "projected_goals_against": 60.3025
+   "played": 18,
+   "points": 29,
+   "goal_difference": 7,
+   "projected_points": 60.1955,
+   "points_low": 51,
+   "points_high": 69,
+   "projected_goals_for": 71.478,
+   "projected_goals_against": 58.7327
   },
   {
    "club": "Brentford",
-   "played": 17,
-   "points": 26,
-   "goal_difference": 12,
-   "projected_points": 57.6734,
+   "played": 18,
+   "points": 29,
+   "goal_difference": 14,
+   "projected_points": 59.3119,
+   "points_low": 50,
+   "points_high": 68,
+   "projected_goals_for": 63.4462,
+   "projected_goals_against": 45.2831
+  },
+  {
+   "club": "Aston Villa",
+   "played": 18,
+   "points": 28,
+   "goal_difference": 5,
+   "projected_points": 57.8393,
    "points_low": 49,
    "points_high": 67,
-   "projected_goals_for": 61.6279,
-   "projected_goals_against": 45.5249
+   "projected_goals_for": 65.4297,
+   "projected_goals_against": 56.9614
   },
   {
    "club": "Newcastle",
-   "played": 17,
-   "points": 25,
+   "played": 18,
+   "points": 26,
    "goal_difference": 3,
-   "projected_points": 56.5318,
+   "projected_points": 55.6692,
    "points_low": 47,
-   "points_high": 66,
-   "projected_goals_for": 59.7914,
-   "projected_goals_against": 52.9158
-  },
-  {
-   "club": "Bournemouth",
-   "played": 17,
-   "points": 23,
-   "goal_difference": -1,
-   "projected_points": 51.6882,
-   "points_low": 43,
-   "points_high": 61,
-   "projected_goals_for": 51.8206,
-   "projected_goals_against": 53.1286
+   "points_high": 64,
+   "projected_goals_for": 60.2142,
+   "projected_goals_against": 54.0776
   },
   {
    "club": "Leeds",
-   "played": 17,
-   "points": 27,
-   "goal_difference": 8,
-   "projected_points": 51.3599,
-   "points_low": 43,
-   "points_high": 61,
-   "projected_goals_for": 47.4636,
-   "projected_goals_against": 46.2614
+   "played": 18,
+   "points": 30,
+   "goal_difference": 13,
+   "projected_points": 54.1763,
+   "points_low": 46,
+   "points_high": 63,
+   "projected_goals_for": 52.3617,
+   "projected_goals_against": 44.4232
+  },
+  {
+   "club": "Bournemouth",
+   "played": 18,
+   "points": 26,
+   "goal_difference": 1,
+   "projected_points": 53.7343,
+   "points_low": 45,
+   "points_high": 63,
+   "projected_goals_for": 52.7231,
+   "projected_goals_against": 51.3976
   },
   {
    "club": "Tottenham",
-   "played": 17,
-   "points": 23,
+   "played": 18,
+   "points": 24,
    "goal_difference": 1,
-   "projected_points": 50.7685,
+   "projected_points": 50.4503,
    "points_low": 42,
-   "points_high": 60,
-   "projected_goals_for": 47.432,
-   "projected_goals_against": 48.4223
+   "points_high": 59,
+   "projected_goals_for": 46.9773,
+   "projected_goals_against": 47.8617
   },
   {
    "club": "Hull",
-   "played": 17,
+   "played": 18,
    "points": 25,
-   "goal_difference": 6,
-   "projected_points": 48.3629,
-   "points_low": 40,
-   "points_high": 57,
-   "projected_goals_for": 47.8967,
-   "projected_goals_against": 50.5259
-  },
-  {
-   "club": "Nott'm Forest",
-   "played": 17,
-   "points": 18,
-   "goal_difference": -6,
-   "projected_points": 45.0834,
-   "points_low": 36,
-   "points_high": 54,
-   "projected_goals_for": 44.1315,
-   "projected_goals_against": 53.0026
+   "goal_difference": 1,
+   "projected_points": 46.0999,
+   "points_low": 38,
+   "points_high": 55,
+   "projected_goals_for": 46.1473,
+   "projected_goals_against": 55.3083
   },
   {
    "club": "Man United",
-   "played": 17,
-   "points": 14,
-   "goal_difference": -12,
-   "projected_points": 44.2777,
-   "points_low": 35,
-   "points_high": 53,
-   "projected_goals_for": 56.2877,
-   "projected_goals_against": 66.4579
+   "played": 18,
+   "points": 17,
+   "goal_difference": -10,
+   "projected_points": 45.5822,
+   "points_low": 37,
+   "points_high": 55,
+   "projected_goals_for": 56.464,
+   "projected_goals_against": 65.089
+  },
+  {
+   "club": "Nott'm Forest",
+   "played": 18,
+   "points": 19,
+   "goal_difference": -6,
+   "projected_points": 45.2464,
+   "points_low": 37,
+   "points_high": 54,
+   "projected_goals_for": 45.3793,
+   "projected_goals_against": 53.4618
   },
   {
    "club": "Everton",
-   "played": 17,
-   "points": 18,
+   "played": 18,
+   "points": 19,
    "goal_difference": -7,
-   "projected_points": 43.7539,
+   "projected_points": 43.8125,
    "points_low": 35,
    "points_high": 53,
-   "projected_goals_for": 43.0098,
-   "projected_goals_against": 54.6296
+   "projected_goals_for": 41.7043,
+   "projected_goals_against": 52.6216
   },
   {
    "club": "Sunderland",
-   "played": 17,
+   "played": 18,
    "points": 17,
-   "goal_difference": -9,
-   "projected_points": 38.1101,
-   "points_low": 30,
-   "points_high": 47,
-   "projected_goals_for": 38.7788,
-   "projected_goals_against": 59.8934
-  },
-  {
-   "club": "Crystal Palace",
-   "played": 17,
-   "points": 13,
-   "goal_difference": -16,
-   "projected_points": 38.0562,
+   "goal_difference": -11,
+   "projected_points": 37.0895,
    "points_low": 29,
-   "points_high": 47,
-   "projected_goals_for": 50.3087,
-   "projected_goals_against": 72.7915
+   "points_high": 46,
+   "projected_goals_for": 37.5079,
+   "projected_goals_against": 60.0533
   },
   {
    "club": "Fulham",
-   "played": 17,
+   "played": 18,
    "points": 13,
-   "goal_difference": -12,
-   "projected_points": 37.9939,
+   "goal_difference": -13,
+   "projected_points": 36.991,
    "points_low": 29,
-   "points_high": 47,
-   "projected_goals_for": 40.5529,
-   "projected_goals_against": 58.5265
+   "points_high": 46,
+   "projected_goals_for": 40.6022,
+   "projected_goals_against": 59.0775
+  },
+  {
+   "club": "Crystal Palace",
+   "played": 18,
+   "points": 13,
+   "goal_difference": -18,
+   "projected_points": 36.3104,
+   "points_low": 28,
+   "points_high": 45,
+   "projected_goals_for": 48.5323,
+   "projected_goals_against": 73.6222
   },
   {
    "club": "Coventry",
-   "played": 17,
+   "played": 18,
    "points": 16,
-   "goal_difference": -19,
-   "projected_points": 34.7318,
-   "points_low": 27,
-   "points_high": 44,
-   "projected_goals_for": 40.9116,
-   "projected_goals_against": 76.7422
+   "goal_difference": -21,
+   "projected_points": 33.5318,
+   "points_low": 26,
+   "points_high": 42,
+   "projected_goals_for": 40.7453,
+   "projected_goals_against": 78.4648
   },
   {
    "club": "Ipswich",
-   "played": 17,
+   "played": 18,
    "points": 13,
-   "goal_difference": -17,
-   "projected_points": 32.1148,
-   "points_low": 24,
-   "points_high": 41,
-   "projected_goals_for": 40.8467,
-   "projected_goals_against": 74.1869
+   "goal_difference": -21,
+   "projected_points": 30.6266,
+   "points_low": 23,
+   "points_high": 39,
+   "projected_goals_for": 39.3069,
+   "projected_goals_against": 77.0323
   }
  ],
- "results_through": "2026-12-27"
+ "results_through": "2026-12-30"
 }

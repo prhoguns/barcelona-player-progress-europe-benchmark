@@ -17491,6 +17491,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-20,Man United,league,Piero Hincapié,Piero Hincapié,32,False,False,True,premier-league,2026,Arsenal
 2026-12-20,Man United,league,Kai Havertz,Kai Havertz,49,False,False,True,premier-league,2026,Arsenal
 2026-12-27,Crystal Palace,league,Kai Havertz,Kai Havertz,71,False,False,True,premier-league,2026,Arsenal
+2026-12-30,Fulham,league,Piero Hincapié,Piero Hincapié,20,False,False,True,premier-league,2026,Arsenal
+2026-12-30,Fulham,league,Christos Tzolis,Christos Tzolis,41,False,False,True,premier-league,2026,Arsenal
 2026-08-01,Girona,Pre-season and friendlies,Kai Havertz,Kai Havertz,16,False,False,False,premier-league,2026,Arsenal
 2026-08-01,Girona,Pre-season and friendlies,Christos Tzolis,Christos Tzolis,30,False,False,False,premier-league,2026,Arsenal
 2026-08-01,Girona,Pre-season and friendlies,Max Dowman,Max Dowman,53,False,False,False,premier-league,2026,Arsenal
@@ -17549,6 +17551,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-21,Chelsea,league,"Alysson (footballer, born 2006)",Alysson,37,False,False,True,premier-league,2026,Aston Villa
 2026-12-26,Leeds,league,Nicolas Jackson,Nicolas Jackson,16,False,False,True,premier-league,2026,Aston Villa
 2026-12-26,Leeds,league,"Ilia Gruev (footballer, born 2000)",Ilia Gruev,28,False,True,True,premier-league,2026,Aston Villa
+2026-12-30,Liverpool,league,Pau Torres,Pau Torres,21,False,False,True,premier-league,2026,Aston Villa
+2026-12-30,Liverpool,league,John McGinn,John McGinn,26,True,False,True,premier-league,2026,Aston Villa
 2026-07-21,Walsall,Pre-season and friendlies,Brian Madjo,Brian Madjo,24,False,False,False,premier-league,2026,Aston Villa
 2026-07-21,Walsall,Pre-season and friendlies,Brian Madjo,Brian Madjo,44,False,False,False,premier-league,2026,Aston Villa
 2026-07-21,Walsall,Pre-season and friendlies,George Hemmings,George Hemmings,42,False,False,False,premier-league,2026,Aston Villa
@@ -17607,6 +17611,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-11-29,Fulham,league,Justin Kluivert,Justin Kluivert,62,False,False,True,premier-league,2026,Bournemouth
 2026-12-13,Arsenal,league,"James Hill (footballer, born 2002)",James Hill,32,False,False,True,premier-league,2026,Bournemouth
 2026-12-19,Coventry,league,António Silva (footballer),António Silva,45+1,False,False,True,premier-league,2026,Bournemouth
+2026-12-30,Crystal Palace,league,David Brooks (footballer),David Brooks,72,False,False,True,premier-league,2026,Bournemouth
+2026-12-30,Crystal Palace,league,Justin Kluivert,Justin Kluivert,90+2,True,False,True,premier-league,2026,Bournemouth
 2026-07-24,FC St. Pauli {{fbaicon|GER}},Pre-season and friendlies,Ben Gannon-Doak,Ben Gannon-Doak,25,False,False,False,premier-league,2026,Bournemouth
 2026-07-24,FC St. Pauli {{fbaicon|GER}},Pre-season and friendlies,William,William,39,False,False,False,premier-league,2026,Bournemouth
 2026-07-24,FC St. Pauli {{fbaicon|GER}},Pre-season and friendlies,Daniel Jebbison,Daniel Jebbison,48,False,False,False,premier-league,2026,Bournemouth
@@ -17682,6 +17688,9 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-12,Fulham,league,Jaidon Anthony,Jaidon Anthony,5,False,False,True,premier-league,2026,Brentford
 2026-12-12,Fulham,league,Keane Lewis-Potter,Keane Lewis-Potter,12,False,False,True,premier-league,2026,Brentford
 2026-12-19,Newcastle,league,Dango Ouattara,Dango Ouattara,4,False,False,True,premier-league,2026,Brentford
+2026-12-30,Coventry,league,Jaidon Anthony,Jaidon Anthony,5,False,False,True,premier-league,2026,Brentford
+2026-12-30,Coventry,league,Igor Thiago,Igor Thiago,45,True,False,True,premier-league,2026,Brentford
+2026-12-30,Coventry,league,"Fábio Carvalho (footballer, born 2002)",Fábio Carvalho,87,False,False,True,premier-league,2026,Brentford
 2026-07-15,AFC Wimbledon,Pre-season and friendlies,Iwan Morgan,Iwan Morgan,40,False,False,False,premier-league,2026,Brentford
 2026-07-15,AFC Wimbledon,Pre-season and friendlies,Mikkel Damsgaard,Mikkel Damsgaard,75,False,False,False,premier-league,2026,Brentford
 2026-08-05,Wycombe Wanderers,Pre-season and friendlies,Mikkel Damsgaard,Mikkel Damsgaard,25,False,False,False,premier-league,2026,Brentford
@@ -17748,6 +17757,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-26,Fulham,league,Jack Hinshelwood,Jack Hinshelwood,50,False,False,True,premier-league,2026,Brighton
 2026-12-26,Fulham,league,Charalampos Kostoulas,Charalampos Kostoulas,57,False,False,True,premier-league,2026,Brighton
 2026-12-26,Fulham,league,Yasin Ayari,Yasin Ayari,90,False,False,True,premier-league,2026,Brighton
+2026-12-29,Tottenham,league,Charalampos Kostoulas,Charalampos Kostoulas,33,False,False,True,premier-league,2026,Brighton
 2026-07-18,Wycombe Wanderers,Pre-season and friendlies,Charalampos Kostoulas,Charalampos Kostoulas,15,False,False,False,premier-league,2026,Brighton
 2026-07-18,Wycombe Wanderers,Pre-season and friendlies,Charalampos Kostoulas,Charalampos Kostoulas,25,False,False,False,premier-league,2026,Brighton
 2026-07-18,Wycombe Wanderers,Pre-season and friendlies,"Ibrahim Osman (footballer, born 2004)",Ibrahim Osman,35,False,False,False,premier-league,2026,Brighton
@@ -17760,7 +17770,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-08,Roma,Pre-season and friendlies,Yasin Ayari,Yasin Ayari,40,False,False,False,premier-league,2026,Brighton
 2026-08-08,Roma,Pre-season and friendlies,Yasin Ayari,Yasin Ayari,49,False,False,False,premier-league,2026,Brighton
 2026-08-15,Bologna,Pre-season and friendlies,Jack Hinshelwood,Jack Hinshelwood,59,False,False,False,premier-league,2026,Brighton
-2026-12-29,Tottenham Hotspur,Premier League,Charalampos Kostoulas,Charalampos Kostoulas,33,False,False,False,premier-league,2026,Brighton
 2026-09-16,Manchester United,EFL Cup,Charalampos Kostoulas,Charalampos Kostoulas,45+1,False,False,False,premier-league,2026,Brighton
 2026-09-16,Manchester United,EFL Cup,Pascal Groß,Pascal Groß,65,False,False,False,premier-league,2026,Brighton
 2026-09-16,Manchester United,EFL Cup,Maxim De Cuyper,Maxim De Cuyper,69,False,False,False,premier-league,2026,Brighton
@@ -17815,6 +17824,10 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-27,Coventry,league,"João Pedro (footballer, born 2001)",João Pedro,7,False,False,True,premier-league,2026,Chelsea
 2026-12-27,Coventry,league,"João Pedro (footballer, born 2001)",João Pedro,56,False,False,True,premier-league,2026,Chelsea
 2026-12-27,Coventry,league,"João Pedro (footballer, born 2001)",João Pedro,62,False,False,True,premier-league,2026,Chelsea
+2026-12-30,Ipswich,league,Moisés Caicedo,Moisés Caicedo,37,False,False,True,premier-league,2026,Chelsea
+2026-12-30,Ipswich,league,Moisés Caicedo,Moisés Caicedo,50,False,False,True,premier-league,2026,Chelsea
+2026-12-30,Ipswich,league,Morgan Rogers,Morgan Rogers,78,False,False,True,premier-league,2026,Chelsea
+2026-12-30,Ipswich,league,"João Pedro (footballer, born 2001)",João Pedro,83,False,False,True,premier-league,2026,Chelsea
 2026-07-28,Western Sydney Wanderers,Pre-season and friendlies,Dastan Satpayev,Dastan Satpayev,6,False,False,False,premier-league,2026,Chelsea
 2026-07-28,Western Sydney Wanderers,Pre-season and friendlies,Dário Essugo,Dário Essugo,38,False,False,False,premier-league,2026,Chelsea
 2026-07-28,Western Sydney Wanderers,Pre-season and friendlies,Jamie Gittens,Jamie Gittens,66,False,False,False,premier-league,2026,Chelsea
@@ -17858,6 +17871,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-05,Man United,league,Jack Rudoni,Jack Rudoni,53,True,False,True,premier-league,2026,Coventry
 2026-12-19,Bournemouth,league,Tatsuhiro Sakamoto,Tatsuhiro Sakamoto,89,False,False,True,premier-league,2026,Coventry
 2026-12-27,Chelsea,league,Ephron Mason-Clark,Ephron Mason-Clark,76,False,False,True,premier-league,2026,Coventry
+2026-12-30,Brentford,league,Jack Rudoni,Jack Rudoni,27,False,False,True,premier-league,2026,Coventry
 2026-08-01,Leicester City,Pre-season friendlies,Joel Latibeaudiere,Joel Latibeaudiere,80,False,False,False,premier-league,2026,Coventry
 2026-08-08,{{fbaicon|ESP}} Espanyol,Pre-season friendlies,Tatsuhiro Sakamoto,Tatsuhiro Sakamoto,69,False,False,False,premier-league,2026,Coventry
 2026-08-08,{{fbaicon|ESP}} Espanyol,Pre-season friendlies,Josh Eccles,Josh Eccles,75,False,False,False,premier-league,2026,Coventry
@@ -17979,6 +17993,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-03,Tottenham,league,Rodrigo Muniz (Brazilian footballer),Rodrigo Muniz,21,False,False,True,premier-league,2026,Fulham
 2026-12-06,Everton,league,Hugo Larsson (footballer),Hugo Larsson,22,False,False,True,premier-league,2026,Fulham
 2026-12-06,Everton,league,Kenny Tete,Kenny Tete,82,False,False,True,premier-league,2026,Fulham
+2026-12-30,Arsenal,league,Calvin Bassey,Calvin Bassey,12,False,False,True,premier-league,2026,Fulham
 2026-07-28,Al-Ahli,Pre-season and friendlies,Ryan Sessegnon,Ryan Sessegnon,40,False,False,False,premier-league,2026,Fulham
 2026-08-01,Farense,Pre-season and friendlies,Alex Iwobi,Alex Iwobi,52,True,False,False,premier-league,2026,Fulham
 2026-08-01,Farense,Pre-season and friendlies,Rodrigo Muniz (Brazilian footballer),Rodrigo Muniz,89,False,False,False,premier-league,2026,Fulham
@@ -18078,6 +18093,11 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-19,Fulham,league,Dominic Calvert-Lewin,Dominic Calvert-Lewin,78,False,False,True,premier-league,2026,Leeds
 2026-12-19,Fulham,league,Dominic Calvert-Lewin,Dominic Calvert-Lewin,90+2,False,False,True,premier-league,2026,Leeds
 2026-12-19,Fulham,league,Daniel James (footballer),Daniel James,86,False,False,True,premier-league,2026,Leeds
+2026-12-29,Hull,league,Dominic Calvert-Lewin,Dominic Calvert-Lewin,5,True,False,True,premier-league,2026,Leeds
+2026-12-29,Hull,league,James Justin,James Justin,37,False,False,True,premier-league,2026,Leeds
+2026-12-29,Hull,league,Nico Elvedi,Nico Elvedi,40,False,False,True,premier-league,2026,Leeds
+2026-12-29,Hull,league,Anton Stach,Anton Stach,80,False,False,True,premier-league,2026,Leeds
+2026-12-29,Hull,league,Anton Stach,Anton Stach,87,False,False,True,premier-league,2026,Leeds
 2026-07-25,Wrexham,Pre-season and friendlies,Joël Piroe,Joël Piroe,29,False,False,False,premier-league,2026,Leeds
 2026-07-25,Wrexham,Pre-season and friendlies,Sean Longstaff,Sean Longstaff,45,False,False,False,premier-league,2026,Leeds
 2026-07-30,Sunderland,Pre-season and friendlies,Lukas Nmecha,Lukas Nmecha,8,False,False,False,premier-league,2026,Leeds
@@ -18092,11 +18112,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-15,FC Augsburg,Pre-season and friendlies,Tarik Muharemović,Tarik Muharemović,19,False,False,False,premier-league,2026,Leeds
 2026-08-15,FC Augsburg,Pre-season and friendlies,James Justin,James Justin,28,False,False,False,premier-league,2026,Leeds
 2026-08-15,FC Augsburg,Pre-season and friendlies,Lukas Nmecha,Lukas Nmecha,82,False,False,False,premier-league,2026,Leeds
-2026-12-29,Hull City,Premier League,Dominic Calvert-Lewin,Dominic Calvert-Lewin,5,True,False,False,premier-league,2026,Leeds
-2026-12-29,Hull City,Premier League,James Justin,James Justin,37,False,False,False,premier-league,2026,Leeds
-2026-12-29,Hull City,Premier League,Nico Elvedi,Nico Elvedi,40,False,False,False,premier-league,2026,Leeds
-2026-12-29,Hull City,Premier League,Anton Stach,Anton Stach,80,False,False,False,premier-league,2026,Leeds
-2026-12-29,Hull City,Premier League,Anton Stach,Anton Stach,87,False,False,False,premier-league,2026,Leeds
 2026-08-25,Nottingham Forest,EFL Cup,Daniel James (footballer),Daniel James,50,False,False,False,premier-league,2026,Leeds
 2026-08-25,Nottingham Forest,EFL Cup,James Justin,James Justin,75,False,False,False,premier-league,2026,Leeds
 2026-09-09,Chelsea,EFL Cup,Tarik Muharemović,Tarik Muharemović,23,False,False,False,premier-league,2026,Leeds
@@ -18126,6 +18141,11 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-19,Tottenham,league,Cody Gakpo,Cody Gakpo,37,False,False,True,premier-league,2026,Liverpool
 2026-12-19,Tottenham,league,Cody Gakpo,Cody Gakpo,83,False,False,True,premier-league,2026,Liverpool
 2026-12-26,Hull,league,Alexis Mac Allister,Alexis Mac Allister,45+1,False,False,True,premier-league,2026,Liverpool
+2026-12-30,Aston Villa,league,Trey Nyoni,Trey Nyoni,45+8,False,False,True,premier-league,2026,Liverpool
+2026-12-30,Aston Villa,league,Alexis Mac Allister,Alexis Mac Allister,62,False,False,True,premier-league,2026,Liverpool
+2026-12-30,Aston Villa,league,Federico Chiesa,Federico Chiesa,71,False,False,True,premier-league,2026,Liverpool
+2026-12-30,Aston Villa,league,Lewis Koumas,Lewis Koumas,87,False,False,True,premier-league,2026,Liverpool
+2026-12-30,Aston Villa,league,Florian Wirtz,Florian Wirtz,89,False,False,True,premier-league,2026,Liverpool
 2026-07-25,Sunderland,Pre-season and friendlies,Kieran Morrison (footballer),Kieran Morrison,13,False,False,False,premier-league,2026,Liverpool
 2026-07-25,Sunderland,Pre-season and friendlies,Dominik Szoboszlai,Dominik Szoboszlai,56,False,False,False,premier-league,2026,Liverpool
 2026-07-25,Sunderland,Pre-season and friendlies,Federico Chiesa,Federico Chiesa,72,False,False,False,premier-league,2026,Liverpool
@@ -18250,13 +18270,15 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-02,Man United,league,Harvey Barnes,Harvey Barnes,30,False,False,True,premier-league,2026,Newcastle
 2026-12-02,Man United,league,Harvey Barnes,Harvey Barnes,85,False,False,True,premier-league,2026,Newcastle
 2026-12-12,Ipswich,league,Matias Fernandez-Pardo,Matias Fernandez-Pardo,1,False,False,True,premier-league,2026,Newcastle
-2026-12-12,Ipswich,league,Matias Fernandez-Pardo,Matias Fernandez-Pardo,6,False,False,True,premier-league,2026,Newcastle
+2026-12-12,Ipswich,league,Matias Fernandez-Pardo,Matias Fernandez-Pardo,7,False,False,True,premier-league,2026,Newcastle
 2026-12-12,Ipswich,league,Dara O'Shea,Dara O'Shea,9,False,True,True,premier-league,2026,Newcastle
 2026-12-19,Brentford,league,Harvey Barnes,Harvey Barnes,34,False,False,True,premier-league,2026,Newcastle
 2026-12-19,Brentford,league,Harvey Barnes,Harvey Barnes,51,False,False,True,premier-league,2026,Newcastle
 2026-12-19,Brentford,league,Joelinton,Joelinton,47,False,False,True,premier-league,2026,Newcastle
 2026-12-19,Brentford,league,Matias Fernandez-Pardo,Matias Fernandez-Pardo,57,False,False,True,premier-league,2026,Newcastle
 2026-12-26,Man City,league,Jacob Murphy,Jacob Murphy,41,False,False,True,premier-league,2026,Newcastle
+2026-12-30,Nott'm Forest,league,Harvey Barnes,Harvey Barnes,10,False,False,True,premier-league,2026,Newcastle
+2026-12-30,Nott'm Forest,league,Harvey Barnes,Harvey Barnes,20,False,False,True,premier-league,2026,Newcastle
 2026-07-18,Darlington,Pre-season and friendlies,Joe Willock,Joe Willock,29,False,False,False,premier-league,2026,Newcastle
 2026-07-18,Darlington,Pre-season and friendlies,William Osula,William Osula,35,True,False,False,premier-league,2026,Newcastle
 2026-07-18,Darlington,Pre-season and friendlies,Sean Neave,Sean Neave,67,False,False,False,premier-league,2026,Newcastle
@@ -18289,6 +18311,8 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-13,Sunderland,league,Liam Delap,Liam Delap,52,False,False,True,premier-league,2026,Nott'm Forest
 2026-12-20,Everton,league,Dan Ndoye,Dan Ndoye,42,False,False,True,premier-league,2026,Nott'm Forest
 2026-12-20,Everton,league,Liam Delap,Liam Delap,60,False,False,True,premier-league,2026,Nott'm Forest
+2026-12-30,Newcastle,league,Liam Delap,Liam Delap,49,False,False,True,premier-league,2026,Nott'm Forest
+2026-12-30,Newcastle,league,Morgan Gibbs-White,Morgan Gibbs-White,62,False,False,True,premier-league,2026,Nott'm Forest
 2026-07-18,Notts County,Pre-season and friendlies,"Igor Jesus (footballer, born 2001)",Igor Jesus,27,False,False,False,premier-league,2026,Nott'm Forest
 2026-07-18,Notts County,Pre-season and friendlies,Arnaud Kalimuendo,Arnaud Kalimuendo,54,False,False,False,premier-league,2026,Nott'm Forest
 2026-07-22,Blackburn Rovers,Pre-season and friendlies,"Igor Jesus (footballer, born 2001)",Igor Jesus,40,False,False,False,premier-league,2026,Nott'm Forest
@@ -18356,6 +18380,7 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-12-06,Arsenal,league,Mohammed Kudus,Mohammed Kudus,37,False,False,True,premier-league,2026,Tottenham
 2026-12-19,Liverpool,league,James Maddison,James Maddison,55,False,False,True,premier-league,2026,Tottenham
 2026-12-26,Bournemouth,league,James Maddison,James Maddison,12,False,False,True,premier-league,2026,Tottenham
+2026-12-29,Brighton,league,Omar Marmoush,Omar Marmoush,4,False,False,True,premier-league,2026,Tottenham
 2026-07-22,Milton Keynes Dons,Pre-season and friendlies,Mateus Fernandes (footballer),Mateus Fernandes,3,False,False,False,premier-league,2026,Tottenham
 2026-07-26,Auckland FC,Pre-season and friendlies,Dane Scarlett,Dane Scarlett,12,False,False,False,premier-league,2026,Tottenham
 2026-07-26,Auckland FC,Pre-season and friendlies,Richarlison,Richarlison,70,False,False,False,premier-league,2026,Tottenham
@@ -18368,7 +18393,6 @@ date,opponent,competition,player_id,player,minute,penalty,own_goal,validated,lea
 2026-08-15,TSG Hoffenheim,Pre-season and friendlies,Mikey Moore,Mikey Moore,80,False,False,False,premier-league,2026,Tottenham
 2026-08-16,TSG Hoffenheim,Pre-season and friendlies,"Ben Davies (footballer, born 1993)",Ben Davies,20,False,False,False,premier-league,2026,Tottenham
 2026-08-16,TSG Hoffenheim,Pre-season and friendlies,Luca Williams-Barnett,Luca Williams-Barnett,45+2,False,False,False,premier-league,2026,Tottenham
-2026-12-29,Brighton & Hove Albion,Premier League,Omar Marmoush,Omar Marmoush,4,False,False,False,premier-league,2026,Tottenham
 2026-08-26,Charlton Athletic,EFL Cup,Mikey Moore,Mikey Moore,41,False,False,False,premier-league,2026,Tottenham
 2026-08-26,Charlton Athletic,EFL Cup,Dominic Solanke,Dominic Solanke,45,False,False,False,premier-league,2026,Tottenham
 2026-08-26,Charlton Athletic,EFL Cup,Kevin Danso,Kevin Danso,67,False,False,False,premier-league,2026,Tottenham
