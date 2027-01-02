@@ -2341,6 +2341,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 6,
+      "Premier League": 0,
       "league": 7
      }
     },
@@ -2351,17 +2352,19 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 4
      }
     },
     {
-     "player_id": "Tyrique George",
-     "player": "Tyrique George",
+     "player_id": "Charly Alcaraz",
+     "player": "Charly Alcaraz",
      "goals": 2,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
-      "league": 1
+      "Premier League": 1,
+      "league": 0
      }
     },
     {
@@ -2371,6 +2374,18 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
+      "league": 1
+     }
+    },
+    {
+     "player_id": "Tyrique George",
+     "player": "Tyrique George",
+     "goals": 2,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -2381,27 +2396,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Charly Alcaraz",
-     "player": "Charly Alcaraz",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 1,
-      "league": 0
-     }
-    },
-    {
-     "player_id": "Brennan Johnson",
-     "player": "Brennan Johnson",
-     "goals": 1,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 1,
-      "league": 0
      }
     },
     {
@@ -2411,7 +2407,19 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
+     }
+    },
+    {
+     "player_id": "Brennan Johnson",
+     "player": "Brennan Johnson",
+     "goals": 1,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "Premier League": 0,
+      "league": 0
      }
     },
     {
@@ -2421,6 +2429,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 0
      }
     },
@@ -2431,6 +2440,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -2441,6 +2451,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 0
      }
     },
@@ -2451,6 +2462,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     }
@@ -3348,30 +3360,33 @@
     {
      "player_id": "Dominic Calvert-Lewin",
      "player": "Dominic Calvert-Lewin",
-     "goals": 12,
+     "goals": 13,
      "penalties": 2,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 1,
       "league": 11
      }
     },
     {
      "player_id": "Noah Okafor",
      "player": "Noah Okafor",
-     "goals": 4,
+     "goals": 5,
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 1,
       "league": 4
      }
     },
     {
-     "player_id": "James Justin",
-     "player": "James Justin",
+     "player_id": "Sean Longstaff",
+     "player": "Sean Longstaff",
      "goals": 3,
      "penalties": 0,
      "by_competition": {
-      "EFL Cup": 1,
+      "EFL Cup": 0,
+      "Premier League": 1,
       "league": 2
      }
     },
@@ -3382,7 +3397,19 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 3
+     }
+    },
+    {
+     "player_id": "James Justin",
+     "player": "James Justin",
+     "goals": 3,
+     "penalties": 0,
+     "by_competition": {
+      "EFL Cup": 1,
+      "Premier League": 0,
+      "league": 2
      }
     },
     {
@@ -3392,6 +3419,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -3402,17 +3430,8 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 1
-     }
-    },
-    {
-     "player_id": "Sean Longstaff",
-     "player": "Sean Longstaff",
-     "goals": 2,
-     "penalties": 0,
-     "by_competition": {
-      "EFL Cup": 0,
-      "league": 2
      }
     },
     {
@@ -3422,6 +3441,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -3432,6 +3452,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 0,
+      "Premier League": 0,
       "league": 1
      }
     },
@@ -3442,6 +3463,7 @@
      "penalties": 0,
      "by_competition": {
       "EFL Cup": 1,
+      "Premier League": 0,
       "league": 0
      }
     }
